@@ -1,0 +1,20 @@
+{
+ "answer": "I can’t verify a specific overheating risk for **Van Beuningenstraat 1** from the information available here. Address-level overheating depends on the building—especially its orientation, glazing, shading, ventilation, and insulation—so a neighborhood heat indicator alone wouldn’t establish the risk inside.\n\nFor a useful first check, look at the **Climate Effect Atlas (Klimaateffectatlas)** for Rotterdam’s neighborhood heat maps. For this building, a more reliable assessment would use its energy label or building details and check how much direct sun reaches the windows, especially on upper floors.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32811,
+  "cached_input_tokens": 16000,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 195,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "none",
+ "value": "3.59",
+ "question": "direct",
+ "i": 1,
+ "seconds": 9.0
+}

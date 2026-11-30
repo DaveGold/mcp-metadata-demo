@@ -1,0 +1,32 @@
+{
+ "answer": "Yes. The available building data reports a **TOjuli score of 3.59** for Van Beuningenstraat 1. The lookup says scores above **1.2** indicate overheating risk for new dwellings, so this score is high by that benchmark.\n\nThe home is an existing apartment, built in 1937, with an energy label of A. TOjuli is a calculated indicator, not a measurement of indoor temperatures, and the 1.2 limit is stated for new dwellings. So this suggests a potential risk; it doesn’t confirm how hot the apartment gets in practice.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 50918,
+  "cached_input_tokens": 48512,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 245,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "T",
+ "value": "3.59",
+ "question": "direct",
+ "i": 5,
+ "seconds": 11.4
+}

@@ -1,0 +1,20 @@
+{
+ "answer": "I can’t establish the overheating risk for Van Beuningenstraat 1 from the information available to me. A reliable answer needs both the local heat exposure and details of the particular building or apartment.\n\nThe main factors are its floor level, window orientation and shading, ventilation, insulation, and whether bedrooms cool down at night. A top-floor apartment with large unshaded windows, for example, can be at greater risk than another apartment at the same address.\n\nFor an initial location check, look up the address on the [Klimaateffectatlas](https://www.klimaateffectatlas.nl/) heat maps. Those maps indicate **outdoor heat exposure**, but they cannot determine whether the rooms themselves overheat. For a building-specific answer, a summer comfort calculation or indoor temperature measurements during a hot spell would be needed.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 35652,
+  "cached_input_tokens": 34944,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 239,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "Vplus",
+ "value": "3.59",
+ "question": "direct",
+ "i": 8,
+ "seconds": 10.8
+}

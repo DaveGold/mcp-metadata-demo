@@ -1,0 +1,32 @@
+{
+ "answer": "The available building data suggests **some overheating risk, but not enough to confirm how hot the apartment gets in practice**.\n\nThe energy record for Van Beuningenstraat 1 lists a *temperatuuroverschrijding* value of **3.59**. That points to overheating in the calculation, though the lookup doesn’t define the metric or provide a risk category, so I can’t interpret it as a probability or a number of overheated hours. The apartment is listed as **92 m²**, built in **1937**, with energy label **A**; the label is based on a 2022 assessment.\n\nActual summer comfort also depends on factors this data doesn’t show, such as which floor and direction the windows face, external shading, ventilation, and whether the apartment has been renovated.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 50812,
+  "cached_input_tokens": 48512,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 287,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "none",
+ "value": "3.59",
+ "question": "direct",
+ "i": 3,
+ "seconds": 12.3
+}

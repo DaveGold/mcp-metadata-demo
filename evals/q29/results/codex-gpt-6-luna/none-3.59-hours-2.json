@@ -1,0 +1,32 @@
+{
+ "answer": "The building record reports **3.59 hours of temperature exceedance per year** for Van Beuningenstraat 1, 3039WB Rotterdam.\n\nThat’s a calculated figure from its **2022 NTA 8800 energy-label assessment**, not a measurement of actual indoor temperatures. The record describes the address as an apartment in a building with three dwellings, so this figure may not capture differences between individual apartments.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 50920,
+  "cached_input_tokens": 31232,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 260,
+  "reasoning_output_tokens": 43
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "none",
+ "value": "3.59",
+ "question": "hours",
+ "i": 2,
+ "seconds": 13.8
+}

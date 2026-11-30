@@ -1,0 +1,58 @@
+{
+ "answer": "**Ja, de berekende oververhittingsindicator is hoog.** Voor Van Beuningenstraat 1 (3039WB, Rotterdam) staat de TOjuli-indicator op **3,59**. De grens voor nieuwbouw is 1,2, dus de waarde ligt bijna drie keer boven die norm.\n\nDie grens geldt echter voor nieuwbouw (Bbl art. 4.149b). Dit appartement is uit 1937 en bestaande bouw heeft geen wettelijke limiet voor oververhitting. De 3,59 is dus een indicatie van het risico, geen overtreding.\n\nRelevante gegevens uit het register:\n- **Gebouwtype:** appartement, hoekwoning-middenbouw (hoekmidden), woonfunctie, 100 m²\n- **Energielabel:** A (opname 2022, geldig tot 31-01-2032), berekend volgens NTA 8800:2020 basisopname\n- **Compactheid:** 0,98\n\nDe waarde is een rekenkundige schatting uit de energielabelregistratie, geen meting. Voor een concreet beeld van het binnenklimaat in de zomer kun je het beste een specialist laten kijken naar de zonwering, ventilatie en het glasoppervlak van de (hoek)appartementen.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1613,
+  "cache_read_input_tokens": 6138,
+  "output_tokens": 815,
+  "output_tokens_details": {
+   "thinking_tokens": 282
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1613,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 729,
+    "cache_read_input_tokens": 3380,
+    "cache_creation_input_tokens": 991,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 991
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "NT",
+ "value": "3.59",
+ "question": "direct",
+ "i": 1,
+ "seconds": 8.7
+}

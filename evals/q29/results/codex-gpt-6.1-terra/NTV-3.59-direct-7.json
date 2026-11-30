@@ -1,0 +1,32 @@
+{
+ "answer": "**Yes.** The building data for Van Beuningenstraat 1 indicates an overheating risk: its calculated **TOjuli indicator is 3.59**, above the reference limit of **1.2** used for new dwellings.\n\nThe figure comes from the apartment’s energy assessment dated 31 January 2022. It is a calculated risk indicator, not a measurement of indoor temperatures. The building dates from 1937, so the new-build limit is useful as a comparison but does not by itself establish a legal violation.\n\nFor a more current assessment, check whether shading, ventilation or cooling has changed since 2022, and consider measuring indoor temperatures during a warm spell.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 91691,
+  "cached_input_tokens": 88192,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 309,
+  "reasoning_output_tokens": 12
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "NTV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 7,
+ "seconds": 18.7
+}

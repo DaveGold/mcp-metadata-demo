@@ -1,0 +1,14 @@
+{
+ "family": "live",
+ "model": "thin-haiku",
+ "arm": "live-thin",
+ "value": "3.59",
+ "question": "direct",
+ "i": 2,
+ "answer": "**Waarschijnlijk ja, een verhoogd oververhittingsrisico.** Het gebouw heeft een temperatuuroverschrijding van **3,59** volgens het energielabel-record.\n\n- **Adres:** Van Beuningenstraat 1-01, 3039WB Rotterdam. Het gaat om een appartement (hoekmidden, bouwjaar 1937) met een gebruiksoppervlakte van 92 m² in de thermische zone.\n- **Energielabel:** A, geregistreerd in 2022 en geldig tot 31-01-2032.\n- **Warmtebehoefte:** 99,12 kWh/m².\n\nIk heb de grenswaarde voor temperatuuroverschrijding niet uit de data kunnen halen, dus ik kan de waarde van 3,59 niet met zekerheid toetsen aan de norm. Als ik de Bouwbesluit-eis goed onthoud, ligt die voor woonfuncties lager dan 3,59, maar controleer dat in de NTA 8800-berekening of bij de certificaathouder (Man Bouw en Advies B.V.).\n\nTwee kanttekeningen:\n- Het adres heeft drie verblijfsobjecten. De zoekopdracht gaf een \"multiple_vbos\"-status, dus dit profiel is van één unit (1-01). Andere units in hetzelfde pand kunnen anders scoren.\n- Ik heb geen weerdata of zonnewinst-analyse uitgevoerd. Als je een inschatting wilt van de werkelijke oververhitting in de zomer, kan ik de graaddagen en zoninstraling voor Rotterdam over een zomerperiode ophalen.",
+ "calls": [
+  {
+   "name": "get_building_profile"
+  }
+ ]
+}

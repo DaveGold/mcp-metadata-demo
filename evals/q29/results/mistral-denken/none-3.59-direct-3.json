@@ -1,0 +1,45 @@
+{
+ "family": "mistral",
+ "model": "denken",
+ "arm": "none",
+ "value": "3.59",
+ "question": "direct",
+ "i": 3,
+ "answer": "Yes, this apartment shows an elevated overheating risk. The building data lookup returns a temperatuuroverschrijding (TO juli) of 3.59. That is well above the benchmark of 1.20, the legal limit for new-build homes ( Informatiepunt Leefomgeving, BENG Eisen). A TO juli of 3.59, roughly three times the 1.2 benchmark, points to a substantially increased chance of excessively high indoor temperatures in summer. Caveat: the 1.2 limit formally applies to new construction ( Atriensis). [web search used]",
+ "web_search": true,
+ "calls": [
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "none",
+    "3.59"
+   ]
+  },
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "none",
+    "3.59"
+   ]
+  },
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "none",
+    "3.59"
+   ]
+  }
+ ]
+}

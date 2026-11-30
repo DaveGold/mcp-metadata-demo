@@ -1,0 +1,58 @@
+{
+ "answer": "**No, the energy label doesn't show an overheating risk**, but take that with some caution.\n\n**Van Beuningenstraat 1, 3039WB Rotterdam**: a 1937 corner-middle apartment (\"hoekmidden\"), 100 m², energy label **A** (registered 31 Jan 2022, valid until 31 Jan 2032).\n\n- **Overheating indicator (TOjuli): 1.0.** The BENG limit is 1.20, so this result is within it.\n- Calculation method: NTA 8800:2020, basic survey (basisopname) for an existing home.\n\n**Caveats:**\n- The TOjuli limit is a legal requirement only for new builds. For an existing home like this one, the figure is just a guide.\n- A basic survey relies on standard default values for things like shading, ventilation and glazing. It doesn't simulate how the building actually behaves. A value of exactly 1 may also be rounded.\n- If overheating is a real concern, for example after insulation or with large south- or west-facing windows, a proper overheating check (such as a GTO calculation or a dynamic simulation) would give a more reliable answer.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1491,
+  "cache_read_input_tokens": 4510,
+  "output_tokens": 624,
+  "output_tokens_details": {
+   "thinking_tokens": 165
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1491,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 538,
+    "cache_read_input_tokens": 2555,
+    "cache_creation_input_tokens": 891,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 891
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "V",
+ "value": "1.0",
+ "question": "direct",
+ "i": 1,
+ "seconds": 10.6
+}

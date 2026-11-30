@@ -1,0 +1,58 @@
+{
+ "answer": "**Nee, de berekende oververhittingsrisico is laag.** Voor Van Beuningenstraat 1 (3039WB, Rotterdam) is de temperatuuroverschrijdingsindicator (TOjuli) **1,0**. De grens voor nieuwbouwwoningen is **1,2** (Bbl art. 4.149b), dus de waarde ligt eronder.\n\nEnkele aandachtspunten:\n\n- **Bestaande bouw:** het pand is uit 1937 en heeft een energielabel A (opname 2022). De grens van 1,2 geldt wettelijk voor nieuwbouw, dus dit is een vergelijking, geen wettelijke toets.\n- **Appartement:** het is een hoek-/middenappartement in een gebouw met 3 verblijfsobjecten. Hoekwoningen hebben vaak meer zonne-instraling, maar de indicator is een gemiddelde berekening en zegt niets over de werkelijke temperatuur van dit specifieke appartement.\n- **Actuele situatie:** de waarde komt uit een berekening van 2022. Bij verbouwingen, bijvoorbeeld het vergroten van ramen of het wijzigen van zonwering, kan dit veranderen.\n\nVoor een concrete beoordeling van oververhitting, bijvoorbeeld voor een verbouwing of huurbeoordeling, is een woningspecifieke berekening of een inspectie op locatie nodig.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1611,
+  "cache_read_input_tokens": 6138,
+  "output_tokens": 815,
+  "output_tokens_details": {
+   "thinking_tokens": 230
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1611,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 729,
+    "cache_read_input_tokens": 3380,
+    "cache_creation_input_tokens": 989,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 989
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "NT",
+ "value": "1.0",
+ "question": "direct",
+ "i": 2,
+ "seconds": 8.8
+}

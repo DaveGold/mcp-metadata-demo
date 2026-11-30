@@ -1,0 +1,58 @@
+{
+ "answer": "The energy label doesn't give a number of hours, so I can't answer that directly. It does show that overheating risk is above the limit.\n\n**What the label shows for Van Beuningenstraat 1, 3039WB Rotterdam:**\n- **Temperature exceedance (TOjuli): 3.59**\n- The NTA 8800 limit for homes is **1.20**, so this flat is about 3× over the limit. That counts as a real summer overheating risk.\n\n**Why this isn't in hours:** TOjuli is a calculated indicator, measured in kelvin. It estimates how much the indoor temperature goes above the comfort level during a typical July. It's based on things like solar heat through the windows, ventilation and thermal mass. It's not a measured or simulated count of hours above a threshold.\n\n**Other details:** this is a 1937 corner-middle apartment (hoekmidden) of 100 m² with energy label A. It was assessed in January 2022 with a basic survey (basisopname), and the label is valid until 2032.\n\nTo get an actual number of overheating hours a year, you'd need a dynamic building simulation, for example a GTO calculation (the Dutch method for counting overheating hours) or a TO2-type assessment.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1506,
+  "cache_read_input_tokens": 4883,
+  "output_tokens": 556,
+  "output_tokens_details": {
+   "thinking_tokens": 71
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1506,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 470,
+    "cache_read_input_tokens": 2741,
+    "cache_creation_input_tokens": 907,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 907
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "Vplus",
+ "value": "3.59",
+ "question": "hours",
+ "i": 1,
+ "seconds": 11.0
+}

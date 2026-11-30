@@ -1,0 +1,32 @@
+{
+ "answer": "There is a **possible overheating signal**, but the available data can’t establish the apartment’s actual indoor temperature or overall risk.\n\nThe building record identifies it as a 1937 apartment and gives a *temperatuuroverschrijding indicator* of **1.4** from its 2022 energy assessment. That suggests overheating was considered in the calculation, but without the indicator’s scale or threshold, I can’t say whether 1.4 means low or high risk. The home also has an **energy label A**, which alone doesn’t rule out overheating.\n\nTo assess the risk more reliably, you’d need details such as the apartment’s floor, window orientation and size, shading, ventilation, and whether it has roof exposure.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 67837,
+  "cached_input_tokens": 62976,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 336,
+  "reasoning_output_tokens": 12
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "N",
+ "value": "1.4",
+ "question": "direct",
+ "i": 2,
+ "seconds": 12.2
+}

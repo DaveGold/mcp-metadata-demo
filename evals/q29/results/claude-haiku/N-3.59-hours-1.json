@@ -1,0 +1,58 @@
+{
+ "answer": "I can't give you a number of hours from this data. The building record for Van Beuningenstraat 1 (3039WB, Rotterdam) has no hours-of-overheating figure. It has one overheating field, `temperatuuroverschrijding_indicator_eenheidloos`, which is **3.59**. The \"eenheidloos\" in the name means it is a unitless index, not a time, so it can't be read as hours per year.\n\nThe record also shows:\n- Building: apartment (Hoekmidden), built 1937, residential use, 100 m² on the BAG registration.\n- Energy label A, registered 31 January 2022, valid until 31 January 2032.\n- Calculation method: NTA 8800:2020 basic residential survey.\n\nTo get an hours figure, you would need the overheating calculation itself, either from the energy performance report (EPA/BENG advice) or from the building's thermal simulation, if one exists. The energy assessor (certificaathouder: Man Bouw en Advies B.V.) would be the place to ask.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1814,
+  "cache_read_input_tokens": 5853,
+  "output_tokens": 1002,
+  "output_tokens_details": {
+   "thinking_tokens": 584
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1814,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 916,
+    "cache_read_input_tokens": 3381,
+    "cache_creation_input_tokens": 905,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 905
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "N",
+ "value": "3.59",
+ "question": "hours",
+ "i": 1,
+ "seconds": 9.3
+}

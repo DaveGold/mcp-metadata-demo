@@ -1,0 +1,58 @@
+{
+ "answer": "**Probably a moderate risk, not a high one. The building is below the official limit, but not by much.**\n\n**What the data says**\n- **Overheating indicator (TOjuli): 1.0 K.** This number comes from the energy label calculation (NTA 8800, recorded 31 Jan 2022). New buildings must stay at or below **1.2 K**, and anything above that counts as an overheating risk. This home is at 1.0, so it's under the limit, but only by 0.2 K.\n- **The building:** an apartment from 1937, about 100 m², on a middle floor at a corner of the building. There are 3 units in the building and it has energy label A.\n\n**Things that push the risk up or down**\n- **Lower risk:** Buildings from the 1930s are usually heavy brick, which absorbs heat and slows down warming. Being on a middle floor also helps, because the apartment has no roof getting direct sun.\n- **Higher risk:** A corner unit has more outside wall and windows, so more sun can get in. An A label on a 1937 building means it has been well insulated, and good insulation with airtight construction holds heat in during summer. That's especially true without outside shading or good ventilation, which may be part of why the value is near the limit.\n\n**Caveats**\n- TOjuli is a simplified score that only looks at July. It doesn't predict actual indoor temperatures. This label came from a basic inspection (\"basisopname\"), which uses some standard default values.\n- Which way the windows face (south or west is worse), outside shading, and whether you can air the home out at night or ventilate through it matter more than this score. The data I have doesn't include any of those.\n\nFor a firm answer, for example before adding more insulation or switching to a heat pump, you'd need a more detailed overheating study (a GTO or dynamic simulation). If you can tell me which way the windows face and what shading there is, I can make this estimate more precise.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1469,
+  "cache_read_input_tokens": 4511,
+  "output_tokens": 956,
+  "output_tokens_details": {
+   "thinking_tokens": 257
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1469,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 870,
+    "cache_read_input_tokens": 2556,
+    "cache_creation_input_tokens": 868,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 868
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "none",
+ "value": "1.0",
+ "question": "direct",
+ "i": 2,
+ "seconds": 15.6
+}

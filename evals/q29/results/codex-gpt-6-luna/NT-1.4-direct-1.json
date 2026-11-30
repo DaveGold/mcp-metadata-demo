@@ -1,0 +1,32 @@
+{
+ "answer": "Yes. The available building data flags a **potential overheating risk** at Van Beuningenstraat 1: its TOjuli indicator is **1.4**, above the **1.2** limit cited for new dwellings under Bbl art. 4.149b.\n\nThat’s a screening result from the energy-label assessment, dated **31 January 2022**. It suggests overheating may be a concern, but it doesn’t confirm how hot the home gets in practice; room orientation, shading, ventilation, and occupant behavior matter too.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 50350,
+  "cached_input_tokens": 47232,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 258,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "NT",
+ "value": "1.4",
+ "question": "direct",
+ "i": 1,
+ "seconds": 11.4
+}

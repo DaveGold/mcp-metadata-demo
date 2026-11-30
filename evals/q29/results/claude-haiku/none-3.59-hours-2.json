@@ -1,0 +1,58 @@
+{
+ "answer": "The building record doesn't include a number of overheating hours for Van Beuningenstraat 1.\n\nThe closest field is `temperatuuroverschrijding: 3.59`. In the NTA 8800 energy-label method, this figure is normally a temperature exceedance in kelvin, not a count of hours. The record doesn't state its unit, so I can't convert it to hours from this data.\n\nThe building is a 1937 apartment (hoekmidden, 92 m² thermal zone) with energy label A, valid until 31 January 2032. To get an hours figure, you could check the full NTA 8800 calculation or energy-label report for this address, or look for the number of hours above 27 °C in the building's detailed calculation. Those documents are usually held by the certificate holder, Man Bouw en Advies B.V.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1522,
+  "cache_read_input_tokens": 6148,
+  "output_tokens": 1115,
+  "output_tokens_details": {
+   "thinking_tokens": 769
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1522,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1029,
+    "cache_read_input_tokens": 3388,
+    "cache_creation_input_tokens": 894,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 894
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "none",
+ "value": "3.59",
+ "question": "hours",
+ "i": 2,
+ "seconds": 9.9
+}

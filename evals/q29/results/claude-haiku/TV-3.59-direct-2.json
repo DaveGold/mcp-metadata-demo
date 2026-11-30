@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, by the lookup's own criterion, but the limit it uses may not strictly apply to this building.**\n\n- **Measured value:** temperatuuroverschrijding (TOjuli) is 3.59.\n- **Threshold the tool applied:** 1.2 under Bbl art. 4.149b, which it cites for new dwellings. The tool flags anything above 1.2 as an overheating risk, so 3.59 is about three times the limit.\n- **Caveat:** This is an existing dwelling (bouwjaar 1937, label registered 31-01-2022, valid until 2032). The 1.2 limit is a new-build requirement, so the flag describes the dwelling's modelled summer heat performance rather than a legal non-compliance.\n\nThe record is a \"Basisopname\" energy-label calculation for a 100 m² apartment (corner unit, middle position) in a building with three residential units. It has an energy label A, which is unrelated to overheating.\n\nIf you need a formal assessment, for example for a renovation or a compliance check, a certified energy adviser can verify the figure against the current NTA 8800 calculation.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1607,
+  "cache_read_input_tokens": 6138,
+  "output_tokens": 727,
+  "output_tokens_details": {
+   "thinking_tokens": 276
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1607,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 641,
+    "cache_read_input_tokens": 3380,
+    "cache_creation_input_tokens": 985,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 985
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "TV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 2,
+ "seconds": 8.2
+}

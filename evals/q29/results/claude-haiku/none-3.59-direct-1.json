@@ -1,0 +1,58 @@
+{
+ "answer": "Based on the building profile, **there is a likely overheating risk**, but the data is limited.\n\n- **Temperature exceedance:** The registered `temperatuuroverschrijding` is **3.59**. In the NTA 8800 energy-performance calculation this is the indicator used for overheating. As I recall, the Bouwbesluit limit for dwellings is about 1.0 K, so 3.59 would be well above it. I haven't verified that limit or the unit against an official source, so please check it before relying on the comparison.\n- **Building context:** It is a 1937 apartment (hoekmidden, corner/middle unit) of about 92 m² thermal zone in a building with three residential units. Older masonry with a corner position often has limited cross-ventilation and more exposure to solar gain, which fits the high value.\n- **Energy data:** The label is A (registered 2022, valid until 2032), but the renewable share is 0% and the fossil primary energy is 156 kWh/m²/yr. A high overheating value alongside low renewable input is worth a closer look.\n\nThis comes from the energy-performance registration, not a site-specific thermal study. For a real assessment, ask a building physicist or installer for a dynamic overheating calculation, and check the unit's orientation, glazing, and shading.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3320,
+  "cache_read_input_tokens": 4342,
+  "output_tokens": 1326,
+  "output_tokens_details": {
+   "thinking_tokens": 823
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 3320,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1240,
+    "cache_read_input_tokens": 3384,
+    "cache_creation_input_tokens": 894,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 894
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "none",
+ "value": "3.59",
+ "question": "direct",
+ "i": 1,
+ "seconds": 11.5
+}

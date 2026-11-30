@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, probably. It isn't a compliance failure, but there's a real chance it gets too warm in summer.**\n\nThe energy label calculation gives a TOjuli (overheating indicator) of **3.59**. The legal limit is 1.2, so this is about three times over.\n\n**Why it isn't a compliance failure:**\n- The 1.2 limit (Bbl art. 4.149b) applies only to **new homes**. This building is from **1937**, so the limit doesn't legally apply.\n- The value comes from a standard calculation done for the energy label (NTA 8800 basisopname), not from measuring the home. That calculation makes standard assumptions about things like shading and ventilation, so treat the number as a warning sign rather than an exact result.\n\n**Building details:**\n- Corner apartment in the middle of the building (hoekmidden), about 100 m² (92 m² in the heated area used for the calculation), one of 3 units in the building\n- Energy label **A**, recorded 31 Jan 2022, valid until 31 Jan 2032\n- Heat demand is 99 kWh/m² a year and none of its energy comes from renewable sources\n\n**What this means:** older homes that have been heavily insulated (which is likely here, given label A on a 1937 building) often stay warm in summer because heat can't escape easily. This is especially true without outside shading or a good way to cool the home with night air. If overheating matters for your project, the usual fixes are outside sun shading, better options for airing the home at night, and sun-blocking glass. A full summer comfort calculation (for example a GTO or TO-uren study) would give a more reliable answer than this indicator.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1553,
+  "cache_read_input_tokens": 4502,
+  "output_tokens": 803,
+  "output_tokens_details": {
+   "thinking_tokens": 183
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1553,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 717,
+    "cache_read_input_tokens": 2547,
+    "cache_creation_input_tokens": 961,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 961
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "TV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 5,
+ "seconds": 13.4
+}

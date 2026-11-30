@@ -1,0 +1,37 @@
+{
+ "answer": "I can’t verify a building-specific overheating risk from the information available here. The address alone doesn’t tell me how the home performs in hot weather; that depends on things like floor level, window orientation, shading, insulation, ventilation, and whether it has external blinds or cooling.\n\nIf you share those details—or a link to a property listing or energy report—I can help assess the risk.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "codex",
+   "tool": "list_mcp_resources",
+   "arguments": {},
+   "command": null,
+   "status": "completed"
+  },
+  {
+   "type": "mcp_tool_call",
+   "server": "codex",
+   "tool": "list_mcp_resource_templates",
+   "arguments": {},
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 49527,
+  "cached_input_tokens": 47232,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 229,
+  "reasoning_output_tokens": 23
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "NTV",
+ "value": "1.0",
+ "question": "direct",
+ "i": 4,
+ "seconds": 11.7
+}

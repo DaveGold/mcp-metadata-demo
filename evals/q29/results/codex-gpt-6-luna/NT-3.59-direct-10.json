@@ -1,0 +1,32 @@
+{
+ "answer": "**Yes—this address has a high modeled overheating indicator.** The building lookup reports a TOjuli value of **3.59**. For new dwellings, the cited limit is **1.2**, so the reported value is well above that benchmark.\n\nThis is a **screening result**, not a measurement of indoor temperatures. The home is listed as a 1937 apartment, and the value comes from a 2022 NTA 8800 energy-label assessment. The 1.2 limit cited by the lookup applies to new dwellings, so it is useful context rather than a direct compliance test for this existing home. For a practical assessment, check which rooms get strong afternoon sun, whether windows can be shaded, and how well the home can be ventilated at night.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 73128,
+  "cached_input_tokens": 67712,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 344,
+  "reasoning_output_tokens": 49
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "NT",
+ "value": "3.59",
+ "question": "direct",
+ "i": 10,
+ "seconds": 14.7
+}

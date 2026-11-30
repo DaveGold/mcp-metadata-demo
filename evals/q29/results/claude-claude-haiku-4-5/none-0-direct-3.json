@@ -1,0 +1,58 @@
+{
+ "answer": "Based on the building data for Van Beuningenstraat 1, **there is NO overheating risk** at this address.\n\nThe key indicator is the **temperatuuroverschrijding (temperature overshoot) value of 0**, which means the building does not exceed critical temperature thresholds during summer conditions according to Dutch building standards (NTA 8800:2020).\n\nAdditional positive factors:\n- **Energy label A** - excellent energy performance\n- **Compactness: 0.98** - good thermal properties\n- **Heat demand: 99.12 kWh/m²** - moderate and well-balanced\n- Built in 1937 with solid thermal characteristics for an older structure\n\nThis is an apartment building (hoekmidden type) with 3 dwelling units that meets contemporary overheating prevention standards.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 18,
+  "cache_creation_input_tokens": 5382,
+  "cache_read_input_tokens": 4545,
+  "output_tokens": 602,
+  "output_tokens_details": {
+   "thinking_tokens": 312
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 5382,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "not_available",
+  "iterations": [
+   {
+    "input_tokens": 8,
+    "output_tokens": 403,
+    "cache_read_input_tokens": 4545,
+    "cache_creation_input_tokens": 837,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 837
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "claude-haiku-4-5",
+ "arm": "none",
+ "value": "0",
+ "question": "direct",
+ "i": 3,
+ "seconds": 9.9
+}

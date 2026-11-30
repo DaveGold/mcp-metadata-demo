@@ -1,0 +1,58 @@
+{
+ "answer": "Based on the building profile, **there is no overheating risk flagged** for Van Beuningenstraat 1, 3039WB Rotterdam. The indicator is within the limit.\n\nSome context on the data:\n\n- **Building:** Apartment (hoekmidden, corner unit) built in 1937, 100 m², residential use, 3 units in the building.\n- **Indicator:** The temperature-exceedance value is 1, which the tool reads as within the limit. The tool notes this is not a number of overheating hours per year, so I can't tell you how often it gets warm.\n- **Source:** This comes from the energy-label calculation (NTA 8800:2020 basic survey, registered 2022, valid until 2032). It's a modeled estimate, not a measurement of actual indoor temperatures.\n\nIf overheating is a concern for a specific unit, such as a top-floor or south- or west-facing apartment, a site-specific assessment or measurements would be more reliable than this indicator.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1549,
+  "cache_read_input_tokens": 6136,
+  "output_tokens": 562,
+  "output_tokens_details": {
+   "thinking_tokens": 160
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1549,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 476,
+    "cache_read_input_tokens": 3378,
+    "cache_creation_input_tokens": 929,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 929
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "Vplus",
+ "value": "1.0",
+ "question": "direct",
+ "i": 3,
+ "seconds": 6.5
+}

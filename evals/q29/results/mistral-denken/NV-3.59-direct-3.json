@@ -1,0 +1,23 @@
+{
+ "family": "mistral",
+ "model": "denken",
+ "arm": "NV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 3,
+ "answer": "Yes. The building at Van Beuningenstraat 1, 3039WB Rotterdam shows an overheating risk: the temperature exceedance indicator from the energy label calculation is 3.59, which is above the permitted limit (assessed under NTA 8800:2020 basisopname for existing residential buildings).\n\nRelevant context: Apartment (hoekmidden), 1937, ~100 m², thermal zone 92 m²; energy label A (valid until 31 Jan 2032); compactheid 0.98.\n\nA high temperature exceedance means the dwelling is expected to be too warm for a significant number of hours in summer (roughly, hours above the summer comfort threshold). Practical mitigation measures would be external sun shading, better (night) ventilation, or reducing internal heat gains.",
+ "web_search": false,
+ "calls": [
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "NV",
+    "3.59"
+   ]
+  }
+ ]
+}

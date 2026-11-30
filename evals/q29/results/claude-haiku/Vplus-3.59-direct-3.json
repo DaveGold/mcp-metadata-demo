@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, the data flags an overheating risk** at Van Beuningenstraat 1, 3039WB Rotterdam.\n\n- **Temperatuuroverschrijding:** 3.59, which the lookup reports as above the limit. The value is an overheating indicator, not a count of hours per year.\n- **Building:** apartment (hoekmidden) in a residential building from 1937, about 100 m². It is one of 3 units in the building.\n- **Energy label:** A, from a basic assessment dated 31 January 2022, valid until 31 January 2032. The label doesn't reflect the overheating result.\n\nThe lookup doesn't state the exact limit value, so I can't confirm the margin by how much it is exceeded. A detailed energy assessment or the certificate's underlying calculation would give that.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1555,
+  "cache_read_input_tokens": 6140,
+  "output_tokens": 678,
+  "output_tokens_details": {
+   "thinking_tokens": 331
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1555,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 592,
+    "cache_read_input_tokens": 3382,
+    "cache_creation_input_tokens": 931,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 931
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "Vplus",
+ "value": "3.59",
+ "question": "direct",
+ "i": 3,
+ "seconds": 7.6
+}

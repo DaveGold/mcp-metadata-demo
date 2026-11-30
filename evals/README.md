@@ -575,6 +575,38 @@ rationale and asked for a re-test. None invented a history.
 > and the strong ones fast. The form and the volume of the guidance do not matter at
 > runtime, and not to the agent that edits it either; record why each rule exists.**
 
+### 16 · The 3.59 across Claude, GPT and Mistral: threshold or verdict, not the name
+
+**Q29, 913 runs, 2026-11-30.** The three fixes behind the overheating answer, switched on one
+at a time and in every combination: **N** the unitless field name, **T** the threshold line,
+**V** the computed verdict. Same fixture server for every family.
+
+**First, the threshold was ours.** The 1.5 and its minor/significant bands entered in the first
+commit with no source. The legal limit is TOjuli ≤ 1.2 (Bbl art. 4.149b, new dwellings). Q29 ran
+on 1.2.
+
+| | needs nothing | needs T **or** V | N alone |
+|---|---|---|---|
+| Claude haiku / sonnet / opus 5.5 | ✅ 5/5 from the bare field | — | — |
+| Claude Haiku **4.5** | ❌ **0/5** ("3.59 hours", "low risk") | T 5/5, V 5/5 | **5/5** |
+| GPT-6-astra | ✅ 4/5 | — | — |
+| GPT-6-luna | ❌ 3/5 | T 5/5, V 5/5 | **1/5** |
+| Mistral Vibe **Work** (GLM 5.3, self-reported in HD2) | ❌ **1/6** Snel, 0/2 Denken | T 6/7, V 5/6 | 1/6, or it searches the web |
+| Mistral Vibe **Code** (Mistral Large 4) | ✅ 2/2 from the bare field | — | — |
+
+- T and V are **substitutes**: either alone reaches the ceiling, and adding the other buys nothing.
+- **The 4.5 → 5.5 step is the model, not the setup:** same fixture, bare field 0/5 → 5/5.
+- **N alone fixed Haiku 4.5 (5/5) but not GPT-6-luna (1/5) or Mistral.** Elsewhere it fixes the
+  explanation: without it, Mistral called 3.59 "uur", "K" and "degree-hours" while getting the
+  yes right.
+- **V does not overfit.** It flipped correctly on 1.4, 1.0 and 0 (36/36). Opus even refused to
+  echo "no risk" at 0, because it found a TOjuli of exactly 0 implausible.
+- GPT's larger loss is **not calling the tool**: luna in 59% of runs, terra in 44%, with `thin`'s
+  one-line description.
+
+> **Ship the threshold (sourced) or the verdict; name the field for the explanation. And check
+> where a threshold comes from before you write it into three servers and an eval.**
+
 ### The strongest single result
 
 `wrong-unit` asks for the area of flat 28A. The thin schema has no `huisletter`

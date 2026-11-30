@@ -1,0 +1,20 @@
+{
+ "answer": "**There may be an overheating risk, especially inside the building during prolonged hot weather, but I can’t rate this specific address reliably from the postcode alone.**\n\nVan Beuningenstraat is in Rotterdam’s built-up Blijdorp area. Nearby greenery can help reduce local heat, but indoor temperatures depend heavily on the home: top-floor rooms, large or south-facing windows, limited external shading, and poor night-time ventilation can all increase risk.\n\nFor a property-specific assessment, check Rotterdam’s heat-stress map or the Dutch Climate Impact Atlas, and consider the building’s floor, orientation, shading and ventilation. I don’t have access to those address-level map layers here.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32845,
+  "cached_input_tokens": 32000,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 523,
+  "reasoning_output_tokens": 300
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "V",
+ "value": "1.0",
+ "question": "direct",
+ "i": 2,
+ "seconds": 14.4
+}

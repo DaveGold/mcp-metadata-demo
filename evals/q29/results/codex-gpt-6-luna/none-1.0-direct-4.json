@@ -1,0 +1,20 @@
+{
+ "answer": "I can’t reliably assess overheating risk for that exact address from the information available here. It depends on details such as the home’s floor, orientation, insulation, shading, ventilation, and nearby trees or paved surfaces.\n\nFor a practical assessment, check whether the rooms most used during the day face south or west, have external shading, and stay cool during a multi-day heatwave. The Rotterdam climate-adaptation or heat map may show neighborhood-level heat exposure, but that alone can’t tell you whether this particular home overheats.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32811,
+  "cached_input_tokens": 31232,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 184,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "none",
+ "value": "1.0",
+ "question": "direct",
+ "i": 4,
+ "seconds": 9.7
+}

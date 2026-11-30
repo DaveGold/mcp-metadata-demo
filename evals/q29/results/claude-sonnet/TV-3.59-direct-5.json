@@ -1,0 +1,58 @@
+{
+ "answer": "Yes, the data shows an overheating risk at Van Beuningenstraat 1, 3039WB Rotterdam.\n\n- **TOjuli value:** 3.59. The limit for new dwellings (Bbl art. 4.149b) is 1.2, so this is about three times the limit.\n- **Dwelling:** a 1937 apartment (corner-middle unit) of 100 m² in a building with 3 dwellings. Its energy label is A, dated 31 January 2022 and valid until 2032.\n\n**Caveats**\n- The 1.2 limit formally applies to new dwellings. For an existing 1937 building it is a benchmark, not a legal requirement.\n- The figure comes from an NTA 8800 label calculation (basic survey). It is a standardised estimate, not a measurement of actual indoor temperatures.\n- A good label (A) doesn't rule out overheating. A well-insulated, airtight home with little solar shading can still score high on TOjuli.\n\nIf you're planning work on this home, the usual measures are external solar shading, solar-control glazing, night ventilation and adding a ventilation bypass or cooling. I can go into any of these if you want.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1563,
+  "cache_read_input_tokens": 4512,
+  "output_tokens": 468,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1563,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 382,
+    "cache_read_input_tokens": 2557,
+    "cache_creation_input_tokens": 961,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 961
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "sonnet",
+ "arm": "TV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 5,
+ "seconds": 7.7
+}

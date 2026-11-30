@@ -1,0 +1,42 @@
+{
+ "answer": "**Yes.** The building record for Van Beuningenstraat 1 reports an overheating indicator of **3.59**, which the lookup flags as above the limit.\n\nThis is a calculated indicator from the apartment’s energy assessment, recorded on 31 January 2022. It signals a risk; it does not establish how hot the apartment actually gets. The record also lists energy label A, which does not rule out summer overheating.\n\nExternal shading and ventilation can help reduce the risk. If you need to assess the severity, an indoor temperature measurement or a more detailed overheating calculation would be a useful next step.\n\nSource: Dutch building profile lookup, based on the registered NTA 8800 energy assessment.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "address": "Van Beuningenstraat 1, 3039WB Rotterdam"
+   },
+   "command": null,
+   "status": "completed"
+  },
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 110140,
+  "cached_input_tokens": 107392,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 387,
+  "reasoning_output_tokens": 36
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "NV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 1,
+ "seconds": 20.0
+}

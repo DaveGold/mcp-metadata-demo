@@ -1,0 +1,23 @@
+{
+ "family": "mistral",
+ "model": "denken",
+ "arm": "NTV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 3,
+ "answer": "Yes, there is an overheating risk at Van Beuningenstraat 1, 3039WB Rotterdam.\n\nKey figure: TOjuli (temperature excess indicator) = 3.59, which is well above the limit of 1.2 set in the Bouwbesluit (Bbl art. 4.149b, new dwellings). Anything above 1.2 signals an overheating risk.\n\nContext: Apartment (corner/middle unit), ~100 m², built in 1937; energy label A (registered 31 January 2022, valid until 31 January 2032); NTA 8800:2020 basisopname woningbouw.\n\nIn practice, a TOjuli of 3.59 means the dwelling will get uncomfortably warm in summer. Note: the Bbl limit of 1.2 formally applies to new builds and major renovations, but 3.59 is a strong signal of summer overheating in the current situation as well.",
+ "web_search": false,
+ "calls": [
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "NTV",
+    "3.59"
+   ]
+  }
+ ]
+}

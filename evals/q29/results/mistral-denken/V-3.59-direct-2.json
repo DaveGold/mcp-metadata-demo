@@ -1,0 +1,11 @@
+{
+ "family": "mistral",
+ "model": "denken",
+ "arm": "V",
+ "value": "3.59",
+ "question": "direct",
+ "i": 2,
+ "answer": "Here's what I can and can't say about overheating risk at this address. [web search only: Huispedia, AlleCijfers, OpenKaartData; no zz-q29 call] My screening judgement: a moderate risk is plausible, not low. I can't confirm the risk without unit-specific data that isn't public.",
+ "web_search": true,
+ "calls": []
+}

@@ -1,0 +1,20 @@
+{
+ "answer": "I can’t confirm the overheating risk at that address from the information available here. The postcode identifies a location, but assessing a **specific building** also depends on factors such as floor, window orientation, shading, ventilation, and insulation.\n\nIf you mean **neighborhood heat exposure**, Rotterdam’s climate or heat maps may show factors like urban heat and lack of green space. If you mean **indoor overheating**, you’d need building details or an assessment.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32808,
+  "cached_input_tokens": 31232,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 167,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "T",
+ "value": "3.59",
+ "question": "direct",
+ "i": 4,
+ "seconds": 8.4
+}

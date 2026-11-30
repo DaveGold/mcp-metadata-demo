@@ -1,0 +1,32 @@
+{
+ "answer": "I can’t determine an annual number of overheating hours from the available building data. For Van Beuningenstraat 1, the record flags **overheating risk: above the limit** and reports a temperature-exceedance value of **3.59**. That value is not a count of hours per year.\n\nThe record describes a 100 m² apartment, built in 1937, with an energy label of A; its energy assessment dates from January 2022. An hourly estimate would require a separate thermal simulation or monitoring data.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 50962,
+  "cached_input_tokens": 46464,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 395,
+  "reasoning_output_tokens": 157
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "V",
+ "value": "3.59",
+ "question": "hours",
+ "i": 1,
+ "seconds": 14.8
+}

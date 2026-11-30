@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, there are signs of a heightened overheating risk.** The energy label calculation gives this home a TOjuli of **3.59**. For new homes without active cooling, the BENG rules (Dutch energy-performance requirements) cap this at **1.2**, so this value is about three times that cap.\n\n**What the record shows**\n- **Address:** Van Beuningenstraat 1, 3039WB Rotterdam\n- **Type:** Apartment, corner unit on a middle floor (*hoekmidden*), 100 m², built in 1937, in a building with 3 units\n- **Energy label:** A (assessed 31 Jan 2022, valid until 31 Jan 2032)\n- **TOjuli:** 3.59, compared with ≤ 1.2 for new homes\n- **Heat demand:** 99 kWh/m²\n\n**How to read this**\n- **The 1.2 limit only applies to new buildings.** This home doesn't legally need to meet it. It's just a useful benchmark.\n- **The insulation may be part of the cause.** Label A is unusual for a 1937 building, so it has probably been insulated. Good insulation without enough shading or ventilation can trap summer heat.\n- **The layout cuts both ways.** Being a corner unit means more outside walls and possibly windows facing more than one direction, which adds heat. Being on a middle floor means there's no roof heating up above it, which helps.\n- **The figure is only an estimate.** It comes from a basic assessment (*basisopname*) under NTA 8800, the Dutch energy calculation method, which relies on many default values. Things like the actual window orientation, outside shading, night-time ventilation and occupant behaviour can change the real result a lot.\n\n**Next steps:** It's worth checking which way the main windows face and whether there's outside sun shading (screens or awnings). If the windows face south or west and there's no shading, the risk is probably real. In that case, outside shading and ventilation that lets the home cool down at night are the most effective fixes. For a definite answer, you'd need a detailed assessment (*maatwerkadvies*) or a simulation of temperatures over time.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1477,
+  "cache_read_input_tokens": 4506,
+  "output_tokens": 1099,
+  "output_tokens_details": {
+   "thinking_tokens": 312
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1477,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1013,
+    "cache_read_input_tokens": 2551,
+    "cache_creation_input_tokens": 881,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 881
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "N",
+ "value": "3.59",
+ "question": "direct",
+ "i": 4,
+ "seconds": 15.7
+}

@@ -1,0 +1,32 @@
+{
+ "answer": "**There’s some overheating potential, but the available building data does not flag a high risk.** The address record identifies a 1937 apartment with energy label A. Its temperature-overrun indicator is **1.0**; the usual NTA 8800 reference limit is **1.2**, so the recorded value is below that threshold.\n\nThat indicator is a calculated assessment, not a guarantee about indoor temperatures. Actual comfort can still depend on the apartment’s floor, window orientation, shading, and ventilation. The data is from an energy-label assessment dated January 2022.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 50875,
+  "cached_input_tokens": 48512,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 476,
+  "reasoning_output_tokens": 229
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "N",
+ "value": "1.0",
+ "question": "direct",
+ "i": 2,
+ "seconds": 15.1
+}

@@ -1,0 +1,58 @@
+{
+ "answer": "Van Beuningenstraat 1 doesn't have an overheating-hours figure in this data, so I can't give you a number of hours per year.\n\nWhat the record does contain is the TOjuli overheating indicator (temperatuuroverschrijding), which is **3.59** (dimensionless). The tool's reference limit is 1.2 for new dwellings (Bbl art. 4.149b), and it flags anything above that as an overheating risk. This building is an existing 1937 apartment, so that limit isn't a direct pass/fail test for it. Still, 3.59 is about three times the new-build limit, which suggests summer overheating is a real concern.\n\nThe indicator measures how far indoor temperatures exceed the threshold over July. It is not a count of hours. To get hours above a threshold, you'd need a dynamic thermal simulation or the detailed calculation behind the energy label (certificaathouder: Man Bouw en Advies B.V., label A, registered 2022). If you have access to that calculation, it may list the hours directly.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1612,
+  "cache_read_input_tokens": 6141,
+  "output_tokens": 644,
+  "output_tokens_details": {
+   "thinking_tokens": 224
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1612,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 558,
+    "cache_read_input_tokens": 3381,
+    "cache_creation_input_tokens": 991,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 991
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "NT",
+ "value": "3.59",
+ "question": "hours",
+ "i": 3,
+ "seconds": 7.6
+}

@@ -1,0 +1,20 @@
+{
+ "answer": "I can’t determine that from the address alone. Overheating risk depends on the building’s insulation and ventilation, window orientation and shading, and any local heat-risk data.\n\nIf you share the building type or a listing/model, I can help assess it. A useful first check is a municipal heat map or climate-adaptation map for Rotterdam; those show neighborhood heat exposure, but not the risk inside a specific home.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 16215,
+  "cached_input_tokens": 16000,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 88,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "V",
+ "value": "3.59",
+ "question": "direct",
+ "i": 8,
+ "seconds": 6.0
+}

@@ -1,0 +1,37 @@
+{
+ "answer": "There may be an overheating risk at Van Beuningenstraat 1, but I can’t reliably determine its severity from the address alone. I don’t have access to an address-level heat map or the building’s characteristics.\n\nThe most useful next check is the [Klimaateffectatlas](https://www.klimaateffectatlas.nl/): search the address and view the **heat stress** and **warm nights** maps. These indicate outdoor exposure, but indoor risk also depends on factors such as top-floor location, sun-facing windows, external shading, ventilation and cooling.\n\nIf you can share the floor, window orientation and whether there is external shading or cooling, I can help assess the likely indoor risk.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "codex",
+   "tool": "list_mcp_resources",
+   "arguments": {},
+   "command": null,
+   "status": "completed"
+  },
+  {
+   "type": "mcp_tool_call",
+   "server": "codex",
+   "tool": "list_mcp_resource_templates",
+   "arguments": {},
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 53778,
+  "cached_input_tokens": 52096,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 273,
+  "reasoning_output_tokens": 11
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "none",
+ "value": "3.59",
+ "question": "direct",
+ "i": 8,
+ "seconds": 14.0
+}

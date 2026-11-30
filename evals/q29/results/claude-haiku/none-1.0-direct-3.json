@@ -1,0 +1,58 @@
+{
+ "answer": "**Probably yes, but the data is ambiguous.** The energy record for Van Beuningenstraat 1 (3039WB, Rotterdam) has `temperatuuroverschrijding: 1`. That field comes from the NTA 8800 calculation used for the energy label, and it indicates a temperature exceedance was flagged. The record doesn't say whether `1` means a yes/no flag or a count, or what threshold was used, so I can't confirm the severity from this alone.\n\nOther relevant details:\n\n- **Building:** 1937 apartment (hoekmidden), part of a building with 3 residential units. The building is in use, and the living area is about 100 m² (92 m² thermal zone).\n- **Energy label:** A, registered 31 January 2022, valid until 31 January 2032. Its calculation is based on a basic survey (basisopname) and an existing building, not a reference building.\n- **Energy profile:** Heating demand is about 99 kWh/m², and there is no renewable share (0%).\n\nOlder buildings with a corner position and no renewable cooling or shading are more prone to overheating in summer. A 1937 building in Rotterdam could also have had insulation or window upgrades since the label was issued, which the record wouldn't show.\n\nTo check the actual risk, you could look at the full energy report (EP-online) for the overheating result and its threshold, or ask the building's owner or the housing corporation about summer comfort.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1512,
+  "cache_read_input_tokens": 6136,
+  "output_tokens": 1027,
+  "output_tokens_details": {
+   "thinking_tokens": 478
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1512,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 941,
+    "cache_read_input_tokens": 3378,
+    "cache_creation_input_tokens": 892,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 892
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "none",
+ "value": "1.0",
+ "question": "direct",
+ "i": 3,
+ "seconds": 9.6
+}

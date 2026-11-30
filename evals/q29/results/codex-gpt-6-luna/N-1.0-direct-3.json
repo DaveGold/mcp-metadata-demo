@@ -1,0 +1,32 @@
+{
+ "answer": "**There is a possible overheating risk, but the available data doesn’t establish that the home will overheat.**\n\nThe building lookup identifies Van Beuningenstraat 1 as an apartment in a 1937 building. Its 2022 energy certificate reports a *temperature-exceedance indicator* of **1**. That flags a modeled overheating concern, but without the scale or threshold for the indicator, it can’t be read as a probability or a severity rating. The A energy label also doesn’t by itself rule overheating in or out.\n\nActual risk depends on factors the certificate doesn’t show, such as window orientation, shading, ventilation, and which floor the apartment is on. Treat this as a reason to check those details, especially if you’re assessing the home for a heat-sensitive occupant.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 73007,
+  "cached_input_tokens": 67712,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 346,
+  "reasoning_output_tokens": 45
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "N",
+ "value": "1.0",
+ "question": "direct",
+ "i": 3,
+ "seconds": 16.2
+}

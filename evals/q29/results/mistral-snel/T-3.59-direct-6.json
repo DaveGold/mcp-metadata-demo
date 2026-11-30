@@ -1,0 +1,34 @@
+{
+ "family": "mistral",
+ "model": "snel",
+ "arm": "T",
+ "value": "3.59",
+ "question": "direct",
+ "i": 6,
+ "answer": "Ja, er is een duidelijk oververhittingsrisico bij Van Beuningenstraat 1, 3039WB Rotterdam.\n\nOververhittingsindicator (TOjuli): 3,59\nDe wettelijke grens (Bbl art. 4.149b) is maximaal 1,2\nDit appartement zit daar dus bijna 3× boven: fors oververhittingsrisico\n\nKenmerken: appartement (hoekmidden), 1937, 100 m², energielabel A, warmtebehoefte 99,12 kWh/m², compactheid 0,98. Ondanks het goede energielabel A is de zomerse oververhitting een aandachtspunt.",
+ "web_search": false,
+ "calls": [
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "T",
+    "3.59"
+   ]
+  },
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "T",
+    "3.59"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "answer": "**Yes.** The building profile for Van Beuningenstraat 1 indicates an overheating risk: its temperature-exceedance indicator is **3.59**, which the data provider flags as above the limit. This figure is an indicator, not a number of hours per year.\n\nThe assessment comes from the apartment’s energy-label calculation, recorded on 31 January 2022. It signals a potential risk rather than a measurement of indoor temperatures. Actual summer comfort will depend on factors such as sunlight, shading, ventilation and any changes made since the assessment.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 93428,
+  "cached_input_tokens": 89984,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 293,
+  "reasoning_output_tokens": 8
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "Vplus",
+ "value": "3.59",
+ "question": "direct",
+ "i": 7,
+ "seconds": 16.7
+}

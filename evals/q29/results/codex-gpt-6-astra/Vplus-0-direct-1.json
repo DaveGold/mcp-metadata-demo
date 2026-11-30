@@ -1,0 +1,40 @@
+{
+ "answer": "**The available building record does not flag an overheating risk** at Van Beuningenstraat 1, 3039WB Rotterdam.\n\nThe registered overheating indicator is **0**, reported as within the limit. This is an indicator, **not hours of overheating per year**. It comes from the energy assessment dated **31 January 2022**, which records energy label **A**.\n\nThis is a calculated assessment, not measured indoor temperatures. The apartment can still become hot during a heatwave, depending on sunlight, shading and ventilation. Neighbourhood heat exposure was not verified.",
+ "calls": [
+  {
+   "type": "command_execution",
+   "server": null,
+   "tool": null,
+   "arguments": null,
+   "command": "/bin/zsh -lc \"curl -I --max-time 15 'https://www.klimaateffectatlas.nl'\"",
+   "status": "failed"
+  },
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 88569,
+  "cached_input_tokens": 85760,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 377,
+  "reasoning_output_tokens": 15
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-astra",
+ "arm": "Vplus",
+ "value": "0",
+ "question": "direct",
+ "i": 1,
+ "seconds": 21.8
+}

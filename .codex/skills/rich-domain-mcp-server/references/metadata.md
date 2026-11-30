@@ -30,7 +30,7 @@ sentence about it.
 ```
 oppervlakte_m2                        → oppervlakte_bag_verblijfsobject_m2      (scope)
 berekend_energieverbruik_kwh_m2       → energieverbruik_berekend_niet_gemeten_kwh_m2  (reads as metered [N2])
-temperatuuroverschrijding             → temperatuuroverschrijding_indicator_eenheidloos (unit invented [N5])
+temperatuuroverschrijding             → temperatuuroverschrijding_tojuli_k   (unit invented [N5]; K, not unitless [Q29])
 gasNormalizationFactor                → fullYearGasNormalizationFactor          (only valid for a full year [Q12])
 ```
 

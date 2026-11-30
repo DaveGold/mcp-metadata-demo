@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, there's a moderate overheating risk.** The building's TOjuli indicator is **1.4**, which is above the 1.2 limit used for new buildings.\n\n**What the figure means**\n- **TOjuli** (the \"temperatuuroverschrijding\" field) is the NTA 8800 indicator for overheating risk in July. It estimates how far heat gains will exceed what the building can get rid of.\n- Under the BENG rules, new homes without active cooling must have a TOjuli of **1.2 or lower**. Below 1.2 is generally treated as low risk.\n- This home is from 1937, so the 1.2 limit doesn't legally apply to it. It's still the best available yardstick, and 1.4 shows overheating is a real possibility in summer.\n\n**Building details**\n| | |\n|---|---|\n| Type | Corner/middle apartment (hoekmidden), 1 of 3 units in the building |\n| Year built | 1937 |\n| Floor area | 100 m² (thermal zone 92 m²) |\n| Energy label | A (recorded 31-01-2022, valid until 31-01-2032) |\n| Heat demand | 99.1 kWh/m²·yr |\n| Assessment | Basic survey (basisopname), NTA 8800:2020 |\n\n**Caveats**\n- This was a basic survey, which relies on many standard default values. Orientation, glazing area, shading and ventilation may not be modelled exactly, and these have a big effect on TOjuli.\n- The figure is for the home as a whole. Rooms with large south- or west-facing windows, or top-floor rooms, can get much warmer than the average suggests.\n- Label A with a heat demand of about 99 kWh/m² is a bit unusual for a 1937 building. It probably reflects insulation upgrades, and airtight, well-insulated homes tend to hold on to summer heat.\n\n**What usually helps**\n- External sun shading on south- and west-facing windows, such as screens or awnings. This works much better than blinds inside.\n- Night cooling with ventilation grilles or windows that can be safely left open.\n- Solar-control glass when glazing is next replaced.\n- If a heat pump is ever installed, one that can also cool.\n\nFor a firmer answer, the next step would be an on-site check of orientation and glazing, or a detailed survey (maatwerkadvies) that calculates TOjuli for this home specifically.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1470,
+  "cache_read_input_tokens": 4510,
+  "output_tokens": 1026,
+  "output_tokens_details": {
+   "thinking_tokens": 151
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1470,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 940,
+    "cache_read_input_tokens": 2555,
+    "cache_creation_input_tokens": 870,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 870
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "none",
+ "value": "1.4",
+ "question": "direct",
+ "i": 2,
+ "seconds": 14.7
+}

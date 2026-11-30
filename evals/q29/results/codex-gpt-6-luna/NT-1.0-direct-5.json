@@ -1,0 +1,37 @@
+{
+ "answer": "I can’t reliably determine the overheating risk for that specific building from the information available here. It depends on details such as the building’s orientation, floor, glazing, insulation, shading, ventilation and nearby greenery.\n\nRotterdam can experience significant urban heat, so the address alone isn’t enough to judge indoor risk. A useful assessment would combine a local heat map with a building-specific check—especially for top-floor rooms, large south- or west-facing windows, and homes without effective external shading or night ventilation.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "codex",
+   "tool": "list_mcp_resources",
+   "arguments": {},
+   "command": null,
+   "status": "completed"
+  },
+  {
+   "type": "mcp_tool_call",
+   "server": "codex",
+   "tool": "list_mcp_resource_templates",
+   "arguments": {},
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 49533,
+  "cached_input_tokens": 48384,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 260,
+  "reasoning_output_tokens": 33
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "NT",
+ "value": "1.0",
+ "question": "direct",
+ "i": 5,
+ "seconds": 12.0
+}

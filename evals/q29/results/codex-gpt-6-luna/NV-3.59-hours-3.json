@@ -1,0 +1,32 @@
+{
+ "answer": "The available building data flags **overheating risk above the limit**, with a temperature exceedance indicator of **3.59**. It does **not** report how many hours per year the home overheats, so I can’t give an annual hours figure from this data.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 67889,
+  "cached_input_tokens": 62976,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 229,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "NV",
+ "value": "3.59",
+ "question": "hours",
+ "i": 3,
+ "seconds": 15.6
+}

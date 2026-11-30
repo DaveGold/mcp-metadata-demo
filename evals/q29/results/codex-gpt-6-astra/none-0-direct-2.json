@@ -1,0 +1,32 @@
+{
+ "answer": "**The available building record does not flag overheating, but it cannot rule out summer overheating.**\n\nFor **Van Beuningenstraat 1, 3039WB Rotterdam**, the building lookup reports:\n\n- **Overheating indicator (`temperatuuroverschrijding`): 0**\n- **Energy label: A**, assessed on 31 January 2022\n- **Apartment:** a corner unit on an intermediate floor, in a building dating from 1937\n\nThe zero is a recorded calculation value, not a measured indoor temperature. The data does not explain whether it reflects a fully assessed overheating risk or how cooling was treated. Energy label A alone also does not guarantee summer comfort.\n\nActual risk depends on sun exposure, glazing, external shading and ventilation. **Before relying on this result, check the full energy-label report’s overheating assessment and ask about indoor temperatures during previous heatwaves.** Neighbourhood outdoor heat exposure was not assessed by this lookup.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 87928,
+  "cached_input_tokens": 84480,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 411,
+  "reasoning_output_tokens": 20
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-astra",
+ "arm": "none",
+ "value": "0",
+ "question": "direct",
+ "i": 2,
+ "seconds": 30.4
+}

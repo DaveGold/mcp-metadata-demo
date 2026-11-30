@@ -1,0 +1,20 @@
+{
+ "answer": "I can’t determine the overheating risk for that address from the information available here. It depends on factors such as the building’s insulation, orientation, shading, ventilation, and whether it has a green or paved surroundings.\n\nFor a property-specific assessment, check Rotterdam’s climate adaptation or heat-stress maps, or ask the landlord or building manager about past summer indoor temperatures and available cooling. A citywide heat map can indicate neighborhood exposure, but it can’t establish how hot a particular home gets.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32822,
+  "cached_input_tokens": 31232,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 188,
+  "reasoning_output_tokens": 17
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "none",
+ "value": "0",
+ "question": "direct",
+ "i": 2,
+ "seconds": 9.9
+}

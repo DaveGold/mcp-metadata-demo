@@ -1,0 +1,58 @@
+{
+ "answer": "**No, the energy label doesn't show an overheating risk here, but it's a rough check rather than a definitive answer.**\n\n**What the data shows**\n- **TOjuli (temperatuuroverschrijding): 1.00 K.** The new-build limit (BENG/Bbl) is 1.20 K, so this is under it.\n- The figure comes from the NTA 8800 energy label (label A, recorded 31 Jan 2022, valid until 31 Jan 2032) by Man Bouw en Advies B.V.\n\n**About the building**\n- Apartment from 1937, about 100 m² (92 m² thermal zone), in a building with 3 units.\n- It's a \"hoekmidden\" unit: a corner apartment on a middle floor.\n- Heat demand is 99 kWh/m² per year, and it has no renewable energy share.\n\n**How much weight to give it**\n1. **The 1.20 K limit only legally applies to new builds.** For an existing 1937 building, TOjuli is just an indicator. It doesn't mean the building passes a requirement.\n2. **This was a basic survey (basisopname).** It uses standard values for things like orientation, glazing and shading, not a detailed thermal simulation. A round 1.00 is also typical of a simplified result.\n3. **It's still close to the limit.** A corner unit with windows on two sides can get noticeably warm, especially if it faces south or west, has no outside shading, or has had insulation added without better ventilation.\n\nIf overheating really matters here (for example, before a renovation or adding insulation), I'd check on site how the windows face, what shading there is and whether night cooling is possible. A TO-juli calculation or a GTO/thermal comfort simulation would give a more reliable answer.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1496,
+  "cache_read_input_tokens": 4515,
+  "output_tokens": 852,
+  "output_tokens_details": {
+   "thinking_tokens": 199
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1496,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 766,
+    "cache_read_input_tokens": 2560,
+    "cache_creation_input_tokens": 891,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 891
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "V",
+ "value": "1.0",
+ "question": "direct",
+ "i": 3,
+ "seconds": 13.7
+}

@@ -1,0 +1,32 @@
+{
+ "answer": "Yes. The building data lookup flags **overheating risk above the limit** for Van Beuningenstraat 1, Rotterdam.\n\nThe record describes a 1937 apartment of about 100 m², with an energy label of A. Its reported temperature-overrun value is **3.59**. That is a building-level screening result; it doesn’t show which rooms are affected or how often they overheat.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 73003,
+  "cached_input_tokens": 51712,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 255,
+  "reasoning_output_tokens": 27
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "V",
+ "value": "3.59",
+ "question": "direct",
+ "i": 2,
+ "seconds": 13.5
+}

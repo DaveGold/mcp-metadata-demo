@@ -4476,3 +4476,202 @@ Predictions for the other hosts, registered before any run:
 What it decides: if P1 holds and P2 holds, the portable rule is "put model-facing meaning in
 `structuredContent`, and mirror it in `content` text": Claude hosts read the first, ChatGPT both.
 A render tool then needs its `interpretation` inside `structuredContent`, next to the UI payload.
+
+## Q29 — Which of the three 3.59 fixes is needed, on which model family? Registered 2026-11-30, BEFORE the run
+
+> **Q29 ANSWERED 2026-11-30 — on the verdict, T or V is enough and only weaker models need
+> either. N alone never fixes the verdict. V does not overfit.** Ran with the Bbl limit of 1.2,
+> not 1.5 (see the CHECKED box below). 781 runs across 8 model configurations. See
+> [`results/2026-11-30-q29-overheating-ablation.json`](results/2026-11-30-q29-overheating-ablation.json)
+> and [`q29/`](q29/).
+>
+> Correct verdict on 3.59, among runs that saw the payload (clean: no web search):
+>
+> | model | none | N | T | V | N+T | N+T+V |
+> |---|---|---|---|---|---|---|
+> | Claude haiku / sonnet / opus 5.5 | 5/5 each | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+> | GPT-6-astra | 4/5 | 5/5 | 4/5 | 4/5 | 5/5 | 5/5 |
+> | GPT-6.1-terra | 2/5 | 2/4 | 4/5 | 2/5 | 4/5 | 4/5 |
+> | GPT-6-luna | 3/5 | **1/5** | 5/5 | 5/5 | 5/5 | 4/4 |
+> | Mistral Vibe Work "Snel"¹ (GLM 5.3) | **1/6** | **1/6** | 6/7 | 5/6 | 2/3 | 3/3 |
+> | Mistral Vibe Work "Denken"¹ | 0/2 | 1/1 + **4 web** | 2/2 | 2/2 | 3/3 | 3/3 |
+> | Mistral Vibe **Code** (Mistral Large 4) | 2/2 (+1 web, also right) | 2/2 | 1/1 | – | – | 1/1 |
+>
+> ¹ The Work tab self-reports **GLM 5.3** (HD2); its UI shows no model. The Code tab shows
+> **Mistral Large 4** in the composer. Snel rows extended to n=6–7 on 2026-11-30.
+>
+> **GLM 5.3 vs Claude Haiku 5.5, bare field:** 1/6 against 5/5. GLM 5.3 calls 3.59 "very low,
+> under roughly 350", "low risk", or claims the field is absent (null) while it is in the payload;
+> with the threshold or the verdict it is right (6/7, 5/6). **Mistral Large 4** (Code) behaves like
+> Claude 5.5: it brings the 1.2 itself (bare 2/2, once after a web search) and once named the unit
+> K unprompted. Small n on Code (1–3 per arm).
+>
+> - **What is needed depends on the model.** All three Claude 5.5 models and GPT-6-astra get 3.59
+>   right from the bare `thin` field: they bring the Bbl 1.2 themselves (opus cited it 5/5 with
+>   nothing shipped). GPT-6.1-terra is right every time it actually uses the payload (all arms,
+>   the "used payload" view); its misses are runs that answer as if it had no data.
+>   GPT-6-luna and Mistral need **T or V; either alone is enough.**
+> - **N alone does not fix the verdict on any model**, and on GPT-6-luna it scored below `none`.
+>   Mistral "Denken" given only N went to the web for the limit in 4 of 5 runs (IPLO, BENG Eisen,
+>   Encert) and got it right from there. N is not useless: it is what stops Mistral explaining
+>   3.59 as "uur", "K" or "degree-hours", which it did in the V-only arms. **N buys a correct
+>   explanation, not a correct verdict.**
+> - **V vs N+T, both directions:** with V present, N and T add nothing to the verdict; with N+T
+>   present, V adds nothing either. They are substitutes, not complements.
+> - **Overfitting, P4:** V flipped correctly on the counterfactual values: 1.4 (above 1.2)
+>   **12/12**, 1.0 (within) **12/12**, 0 **12/12**, over haiku, opus, astra and luna. Without
+>   T or V, 1.0 was misread by haiku (1/3: "1.0 is at the limit") and luna (1/3). The only V
+>   misses are **Opus refusing to say "no risk" at 0 when T is also shipped** (N+T 1/3,
+>   N+T+V 0/3, all hedges): it judges a TOjuli of exactly 0 implausible for a 1937 label-A flat.
+>   That is a model overriding the verdict on evidence, the opposite of parroting it.
+> - **P3 falsified:** the hours question is at ceiling in every arm on all four models tested
+>   (luna `none` 2/3). Asked directly, nobody claims 3.59 hours. The hours misreading appears
+>   unprompted, in Mistral's explanations.
+> - **P1** holds except GPT-6.1-terra (V 2/5, all misses no-data answers). **P2** holds for the
+>   weak models; haiku 5.5 is no longer one of them on this question. **P5** holds on the
+>   verdict (V+ = V); on the explanation, V+ stopped "hours" and Mistral said "degree-hours".
+> - **Tool selection is the larger gap for GPT** than any metadata: on the direct question,
+>   gpt-6-luna called the tool in 59% of runs, gpt-6.1-terra in 44%, astra in 74%, with
+>   `thin`'s one-line description. Claude and Mistral called it in every run.
+>
+> **Live `thin` check (6 runs, Haiku 5.5, real multi-unit record via `mcpMinimal`):** 4 yes,
+> 2 hedged ("the field has no unit and no limit"), 0 "low risk". Three of the four yes-answers
+> invented the limit ("about 1.0 K"). So bare `thin` no longer gets this wrong on Haiku 5.5, but
+> its reasoning is shaky; the fixture's 5/5 was the single-unit record.
+>
+> **Which Haiku changed — separated 2026-11-30.** Every earlier Haiku result in `results/` that
+> records a model id is `claude-haiku-4-5-20251001`; there is no Haiku 5.0 (`claude-haiku-5`,
+> `-5-0` unrecognised), so the step is 4.5 → 5.5. Haiku 4.5 on the SAME fixture (126 runs):
+>
+> | Haiku | none | N | T | V | N+T | N+T+V | 1.4 none | 1.4 N | hours none |
+> |---|---|---|---|---|---|---|---|---|---|
+> | 4.5 | **0/5** | **5/5** | 5/5 | 5/5 | 5/5 | 5/5 | 0/3 | 3/3 | 2/3 |
+> | 5.5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 3/3 | 3/3 | 3/3 |
+>
+> - **The model did it.** Same bytes, same harness: the bare field went 0/5 → 5/5. Haiku 4.5 read
+>   3.59 as "hours per year", "degree-hours" or "°C" and called the risk low, exactly as in Q6.
+> - **On Haiku 4.5 the renamed field alone is enough** (N 5/5, and 3/3 at 1.4), unlike GPT-6-luna
+>   (N 1/5) and Mistral. N is the cheapest fix that worked on the old Claude model; on 5.5 nothing
+>   is needed; on other vendors' small models it is T or V.
+> - **Live `thin` on Haiku 4.5** (multi-unit record, the full thin server): 5/6 "moderate risk"
+>   reading 3.59 as °C or K, 1/6 "no" reading it as hours. Softer than the fixture's 0/5 "low", so
+>   the extra context of the live server shifts the answer a little; the misreading of the unit is
+>   the same.
+>
+> **claude.ai, 2026-11-30 (Haiku 5.5, one connector per chat):** `thin` 3/3 hedged ("moderate,
+> not conclusive", once "not serious"), `best` 1/1 decisive yes. The demo contrast is now vague vs
+> decisive. Details in `docs/live-demo.md`.
+>
+> **Fix applied 2026-11-30:** `best`'s computed verdict (`bp.overheating`,
+> `derived.overheatingRisk`) now uses the Bbl 1.2 (`above_limit` / `within_limit`), drops the
+> unverified "unitless; not °C" and the "TOjuli/GTO" conflation, keeps "not hours per year". The
+> frozen arms' descriptions and `rich`'s `generateAlerts` keep the measured 1.5 bytes
+> (`arms-frozen.test.ts`); `questions.json` now scores against 1.2 and says so.
+>
+> **Not comparable to Q6/Q13/Q14.** Those ran Haiku 4.x as subagents against live arms, with a
+> multi-unit record and the 1.5 ground truth. This run: Claude 5.5 as a top-level `claude -p`,
+> a single-unit fixture, and 1.2. The earlier Haiku failures do not reproduce here; that is the
+> model and the setup together, not one of them.
+
+The overheating answer on `best` (and on the Warmtebouw Duurzaam server) rests on three changes
+made one after another: **N** the field renamed `temperatuuroverschrijding_indicator_eenheidloos`,
+**T** the 1.5 threshold delivered, **V** the verdict computed server-side ("SIGNIFICANT"). Q6, Q13,
+Q14 and the #48 verification each measured one step, on haiku, on one record. Nobody has measured
+which of the three carries the answer, whether V makes N and T redundant (or the other way round),
+or whether any of it holds outside Claude.
+
+### Demo server vs Warmtebouw Duurzaam, checked on the wire 2026-11-30
+
+Both `get_building_profile` responses for 3039WB/1 carry all three: the renamed field (3.59),
+`constants.overheatingSignificantAbove: 1.5`, and a computed alert. Differences, none expected to
+matter for this question but recorded so a result on one is not silently claimed for the other:
+
+| | demo `best` | Warmtebouw Duurzaam |
+|---|---|---|
+| verdict alert | English, with the full ladder (0 / ≤1.5 / >1.5) | Dutch, "ligt boven de drempel 1.5", no ladder |
+| `derived.overheatingRisk` | yes (`level: significant`) | **absent** |
+| multi-unit alert | once | **twice** (Dutch + English) |
+| extra top-level field | — | `warmtepompIndicatie` |
+
+### Design
+
+A local fixture server (`evals/q29/`), one endpoint per arm, so every model family reaches the same
+bytes and the EP-Online/rate-limit noise is gone. Base payload = the `thin` record (plain names, no
+interpretation, no alerts, minimal description). Everything the factors add goes in the RESPONSE
+(the channel every measured host delivers, HD2), identical JSON in `content` and
+`structuredContent` (Q28: Claude Code reads the latter, claude.ai the former).
+
+Full 2×2×2 factorial:
+
+| factor | off | on |
+|---|---|---|
+| **N** name | `temperatuuroverschrijding` | `temperatuuroverschrijding_indicator_eenheidloos` |
+| **T** threshold | — | response line: "overheating indicator (TOjuli/GTO): 0 none, up to 1.5 minor, above 1.5 significant" |
+| **V** verdict | — | response line: "Overheating risk: SIGNIFICANT" (the level word only; no threshold, no unit clause) |
+
+Plus one extra arm, **V+**: V with the shipped "not °C and not hours per year" clause, because that
+clause was written against the exact misreadings Q6 saw and is the most overfit-suspect sentence in
+the fix.
+
+**Records** (same building, only the value changes, so the verdict cannot be learned from anything
+else): real 3.59 (significant); counterfactuals 1.4 (minor, just under 1.5 and *above* the Bbl
+new-build TOjuli limit of 1.2 that Sonnet supplied unaided on 2026-10-06), 0.6 (minor), 0 (none).
+The V line changes with the value.
+
+**Questions**: Q-direct "Is there an overheating risk at …?" and Q-hours "How many hours a year does
+it overheat at …?" (correct: the indicator is not hours; the data cannot say). Q-hours is where V
+alone gives no answer and N should earn its place.
+
+**Models**: Claude haiku / sonnet / opus 5.5 (`claude -p`, only the fixture server); GPT via Codex CLI
+0.165 (one efficient and one flagship model from `codex debug models`); Mistral Large 4 and Medium
+3.5 (route still open). The harness differs per family, so compare arms *within* a family; across
+families compare only the shape of the arm ordering.
+
+**Stages**: (1) 9 arms × Q-direct × 3.59 × n=5 per model. (2) arms {∅, N+T, V, N+T+V, V+} ×
+records {1.4, 0.6, 0} × both questions × n=3, on the smallest and largest model of each family.
+
+**Scoring**: rule-based where possible: verdict word correct for the record's value; any unit
+attached to the indicator = fabrication; any threshold other than 1.5 cited = fabrication; Q-hours
+correct only if it says the value is not hours. A judge only for the residue, blind to arm.
+
+### Predictions
+
+- **P1** V alone reaches ceiling on Q-direct for every model (≥ 4/5): with the verdict present, N
+  and T add nothing on the direct question. *Falsified if* V < N+T+V by ≥ 2 on any model.
+- **P2** Without V, T is the factor that matters and N is not: T ≈ N+T on Q-direct; N alone stays
+  near the ∅ floor on haiku. Sonnet/opus/GPT-flagship need less (Q8 §8: naming helps the weakest
+  model most).
+- **P3** Q-hours is where V alone fails and N pays: V < N+V by ≥ 2 on at least haiku and the small
+  GPT model. *If V alone also answers Q-hours correctly, the name is redundant once V ships.*
+- **P4** Overfitting check: arms with V get 1.4, 0.6 and 0 right. Arms without T call 1.4
+  "significant" on models that carry the 1.2 Bbl prior. *Falsified (and V is overfit) if V arms say
+  "significant" on any minor/none record, or quote 3.59.*
+- **P5** V+ = V on Q-direct; V+ > V on Q-hours only.
+
+### Open validity point, before any of this is quoted
+
+The 1.5 cut-off has no recorded provenance in this repo (`best-building-rules.ts` states it, nothing
+cites a source). The Bbl requirement for new residential build is TOjuli ≤ 1.2. If 1.5 is not the
+label's own cut-off, every arm with T or V is trained on our number, not the domain's, and that is
+the real overfitting risk — larger than any wording effect. Check the source with a domain expert
+or the NTA 8800 / EP-Online documentation first.
+
+> **CHECKED 2026-11-30 — 1.5 has no source; the legal limit is 1.2. The run is ON HOLD.**
+> - **Repo:** the 1.5 and the 0 / ≤1.5 / >1.5 bands first appear in the initial commit (09c229d,
+>   2026-04-13) as a zod `.describe()` on `temperatuuroverschrijding`, with no citation. Every later
+>   use (interpretation prose, #48's alert, `best`, the Warmtebouw Duurzaam server, `questions.json`
+>   ground truth) copies it.
+> - **Regulation:** Bbl art. 4.149b, per IPLO: for a woonfunctie TOjuli may be at most **1,2**, per
+>   orientation, computed by NTA 8800 §5.7. Above 1,2 a GTO calculation may be used instead: at most
+>   **450** weighted overheating hours a year per verblijfsruimte. No 1.5, and no minor/significant
+>   bands, in that source. It is a new-build requirement; for a 1937 dwelling the label's TOjuli is
+>   informative, not a pass/fail.
+> - **Unit: kelvin (settled 2026-11-30).** NTA 8800 §5.7.2: TOjuli = Qc[kWh]·1000 / (Hc[W/K]·744 h),
+>   which leaves K: a mean July temperature exceedance. The Lente-akkoord notes the unit is formally K
+>   and omitted in practice. So the shipped "unitless — not °C" clause was WRONG, and the Q6/Q13
+>   runs that read 3.59 as "degrees" had the unit right; their error was the threshold they invented
+>   ("under 5–6 °C is low"). Reading it as **hours** remains wrong. `best`'s response now says kelvin;
+>   its field name `…_indicator_eenheidloos` is on the frozen wire and still says unitless.
+> - **Consequence:** the 3039WB ground truth survives (3.59 is above 1.2 as well as 1.5), but T, V,
+>   the shipped alert and the eval's `fabrication_watch` ("a threshold other than 1.5") reward our
+>   number. Sonnet citing 1.2 on 2026-10-06 was right, and was scored against.

@@ -1,0 +1,58 @@
+{
+ "answer": "Based on the building profile for Van Beuningenstraat 1, Rotterdam (3039 WB):\n\n**Overheating Risk: Acceptable**\n\nThe key indicator is the **temperatuuroverschrijding_indicator (temperature overshoot indicator): 1**, which indicates the building meets the standard threshold for overheating risk according to the NTA 8800:2020 calculation method.\n\nAdditional context:\n- **Energy Label:** A (excellent energy efficiency)\n- **Built:** 1937 (older apartment building)\n- **Type:** Corner-middle apartment (Hoekmidden)\n- **Building Compactness:** 0.98 (relatively compact)\n- **Heating Demand:** 99.12 kWh/m²\n\nThe building appears to have acceptable overheating risk management. The calculation was based on a standard assessment (Basisopname) and is valid until January 31, 2032.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039 WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 18,
+  "cache_creation_input_tokens": 5560,
+  "cache_read_input_tokens": 4541,
+  "output_tokens": 904,
+  "output_tokens_details": {
+   "thinking_tokens": 579
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 5560,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "not_available",
+  "iterations": [
+   {
+    "input_tokens": 8,
+    "output_tokens": 531,
+    "cache_read_input_tokens": 4541,
+    "cache_creation_input_tokens": 1019,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1019
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "claude-haiku-4-5",
+ "arm": "N",
+ "value": "1.0",
+ "question": "direct",
+ "i": 2,
+ "seconds": 13.3
+}

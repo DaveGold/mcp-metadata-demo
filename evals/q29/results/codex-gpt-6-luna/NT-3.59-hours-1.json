@@ -1,0 +1,32 @@
+{
+ "answer": "There isn’t an annual overheating-hours figure in the available building data. For this address, the recorded **TOjuli overheating indicator is 3.59**. That’s a dimensionless risk indicator, not a number of hours; it is above the **1.2** limit used for new dwellings.\n\nTo estimate hours per year above a chosen indoor temperature, such as 26°C, you’d need an hourly building-temperature simulation with details like orientation, windows, shading, ventilation and occupancy.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 73488,
+  "cached_input_tokens": 67200,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 438,
+  "reasoning_output_tokens": 197
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "NT",
+ "value": "3.59",
+ "question": "hours",
+ "i": 1,
+ "seconds": 17.0
+}

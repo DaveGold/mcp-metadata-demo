@@ -1,0 +1,20 @@
+{
+ "answer": "I can’t determine whether **Van Beuningenstraat 1, 3039 WB Rotterdam** has a significant overheating risk from the address alone. I don’t have access here to an address-specific heat-risk assessment or the building’s characteristics.\n\nThe risk depends in particular on the floor and roof, window size and orientation, external shading, ventilation and whether the building can cool down overnight. An upper-floor space under a flat roof with large unshaded west-facing windows would be a concern.\n\nFor an initial location check, look up the address in the [Klimaateffectatlas](https://www.klimaateffectatlas.nl/) and examine its heat maps. Those show exposure in the surrounding area; they do **not** establish the indoor risk. For a building-specific answer, a summer overheating assessment using the building’s plans and ventilation details is needed.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 35657,
+  "cached_input_tokens": 34944,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 278,
+  "reasoning_output_tokens": 29
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "NT",
+ "value": "3.59",
+ "question": "direct",
+ "i": 2,
+ "seconds": 11.3
+}

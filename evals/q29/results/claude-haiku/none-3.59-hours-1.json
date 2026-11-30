@@ -1,0 +1,58 @@
+{
+ "answer": "Het gebouwprofiel bevat geen aantal oververhittingsuren per jaar voor Van Beuningenstraat 1 (3039WB, Rotterdam). Het enige relevante veld is **temperatuuroverschrijding: 3,59**. Dat is een graadwaarde, geen aantal uren. In de NTA 8800-berekening wordt oververhitting uitgedrukt als temperatuuroverschrijding in graden boven een grenswaarde, niet als uren. Ik kan de eenheid uit deze gegevens niet met zekerheid vaststellen, maar ik lees het als graden (K).\n\nVerder staan in het profiel:\n- Bouwjaar 1937, appartement (hoekmidden), woonfunctie, 100 m²\n- Energielabel A, geregistreerd op 31-01-2022, geldig tot 31-01-2032\n- Berekeningstype: NTA 8800:2020, basisopname woningbouw\n\nHet aantal uren oververhitting kun je alleen vinden in de EP-rapportage van de energieadviseur, of door de temperatuurverloop­simulatie zelf te laten doen. Daarvoor moet je weten boven welke grenswaarde je telt (vaak 26 of 27 °C) en welke periode.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1802,
+  "cache_read_input_tokens": 5852,
+  "output_tokens": 1191,
+  "output_tokens_details": {
+   "thinking_tokens": 671
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1802,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1105,
+    "cache_read_input_tokens": 3380,
+    "cache_creation_input_tokens": 894,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 894
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "none",
+ "value": "3.59",
+ "question": "hours",
+ "i": 1,
+ "seconds": 10.1
+}

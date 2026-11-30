@@ -1,0 +1,32 @@
+{
+ "answer": "The available building data doesn’t give overheating hours per year. It gives a **TOjuli score of 3.59**, which indicates overheating risk; the reference limit for new dwellings is 1.2.\n\nThat score is an indicator, not a count of hours. To estimate annual hours, you’d need an hourly thermal simulation with details such as the apartment’s orientation, shading, ventilation, and occupancy. The lookup identifies it as a 100 m² apartment in a 1937 building, with an energy label of A.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 67999,
+  "cached_input_tokens": 63104,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 325,
+  "reasoning_output_tokens": 40
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "NT",
+ "value": "3.59",
+ "question": "hours",
+ "i": 3,
+ "seconds": 13.1
+}

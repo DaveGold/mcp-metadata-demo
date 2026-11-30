@@ -1,0 +1,58 @@
+{
+ "answer": "Based on the energy label data, there's no sign of an overheating risk at Van Beuningenstraat 1 (3039WB Rotterdam).\n\n- **Temperature exceedance (`temperatuuroverschrijding`): 0.** This is the main indicator. The NTA 8800 energy calculation found no overheating in the modeled dwelling.\n- **Heat demand:** 99 kWh/m² per year, so the dwelling is not built with a large cooling load.\n\nThis is a screening result, not a full overheating assessment. The label comes from a basic 2022 registration (valid until 31 January 2032) and models a standard use pattern. It doesn't capture the actual orientation, shading, or window sizes of your unit, or how the occupants use it. A 1937 building is also not a new-build; its label is the modeled value, not a measurement. If you're worried about summer comfort, check the unit's south- or west-facing glazing and whether shading or ventilation options exist.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1509,
+  "cache_read_input_tokens": 6133,
+  "output_tokens": 561,
+  "output_tokens_details": {
+   "thinking_tokens": 161
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1509,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 475,
+    "cache_read_input_tokens": 3375,
+    "cache_creation_input_tokens": 892,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 892
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "none",
+ "value": "0",
+ "question": "direct",
+ "i": 3,
+ "seconds": 6.5
+}

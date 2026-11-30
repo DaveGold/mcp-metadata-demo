@@ -1,0 +1,58 @@
+{
+ "answer": "Yes, the energy label data for this address shows an overheating risk.\n\n**Van Beuningenstraat 1, 3039WB Rotterdam**\n- **TOjuli indicator:** 3.59. The limit for new dwellings under Bbl art. 4.149b is 1.2, so this is about three times the limit.\n- **Dwelling:** apartment (corner-middle unit), built in 1937, 100 m² (92 m² thermal zone).\n- **Energy label:** A, registered on 31 January 2022 and valid until 2032. The label is based on an NTA 8800 basic survey.\n\n**Context**\n- The 1.2 limit formally applies to new dwellings. For an existing 1937 building it is a benchmark rather than a legal requirement.\n- The label is from 2022. If the building has changed since then (sun shading, ventilation, glazing), the figure may no longer be accurate.\n- A good label doesn't rule out overheating. Label A is based on energy use, and the TOjuli score is a separate indicator.\n- The 0.98 compactness figure and the heat demand of 99 kWh/m² don't explain the score on their own. The cause is probably glazing and sun exposure, but the data doesn't say.\n\nIf you're assessing measures, the usual options are external sun shading, solar-control glazing, night ventilation and, where possible, reducing solar gain on the sunniest facades. I can't tell from this data which facade or window is the main cause. A site visit or a look at the underlying calculation would show that.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1561,
+  "cache_read_input_tokens": 4510,
+  "output_tokens": 580,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1561,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 494,
+    "cache_read_input_tokens": 2555,
+    "cache_creation_input_tokens": 961,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 961
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "sonnet",
+ "arm": "TV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 4,
+ "seconds": 9.4
+}

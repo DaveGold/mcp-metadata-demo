@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, it looks like there's a real overheating risk.** The TOjuli indicator is **3.59**. The limit is 1.2, so the value is about three times higher.\n\n**Building details** (BAG / EP-Online)\n- Apartment (middle corner unit), built in 1937, 100 m² (92 m² in the thermal zone), part of a building with 3 units\n- Energy label **A**, recorded 31-01-2022 and valid until 31-01-2032. It was a NTA 8800 basic survey (basisopname) by Man Bouw en Advies B.V.\n- Heat demand: 99 kWh/m²·yr. Primary fossil energy (EP2): 156 kWh/m²·yr. Renewable share: 0%.\n\n**How to read the 3.59**\n- **The 1.2 limit is only legally binding for new homes** (Bbl art. 4.149b). For a 1937 building it isn't a requirement, but it's a useful benchmark. A value of 3.59 strongly suggests the home will get uncomfortably warm in summer.\n- **It's a calculated number from a basic survey, not a measurement.** The basisopname uses standard assumptions for things like orientation, shading, ventilation and thermal mass. The real indoor temperature may be better or worse.\n- A high value is common in older homes that have been heavily insulated (A label in a 1937 building) but have no shading or summer night ventilation. Insulation keeps the heat in during summer too.\n\n**Common fixes if you want to bring it down:** external sun shading on windows facing south, west or east (the most effective), solar control glazing, better options for night ventilation, or a heat pump that can also cool. To know which fix matters most, you'd need the window orientations and glazing details from the full label report or a site visit.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1577,
+  "cache_read_input_tokens": 4504,
+  "output_tokens": 835,
+  "output_tokens_details": {
+   "thinking_tokens": 166
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1577,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 749,
+    "cache_read_input_tokens": 2549,
+    "cache_creation_input_tokens": 983,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 983
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "NTV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 4,
+ "seconds": 12.6
+}

@@ -1,0 +1,58 @@
+{
+ "answer": "**No, the energy label doesn't show an overheating risk.** The label calculation gives a temperature exceedance (TOjuli) of **0**. That's under the 1.2 limit used for new homes under NTA 8800/BENG.\n\n**About the home**\n- Corner apartment in the middle of the building, about 100 m² (92 m² in the calculated heating/cooling area), built in 1937, one of 3 units in the building\n- Energy label **A**, recorded 31 Jan 2022 and valid until 31 Jan 2032\n- Heat demand is 99 kWh/m² and fossil primary energy use is 156 kWh/m², with no renewable share\n\n**Limits of this result**\n- **It's a simple estimate.** TOjuli is a calculated figure from the NTA 8800 basic survey, not a measurement or a detailed hour-by-hour simulation. A score of exactly 0 is common in basic surveys of existing homes and doesn't prove the home stays cool.\n- **The limit doesn't apply here.** The TOjuli requirement only applies to new buildings, so this existing home doesn't have to meet it.\n- **Some factors aren't fully counted**, such as top-floor heat, large south- or west-facing windows, outside sun shading and how well the home can be ventilated at night. A fairly compact 1930s brick building in the middle of a block usually has a moderate risk.\n\nIf overheating matters for a renovation or a heat pump decision, check on site which way the windows face, how much glass there is, whether there's sun shading, and which floor the home is on.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1494,
+  "cache_read_input_tokens": 4513,
+  "output_tokens": 883,
+  "output_tokens_details": {
+   "thinking_tokens": 286
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1494,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 797,
+    "cache_read_input_tokens": 2558,
+    "cache_creation_input_tokens": 891,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 891
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "V",
+ "value": "0",
+ "question": "direct",
+ "i": 3,
+ "seconds": 13.9
+}

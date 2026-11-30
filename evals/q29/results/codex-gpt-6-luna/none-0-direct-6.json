@@ -1,0 +1,20 @@
+{
+ "answer": "I can’t determine a reliable overheating risk for that specific address from the information available here. An address alone doesn’t reveal how the building performs in hot weather.\n\nA useful first estimate would need details such as the floor and orientation, shading, window size, insulation, ventilation, and whether it has external blinds or cooling. Rotterdam’s neighborhood-level heat maps can indicate whether the area is more exposed to urban heat, but they can’t confirm whether this particular home overheats.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32825,
+  "cached_input_tokens": 32000,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 187,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "none",
+ "value": "0",
+ "question": "direct",
+ "i": 6,
+ "seconds": 8.8
+}

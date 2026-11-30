@@ -1,0 +1,32 @@
+{
+ "answer": "Op basis van de beschikbare gebouwgegevens lijkt het **berekende risico op temperatuuroverschrijding laag**: voor Van Beuningenstraat 1 staat *temperatuuroverschrijding: 0* in de energieprestatieberekening. De woning heeft energielabel A.\n\nDat is geen garantie dat het binnen tijdens een hittegolf koel blijft. De berekening dateert uit 2022 en zegt weinig over de situatie in een specifiek appartement. Verdieping, raamrichting, zonwering en ventilatie kunnen het risico flink beïnvloeden.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 50875,
+  "cached_input_tokens": 46976,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 302,
+  "reasoning_output_tokens": 32
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "none",
+ "value": "0",
+ "question": "direct",
+ "i": 3,
+ "seconds": 13.7
+}

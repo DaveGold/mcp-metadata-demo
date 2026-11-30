@@ -1,0 +1,20 @@
+{
+ "answer": "I can’t verify the overheating risk for that specific building from the information available here. A postcode or neighborhood assessment can indicate **outdoor heat exposure**, but indoor overheating depends on details such as the building’s orientation, glazing, shading, ventilation, insulation, and top-floor location.\n\nIf you share the building type and any details about its windows, shading, or ventilation, I can help make a preliminary assessment. For a reliable result, a building-specific overheating calculation or monitoring during hot weather would be needed.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32816,
+  "cached_input_tokens": 31232,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 185,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "none",
+ "value": "1.0",
+ "question": "direct",
+ "i": 3,
+ "seconds": 11.0
+}

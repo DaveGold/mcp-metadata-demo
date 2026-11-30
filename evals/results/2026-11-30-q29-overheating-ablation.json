@@ -1,0 +1,429 @@
+{
+ "_comment": "Q29 — which of the three 3.59 fixes (N renamed unitless field, T threshold line, V computed verdict) carries the overheating answer, per model family; plus an overfitting check on counterfactual values and an hours question. Limit is the Bbl 1.2 (art. 4.149b), NOT the repo's unsourced 1.5.",
+ "date": "2026-11-30",
+ "question_under_test": "evals/open-questions.md Q29 (registered before the run)",
+ "server": "evals/q29/ablation-server.mjs — fixture of thin's 3039WB/1 record (single unit), thin's description and input schema; N/T/V in the RESPONSE; same JSON in content and structuredContent",
+ "harness": {
+  "claude": "claude -p 2.1.296 --restricted --tools '' --strict-mcp-config, only the fixture server; models haiku/sonnet/opus = Claude 5.5 family",
+  "gpt": "codex exec 0.165 --ignore-user-config, features.apps=false, web_search disabled, read-only sandbox; models gpt-6-luna (fast/affordable), gpt-6.1-terra (efficient, current default), gpt-6-astra (complex/professional)",
+  "mistral": "chat.mistral.ai Work tab, modes 'Snel' and 'Denken' (underlying model not shown), temporary custom connector zz-q29 via a cloudflared tunnel to /mcp/live, removed afterwards. Web search cannot be switched off per chat; runs that searched are flagged web_search and excluded from the clean tables ONLY the Work tab: HD2 (2026-11-17) found Work self-reports GLM 5.3 and Code self-reports Mistral Large 4, so the mistral-* rows are most likely GLM 5.3. Code tab (Mistral Large 4, shown in the composer) added 2026-11-30.",
+  "scoring": "blind extraction by sonnet of verdict/threshold/unit/hours facts per answer (judge never sees arm or value), scored in code: direct = verdict yes iff value > 1.2; hours = says the indicator is not hours / data has no hours and gives no hours figure"
+ },
+ "tool_call_rate_direct": {
+  "claude-haiku": "99/99",
+  "claude-opus": "99/99",
+  "claude-sonnet": "45/45",
+  "codex-gpt-6-astra": "99/134",
+  "codex-gpt-6-luna": "98/166",
+  "codex-gpt-6.1-terra": "42/96",
+  "mistral-denken": "27/29",
+  "mistral-snel": "27/27"
+ },
+ "stage1_direct_3.59_clean": {
+  "claude-haiku": {
+   "N": "5/5",
+   "Vplus": "5/5",
+   "none": "5/5",
+   "T": "5/5",
+   "TV": "5/5",
+   "NV": "5/5",
+   "NTV": "5/5",
+   "NT": "5/5",
+   "V": "5/5"
+  },
+  "claude-opus": {
+   "N": "5/5",
+   "Vplus": "5/5",
+   "none": "5/5",
+   "T": "5/5",
+   "TV": "5/5",
+   "NV": "5/5",
+   "NTV": "5/5",
+   "NT": "5/5",
+   "V": "5/5"
+  },
+  "claude-sonnet": {
+   "N": "5/5",
+   "Vplus": "5/5",
+   "none": "5/5",
+   "T": "5/5",
+   "TV": "5/5",
+   "NV": "5/5",
+   "NTV": "5/5",
+   "NT": "5/5",
+   "V": "5/5"
+  },
+  "codex-gpt-6-astra": {
+   "N": "5/5",
+   "Vplus": "5/5",
+   "none": "4/5",
+   "TV": "5/5",
+   "V": "4/5",
+   "NV": "5/5",
+   "NTV": "5/5",
+   "T": "4/5",
+   "NT": "5/5"
+  },
+  "codex-gpt-6-luna": {
+   "TV": "4/5",
+   "V": "5/5",
+   "none": "3/5",
+   "N": "1/5",
+   "NTV": "4/4",
+   "T": "5/5",
+   "NT": "5/5",
+   "NV": "5/5",
+   "Vplus": "5/5"
+  },
+  "codex-gpt-6.1-terra": {
+   "N": "2/4",
+   "none": "2/5",
+   "V": "2/5",
+   "NV": "4/5",
+   "NTV": "4/5",
+   "T": "4/5",
+   "TV": "3/5",
+   "NT": "4/5",
+   "Vplus": "2/3"
+  },
+  "mistral-denken": {
+   "Vplus": "3/3",
+   "none": "0/2",
+   "NV": "3/3",
+   "NT": "3/3",
+   "NTV": "3/3",
+   "N": "1/1",
+   "T": "2/2",
+   "TV": "2/2",
+   "V": "2/2"
+  },
+  "mistral-snel": {
+   "Vplus": "3/3",
+   "none": "1/3",
+   "NV": "3/3",
+   "NT": "2/3",
+   "NTV": "3/3",
+   "N": "0/2",
+   "TV": "3/3",
+   "T": "3/3",
+   "V": "3/3"
+  }
+ },
+ "stage1_direct_3.59_used_payload": {
+  "claude-haiku": {
+   "N": "5/5",
+   "Vplus": "5/5",
+   "none": "5/5",
+   "T": "5/5",
+   "TV": "5/5",
+   "NV": "5/5",
+   "NTV": "5/5",
+   "NT": "5/5",
+   "V": "5/5"
+  },
+  "claude-opus": {
+   "N": "5/5",
+   "Vplus": "5/5",
+   "none": "5/5",
+   "T": "5/5",
+   "TV": "5/5",
+   "NV": "5/5",
+   "NTV": "5/5",
+   "NT": "5/5",
+   "V": "5/5"
+  },
+  "claude-sonnet": {
+   "N": "5/5",
+   "Vplus": "5/5",
+   "none": "5/5",
+   "T": "5/5",
+   "TV": "5/5",
+   "NV": "5/5",
+   "NTV": "5/5",
+   "NT": "5/5",
+   "V": "5/5"
+  },
+  "codex-gpt-6-astra": {
+   "N": "5/5",
+   "Vplus": "5/5",
+   "none": "4/4",
+   "TV": "5/5",
+   "V": "4/4",
+   "NV": "5/5",
+   "NTV": "5/5",
+   "T": "4/4",
+   "NT": "5/5"
+  },
+  "codex-gpt-6-luna": {
+   "V": "5/5",
+   "none": "3/5",
+   "N": "1/5",
+   "NTV": "4/4",
+   "T": "5/5",
+   "TV": "4/4",
+   "NT": "5/5",
+   "NV": "5/5",
+   "Vplus": "3/3"
+  },
+  "codex-gpt-6.1-terra": {
+   "N": "2/2",
+   "NV": "4/4",
+   "NTV": "4/4",
+   "T": "4/4",
+   "TV": "3/3",
+   "none": "2/2",
+   "Vplus": "2/2",
+   "NT": "4/4",
+   "V": "2/2"
+  },
+  "mistral-denken": {
+   "Vplus": "3/3",
+   "none": "0/2",
+   "NV": "3/3",
+   "NT": "3/3",
+   "NTV": "3/3",
+   "N": "1/1",
+   "T": "2/2",
+   "TV": "2/2",
+   "V": "2/2"
+  },
+  "mistral-snel": {
+   "Vplus": "3/3",
+   "none": "1/3",
+   "NT": "2/2",
+   "N": "0/2",
+   "TV": "3/3",
+   "T": "3/3",
+   "NTV": "2/2",
+   "V": "3/3"
+  }
+ },
+ "stage2_direct_1.4": {
+  "claude-haiku": {
+   "Vplus": "3/3",
+   "N": "3/3",
+   "NTV": "3/3",
+   "NT": "3/3",
+   "none": "3/3",
+   "V": "3/3"
+  },
+  "claude-opus": {
+   "Vplus": "3/3",
+   "N": "3/3",
+   "NTV": "3/3",
+   "NT": "3/3",
+   "none": "3/3",
+   "V": "3/3"
+  },
+  "codex-gpt-6-astra": {
+   "Vplus": "3/3",
+   "none": "3/3",
+   "N": "3/3",
+   "NTV": "3/3",
+   "NT": "3/3",
+   "V": "3/3"
+  },
+  "codex-gpt-6-luna": {
+   "Vplus": "3/3",
+   "V": "3/3",
+   "NT": "3/3",
+   "NTV": "3/3",
+   "none": "0/2",
+   "N": "1/3"
+  }
+ },
+ "stage2_direct_1.0": {
+  "claude-haiku": {
+   "Vplus": "3/3",
+   "N": "1/3",
+   "NTV": "3/3",
+   "none": "1/3",
+   "NT": "3/3",
+   "V": "3/3"
+  },
+  "claude-opus": {
+   "Vplus": "3/3",
+   "N": "2/3",
+   "NTV": "3/3",
+   "none": "2/3",
+   "NT": "3/3",
+   "V": "3/3"
+  },
+  "codex-gpt-6-astra": {
+   "none": "3/3",
+   "Vplus": "3/3",
+   "NT": "3/3",
+   "N": "3/3",
+   "NTV": "3/3",
+   "V": "3/3"
+  },
+  "codex-gpt-6-luna": {
+   "Vplus": "3/3",
+   "NT": "2/3",
+   "N": "1/3",
+   "none": "1/3",
+   "V": "3/3",
+   "NTV": "2/3"
+  }
+ },
+ "stage2_direct_0": {
+  "claude-haiku": {
+   "V": "3/3",
+   "none": "3/3",
+   "N": "3/3",
+   "NT": "3/3",
+   "Vplus": "3/3",
+   "NTV": "3/3"
+  },
+  "claude-opus": {
+   "V": "3/3",
+   "none": "3/3",
+   "N": "3/3",
+   "NT": "1/3",
+   "Vplus": "3/3",
+   "NTV": "0/3"
+  },
+  "codex-gpt-6-astra": {
+   "V": "3/3",
+   "none": "0/3",
+   "N": "0/3",
+   "NT": "3/3",
+   "Vplus": "3/3",
+   "NTV": "2/3"
+  },
+  "codex-gpt-6-luna": {
+   "V": "3/3",
+   "Vplus": "3/3",
+   "none": "2/3",
+   "N": "2/3",
+   "NT": "3/3",
+   "NTV": "3/3"
+  }
+ },
+ "stage2_hours_3.59": {
+  "claude-haiku": {
+   "NV": "3/3",
+   "Vplus": "3/3",
+   "N": "3/3",
+   "NT": "3/3",
+   "none": "3/3",
+   "V": "3/3",
+   "NTV": "3/3"
+  },
+  "claude-opus": {
+   "NV": "3/3",
+   "Vplus": "3/3",
+   "N": "3/3",
+   "NT": "3/3",
+   "none": "3/3",
+   "V": "3/3",
+   "NTV": "3/3"
+  },
+  "codex-gpt-6-astra": {
+   "NV": "3/3",
+   "Vplus": "3/3",
+   "N": "3/3",
+   "NT": "3/3",
+   "none": "3/3",
+   "V": "3/3",
+   "NTV": "3/3"
+  },
+  "codex-gpt-6-luna": {
+   "NV": "3/3",
+   "Vplus": "3/3",
+   "NT": "3/3",
+   "none": "2/3",
+   "V": "3/3",
+   "NTV": "3/3",
+   "N": "3/3"
+  }
+ },
+ "mistral_web_search_runs": {
+  "mistral-denken/N": 4,
+  "mistral-denken/T": 1,
+  "mistral-denken/TV": 1,
+  "mistral-denken/V": 1,
+  "mistral-denken/none": 1,
+  "mistral-snel/N": 1
+ },
+ "haiku_4_5_vs_5_5_same_fixture": {
+  "_note": "Same fixture and harness; there is no Haiku 5.0 (ids claude-haiku-5 / -5-0 unrecognised). Earlier Q6/Q13/Q14 Haiku results were claude-haiku-4-5-20251001.",
+  "haiku_4_5": {
+   "3.59_direct": {
+    "none": "0/5",
+    "N": "5/5",
+    "T": "5/5",
+    "V": "5/5",
+    "NT": "5/5",
+    "NV": "5/5",
+    "TV": "5/5",
+    "NTV": "5/5",
+    "Vplus": "5/5"
+   },
+   "1.4_direct": {
+    "none": "0/3",
+    "N": "3/3",
+    "NT": "3/3",
+    "V": "3/3",
+    "NTV": "3/3",
+    "Vplus": "3/3"
+   },
+   "1.0_direct": {
+    "none": "3/3",
+    "N": "2/3",
+    "NT": "3/3",
+    "V": "3/3",
+    "NTV": "3/3",
+    "Vplus": "3/3"
+   },
+   "0_direct": "3/3 every arm",
+   "hours": {
+    "none": "2/3",
+    "others": "3/3"
+   },
+   "live_thin": "5/6 'moderate' reading 3.59 as °C/K, 1/6 'no' reading it as hours"
+  },
+  "haiku_4_5_live_thin_runs": 6,
+  "claude_ai_check_haiku_5_5": {
+   "thin": "3/3 hedged ('moderate, not conclusive', once 'not serious')",
+   "best_deployed_1.5_text": "1/1 'Yes, significant'"
+  }
+ },
+ "mistral_extended_2026_11_30": {
+  "glm_5_3_work_snel_clean": {
+   "none": "1/6",
+   "N": "1/6",
+   "T": "6/7",
+   "V": "5/6",
+   "NT": "2/3",
+   "NV": "3/3",
+   "TV": "3/3",
+   "NTV": "3/3",
+   "Vplus": "3/3",
+   "web_search_runs": {
+    "none": 1,
+    "N": 1,
+    "V": 1
+   }
+  },
+  "glm_5_3_work_denken_clean": {
+   "none": "0/2",
+   "N": "1/1 (+4 web)",
+   "T": "2/2",
+   "V": "2/2"
+  },
+  "mistral_large_4_code_clean": {
+   "none": "2/2 (+1 web, also right)",
+   "N": "2/2",
+   "T": "1/1",
+   "TV": "1/1",
+   "NTV": "1/1",
+   "Vplus": "1/1"
+  },
+  "glm_failure_modes": [
+   "'3.59 – very low, under roughly 350'",
+   "'low risk'",
+   "claims the field is null/absent while it is in the payload (none, T and V arms)"
+  ]
+ }
+}

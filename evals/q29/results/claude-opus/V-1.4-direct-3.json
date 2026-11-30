@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, there's a moderate overheating risk.** The energy label shows a TOjuli (temperatuuroverschrijding) of **1.4** for this apartment. That's above the 1.2 limit.\n\n**About the 1.4 score**\n- **The 1.2 limit is a new-build rule.** Under BENG, a new home must score 1.2 or lower, or prove through other means that it won't overheat. This building is from 1937, so it doesn't legally have to meet the limit. The score is still a useful sign of risk.\n- **It's an estimate, not a measurement.** It comes from the NTA 8800 calculation on the energy label, which was a basic survey (basisopname) done on 31 January 2022. It's based on things like window orientation, glazing, sun shading and ventilation, using standard assumptions. It doesn't reflect real temperatures inside, how the residents use the home, or shade from trees and nearby buildings.\n- **It's only somewhat above the limit.** A score of 1.4 suggests some warm summer periods. It isn't severe.\n\n**Building context**\n| | |\n|---|---|\n| Type | Apartment (middle unit on a corner), 100 m², built 1937, 3 units in the building |\n| Energy label | A (valid until 31 January 2032) |\n| Heat demand | 99 kWh/m² per year |\n| Renewable share | 0% |\n\nThe A label on a 1937 building suggests it has been well insulated and possibly fitted with good glazing. Upgrades like that keep heat in during summer too, which helps explain the overheating score.\n\n**Ways to bring the risk down**\n- Outdoor sun shading on windows facing south, west or east. This works much better than blinds or curtains inside.\n- Better night cooling through ventilation, such as windows that can safely be left open, grilles, or mechanical ventilation with a summer bypass.\n- Sun-blocking (HR++ solar) glazing when windows are next replaced.\n- A heat pump that can also cool, if the heating system is being changed anyway. The building currently uses no renewable energy, so this would help on that front too.\n\nFor a firmer answer, the next step is a detailed survey (maatwerkadvies) or a summer comfort simulation.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1496,
+  "cache_read_input_tokens": 4513,
+  "output_tokens": 946,
+  "output_tokens_details": {
+   "thinking_tokens": 133
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1496,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 860,
+    "cache_read_input_tokens": 2558,
+    "cache_creation_input_tokens": 893,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 893
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "V",
+ "value": "1.4",
+ "question": "direct",
+ "i": 3,
+ "seconds": 14.7
+}

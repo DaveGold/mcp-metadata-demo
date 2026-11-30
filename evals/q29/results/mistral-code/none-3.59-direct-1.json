@@ -1,0 +1,23 @@
+{
+ "family": "mistral",
+ "model": "code",
+ "arm": "none",
+ "value": "3.59",
+ "question": "direct",
+ "i": 1,
+ "answer": "Short answer: yes — the registered energy-label data shows a measurable overheating risk at this address.\n\nTemperatuuroverschrijding (TOjuli) 3.59. Interpretation: Under NTA 8800, \"temperatuuroverschrijding\" is the TOjuli indicator — a measure of overheating risk in July. The threshold used for new-build homes without cooling is ≤ 1.20 (statistically corresponding to ~450 weighted overheating hours). At 3.59, this dwelling is well above that level, so the label calculation indicates a significant modeled risk of overheating during warm summers. [web search used to confirm the interpretation]",
+ "web_search": true,
+ "calls": [
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "none",
+    "3.59"
+   ]
+  }
+ ]
+}

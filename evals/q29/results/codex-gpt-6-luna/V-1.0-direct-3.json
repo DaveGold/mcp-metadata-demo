@@ -1,0 +1,20 @@
+{
+ "answer": "I can’t determine the overheating risk for that specific address from the information available here. A meaningful assessment needs building details such as floor, window orientation and size, shading, ventilation, and insulation.\n\nIn general, upper-floor rooms with large, unshaded south- or west-facing windows are more prone to overheating in Rotterdam summers. External shading, night ventilation, and limiting daytime sun can help. For a property-specific assessment, you’d need a building energy or overheating assessment using those details.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32825,
+  "cached_input_tokens": 32000,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 191,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "V",
+ "value": "1.0",
+ "question": "direct",
+ "i": 3,
+ "seconds": 10.3
+}

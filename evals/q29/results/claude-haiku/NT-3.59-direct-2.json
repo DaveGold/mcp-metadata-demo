@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, the data indicates a high overheating risk.** The building's TOjuli overheating indicator is **3.59**. The limit for new dwellings is 1.2 (Bbl art. 4.149b), and values above that count as an overheating risk. At 3.59, the building is about three times that limit.\n\nSome context:\n\n- **The limit is for new construction.** This is an existing 1937 apartment (hoekmidden, 100 m², 92 m² thermal zone), so the 1.2 limit doesn't legally apply to it. The value still shows the dwelling would likely get too hot in summer by the standard the Netherlands uses for new homes.\n- **The figure comes from the 2022 energy label**, which is valid until 31 January 2032. It is a calculated value from a basic survey, not a measurement of actual indoor temperatures.\n- **Other data for the building:** energy label A, bouwjaar 1937, and a compactness of 0.98. The label is strong on energy use but says nothing about summer comfort.\n\nIf you're assessing comfort or renovation options, the next steps would be to check actual summer temperatures in the unit and look at shading, ventilation, and night cooling. A detailed overheating calculation by an energy adviser would give a more reliable answer.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1616,
+  "cache_read_input_tokens": 6141,
+  "output_tokens": 695,
+  "output_tokens_details": {
+   "thinking_tokens": 199
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1616,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 609,
+    "cache_read_input_tokens": 3383,
+    "cache_creation_input_tokens": 991,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 991
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "NT",
+ "value": "3.59",
+ "question": "direct",
+ "i": 2,
+ "seconds": 7.5
+}

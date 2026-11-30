@@ -1,0 +1,37 @@
+{
+ "answer": "**Er is waarschijnlijk wel een verhoogde kans op hitte in de omgeving**, omdat dit een stedelijke locatie in Rotterdam is. Maar ik kan op basis van alleen het adres niet vaststellen of **het gebouw zelf** oververhit raakt. Dat hangt onder meer af van de verdieping, raamoriëntatie, zonwering, ventilatie en isolatie.\n\nVoor een locatiegerichte controle kun je de adreslocatie bekijken op de [Klimaateffectatlas](https://www.klimaateffectatlas.nl/), bij de kaartlagen voor hitte, zoals gevoelstemperatuur of het stedelijk hitte-eilandeffect. Die kaarten geven omgevingsrisico’s weer; ze voorspellen niet hoe warm het binnen wordt.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "codex",
+   "tool": "list_mcp_resource_templates",
+   "arguments": {},
+   "command": null,
+   "status": "completed"
+  },
+  {
+   "type": "mcp_tool_call",
+   "server": "codex",
+   "tool": "list_mcp_resources",
+   "arguments": {},
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 49615,
+  "cached_input_tokens": 48384,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 380,
+  "reasoning_output_tokens": 85
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "TV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 4,
+ "seconds": 13.5
+}

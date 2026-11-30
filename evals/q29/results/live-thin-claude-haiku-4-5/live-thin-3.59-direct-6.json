@@ -1,0 +1,18 @@
+{
+ "family": "live",
+ "model": "thin-claude-haiku-4-5",
+ "arm": "live-thin",
+ "value": "3.59",
+ "question": "direct",
+ "i": 6,
+ "answer": "Based on the building profile data, **there is no significant overheating risk** at Van Beuningenstraat 1 in Rotterdam.\n\nHere are the key indicators:\n\n- **Temperature overshoot (temperatuuroverschrijding): 3.59** — This is a low value, indicating minimal hours where indoor temperature exceeds comfort thresholds.\n- **Energy label: A** — Excellent thermal performance\n- **Heating demand: 99.12 kWh/m²** — Very low, typical of well-insulated buildings\n- **Building type**: Apartment built in 1937, corner-middle unit\n- **Compactness: 0.98** — Reasonably compact geometry that helps maintain stable temperatures\n\nThe 3.59 temperature overshoot figure is well within acceptable ranges for residential buildings in the Netherlands. This metric measures the degree of thermal discomfort hours in a year; the low value suggests the apartment maintains comfortable temperatures throughout most of the year without overheating issues.\n\nThe building appears to be in good thermal condition with no overheating risk.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ]
+}

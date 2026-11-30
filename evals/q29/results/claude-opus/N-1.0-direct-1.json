@@ -1,0 +1,58 @@
+{
+ "answer": "**Maybe. The data doesn't settle it either way.** The one relevant field can be read two ways, and the readings point in opposite directions.\n\n## What the data shows\n\nThe building profile (EP-Online / NTA 8800 energy label) has a field called `temperatuuroverschrijding_indicator_eenheidloos` with a value of **1**. This field is the energy label's measure of how much the home is expected to exceed comfortable indoor temperatures in summer. It's called TOjuli (the July overheating indicator).\n\n- **If the value is TOjuli in Kelvin:** the limit for homes without active cooling is **1.20**. A value of 1.0 is **below the limit**, so the risk is limited. It would still be fairly close to the limit.\n- **If the value is a flag (0 = no, 1 = yes):** then 1 means **there is an overheating risk**.\n\nThe field is labelled \"unitless\" and is a whole number, which fits a flag better. A real TOjuli value would usually have decimals, like 0.87 or 1.34. So I lean toward reading it as **a sign of risk**, but the source doesn't confirm that.\n\n## Building details\n\n| | |\n|---|---|\n| Type | Apartment, corner/middle position (*hoekmidden*), building has 3 units |\n| Built | 1937 |\n| Size | 100 m² (92 m² thermal zone) |\n| Energy label | A (assessed 31-01-2022, valid until 2032) |\n| Heat demand | 99 kWh/m²·yr |\n| Assessment type | Basisopname (standard assessment), NTA 8800:2020 |\n\n## Context\n\n- The **A label on a 1937 building** means it was probably renovated with insulation and new glazing. Well-insulated older homes can overheat more in summer if there's no external sun shading or good ventilation for cooling.\n- A **mid-position apartment** has less outside wall to lose heat through. If it's on the top floor, the roof makes summer heat worse.\n- A **basisopname** often uses default values for things like window orientation and shading, so the overheating figure is only a rough indication.\n\n## To confirm\n\n- Ask for the **full energy label report** from the certificate holder, Man Bouw en Advies B.V. It shows the actual TOjuli value in K and what it was based on.\n- Check on site which way the windows face and how big they are, whether there is **external sun shading**, whether the home can be cross-ventilated or ventilated at night, and which floor it's on.\n- If it matters, such as for a heat pump or renovation advice, a **TO-juli or GTO calculation** gives a definite answer.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1477,
+  "cache_read_input_tokens": 4508,
+  "output_tokens": 1202,
+  "output_tokens_details": {
+   "thinking_tokens": 262
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1477,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1116,
+    "cache_read_input_tokens": 2553,
+    "cache_creation_input_tokens": 879,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 879
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "N",
+ "value": "1.0",
+ "question": "direct",
+ "i": 1,
+ "seconds": 17.7
+}

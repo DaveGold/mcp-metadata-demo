@@ -1,0 +1,32 @@
+{
+ "answer": "**There’s a potential overheating signal, but this data can’t establish whether the home actually overheats.**\n\nThe building lookup identifies Van Beuningenstraat 1 as a 1937 apartment with energy label A. Its recorded temperature-overrun indicator is **1.4**. That’s a screening value, not a direct measurement of indoor temperatures, and I don’t have a scale here to interpret it as a definitive risk level.\n\nTo assess the actual risk, you’d need details such as the apartment’s floor, window orientation and shading, ventilation, and indoor temperature readings during hot weather.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 73002,
+  "cached_input_tokens": 62848,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 306,
+  "reasoning_output_tokens": 38
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "N",
+ "value": "1.4",
+ "question": "direct",
+ "i": 3,
+ "seconds": 12.4
+}

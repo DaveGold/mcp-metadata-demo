@@ -1,0 +1,58 @@
+{
+ "answer": "**Probably yes, on the numbers this lookup returns, but the data is limited.**\n\nThe building profile for Van Beuningenstraat 1 (3039WB, Rotterdam) shows a **temperatuuroverschrijding (temperature exceedance) of 3.59**. That is the main overheating indicator in the energy-label calculation (NTA 8800). From memory, the Dutch requirement for new dwellings is around 1.0 K, so 3.59 is well above that. I haven't verified the exact threshold or unit here, so please check it against NTA 8800 or the Bouwbesluit before relying on it.\n\nOther relevant details:\n- **Building:** Apartment (hoekmidden, corner middle unit) built in 1937, in use, with 3 residential units. Floor area is 100 m².\n- **Energy label:** A, from a basic survey dated 31 January 2022, valid until 31 January 2032.\n- **Heat demand:** about 99 kWh/m² per year. The compactness is 0.98, which is typical for an apartment.\n\nThe label's A rating doesn't tell you much about overheating, because the label mainly measures heating energy. The exceedance value is the better signal. A 1937 building with no renewable share (0%) may also have limited summer ventilation or shading. That's a plausible explanation, not something this data confirms.\n\nTo check further, you could look at the actual unit (orientation, glazing area, shading, and whether it has cross-ventilation) or ask the certificate holder, Man Bouw en Advies B.V., for the calculation details.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1522,
+  "cache_read_input_tokens": 6144,
+  "output_tokens": 1261,
+  "output_tokens_details": {
+   "thinking_tokens": 666
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1522,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1175,
+    "cache_read_input_tokens": 3386,
+    "cache_creation_input_tokens": 894,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 894
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "none",
+ "value": "3.59",
+ "question": "direct",
+ "i": 3,
+ "seconds": 10.2
+}

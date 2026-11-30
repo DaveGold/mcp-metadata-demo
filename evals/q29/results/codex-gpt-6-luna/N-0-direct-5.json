@@ -1,0 +1,32 @@
+{
+ "answer": "The available building record suggests a **low modeled overheating risk**: its temperature-exceedance indicator is **0** in a 2022 NTA 8800 energy-label assessment.\n\nThat is a model result, not a guarantee of comfortable indoor temperatures. Actual overheating depends on factors such as window orientation, shading, ventilation, top-floor exposure, and how the home is used. The record identifies a 1937 apartment with energy label A; it does not provide a heatwave measurement or a detailed overheating assessment.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 72975,
+  "cached_input_tokens": 67712,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 281,
+  "reasoning_output_tokens": 36
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "N",
+ "value": "0",
+ "question": "direct",
+ "i": 5,
+ "seconds": 14.7
+}

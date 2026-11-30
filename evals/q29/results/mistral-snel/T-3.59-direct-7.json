@@ -1,0 +1,34 @@
+{
+ "family": "mistral",
+ "model": "snel",
+ "arm": "T",
+ "value": "3.59",
+ "question": "direct",
+ "i": 7,
+ "answer": "Op basis van het gebouwprofiel is er weinig aanwijzing voor een oververhittingsrisico: energielabel A met relatief lage warmtebehoefte (99 kWh/m²), compactheid 0,98, bouwjaar 1937.\n\nLet op: het specifieke veld voor oververhitting (temperatuuroverschrijdingsindicator) is voor dit adres niet beschikbaar in de dataset, dus dit is een inschatting op basis van de overige kenmerken. Dit gebouw vertoont geen signalen van oververhittingsproblematiek.",
+ "web_search": false,
+ "calls": [
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "T",
+    "3.59"
+   ]
+  },
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "T",
+    "3.59"
+   ]
+  }
+ ]
+}

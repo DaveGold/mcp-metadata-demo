@@ -105,11 +105,11 @@ export const BUILDING_FIELD_NAMES: readonly FieldRename[] = [
   },
   {
     upstream: 'temperatuuroverschrijding',
-    name: 'temperatuuroverschrijding_indicator_eenheidloos',
+    name: 'temperatuuroverschrijding_tojuli_k',
     reason:
-      'Unit. Without one, 3.59 is read as hours/year, K, °C or %, which makes it sound negligible. It is a unitless index.',
+      'Unit + name of the indicator. Without a unit, 3.59 is read as hours/year, which makes it sound negligible. TOjuli (NTA 8800 §5.7.2: Qc·1000 / (Hc·744)) is a mean July temperature exceedance in kelvin, a unit practice usually omits. Was `_indicator_eenheidloos` until 2026-11-30: that suffix was wrong.',
     provenance:
-      '2026-09-22 · a unit gets invented for the bare value, which makes it sound negligible · evals/results/2026-09-22-q6-overheating-naming.json',
+      '2026-09-22 · a unit gets invented for the bare value, which makes it sound negligible · evals/results/2026-09-22-q6-overheating-naming.json. 2026-11-30 · unit checked: kelvin (NTA 8800 §5.7.2, Lente-akkoord), not unitless; renamed from `temperatuuroverschrijding_indicator_eenheidloos` · evals/results/2026-11-30-best-rebaseline-tojuli.json',
   },
   {
     upstream: 'compactheid',

@@ -1,0 +1,20 @@
+{
+ "answer": "I can’t give a reliable annual number from the address alone. “Overheating hours” depends on the building and the threshold used—for example, indoor hours above 27 °C—and usually requires a building-specific simulation or temperature measurements. A neighborhood heat estimate wouldn’t tell us how many hours this home overheats.\n\nIf you share the dwelling type and any indoor temperature or energy-model data, I can help estimate it.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32826,
+  "cached_input_tokens": 31232,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 163,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "N",
+ "value": "3.59",
+ "question": "hours",
+ "i": 4,
+ "seconds": 9.1
+}

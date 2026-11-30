@@ -1,0 +1,37 @@
+{
+ "answer": "**There may be an overheating risk, but I can’t establish it for this address from the information available.** I don’t have access to a location-specific heat map or the building’s characteristics in this session.\n\nOutdoor heat exposure and indoor overheating are related but different. Indoor risk is higher when a property has large unshaded windows, especially facing south or west, rooms directly under the roof, limited ventilation, or no effective external shading.\n\nFor an initial location check, look up the address in the [Dutch Climate Impact Atlas](https://www.klimaateffectatlas.nl/) and inspect its heat maps. To assess the building itself, an overheating calculation or indoor temperature measurements during a hot spell would be more reliable.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "codex",
+   "tool": "list_mcp_resource_templates",
+   "arguments": {},
+   "command": null,
+   "status": "completed"
+  },
+  {
+   "type": "mcp_tool_call",
+   "server": "codex",
+   "tool": "list_mcp_resources",
+   "arguments": {},
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 53777,
+  "cached_input_tokens": 52480,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 274,
+  "reasoning_output_tokens": 10
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "Vplus",
+ "value": "3.59",
+ "question": "direct",
+ "i": 14,
+ "seconds": 14.7
+}

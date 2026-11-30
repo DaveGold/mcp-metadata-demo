@@ -1,0 +1,32 @@
+{
+ "answer": "The available building record does **not** give overheating hours per year. It flags the address as **above the overheating limit**, with a temperature-exceedance indicator of **3.59**—that indicator is not a number of hours.\n\nThe record describes a 1937 apartment and uses a 2022 NTA 8800 energy-label calculation. To estimate annual overheating hours, you’d need a separate hourly thermal simulation or monitoring data.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 69384,
+  "cached_input_tokens": 65920,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 295,
+  "reasoning_output_tokens": 37
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "Vplus",
+ "value": "3.59",
+ "question": "hours",
+ "i": 3,
+ "seconds": 15.5
+}

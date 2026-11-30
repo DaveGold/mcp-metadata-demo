@@ -1,0 +1,32 @@
+{
+ "answer": "The available building data does **not** give overheating hours per year. It flags the apartment as **above the overheating limit**, with a *temperatuuroverschrijding* value of **3.59**. That value isn’t a number of hours.\n\nThe data is from the home’s energy-label assessment, recorded in 2022.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 50905,
+  "cached_input_tokens": 47744,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 202,
+  "reasoning_output_tokens": 9
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "Vplus",
+ "value": "3.59",
+ "question": "hours",
+ "i": 2,
+ "seconds": 11.0
+}

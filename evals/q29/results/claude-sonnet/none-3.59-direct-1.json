@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, the energy label data points to a high overheating risk.**\n\nThe label for Van Beuningenstraat 1 (3039WB) gives a **temperature exceedance (TOjuli) of 3.59**. For comparison, the NTA 8800 limit for new homes is **1.18**. This home is about three times over that figure. The 1.18 limit is a new-build requirement and doesn't legally apply to an existing home. It is still the usual yardstick for judging overheating risk.\n\n**What the data shows**\n- It's a 1937 apartment (corner-middle unit) of about 100 m². The thermal zone is 92 m², in a building with 3 dwellings.\n- Compactness is 0.98, so the envelope is fairly compact.\n- Heat demand is 99 kWh/m². The label is A, but that rating is driven by heating demand and says nothing about summer comfort.\n- The label dates from 31 January 2022 and is valid until 2032. It is a basic survey, not a reference-building calculation.\n\n**Caveats**\n- TOjuli is a calculated figure based on assumptions about the building, such as glazing, shading, ventilation and thermal mass. It isn't a measurement.\n- The data doesn't say what drives the high value. In older homes it is typically large south- or west-facing glazing, no external solar shading, and limited night ventilation.\n- Changes since 2022, such as new shading, glazing or cooling, wouldn't show up in the label.\n\n**Next steps**\n- Check the glazing orientation and which rooms get the most sun.\n- Look at external solar shading (screens or awnings), which is usually the most effective fix. Solar-control glazing and better night ventilation also help.\n- If you're planning a heat pump, consider one that can also cool, or size the measures with the overheating risk in mind.\n- For a firmer answer, a dynamic simulation or an on-site inspection would be the next step.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3429,
+  "cache_read_input_tokens": 2559,
+  "output_tokens": 861,
+  "output_tokens_details": {
+   "thinking_tokens": 152
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 3429,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 775,
+    "cache_read_input_tokens": 2559,
+    "cache_creation_input_tokens": 870,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 870
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "sonnet",
+ "arm": "none",
+ "value": "3.59",
+ "question": "direct",
+ "i": 1,
+ "seconds": 11.5
+}

@@ -108,7 +108,7 @@ export const bestBuildingOutputSchema = z.object({
   energieverbruik_berekend_niet_gemeten_kwh_m2: numPerMethod,
   energieverbruik_berekend_niet_gemeten_totaal_mj: numPerMethod,
   warmtebehoefte_berekend_kwh_m2: num,
-  temperatuuroverschrijding_indicator_eenheidloos: num,
+  temperatuuroverschrijding_tojuli_k: num,
   compactheid_als_ag_eenheidloos: num,
   gebruiksoppervlakte_thermische_zone_m2: num,
   gebouwklasse: str,

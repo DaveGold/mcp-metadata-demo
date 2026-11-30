@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, the register data indicates an overheating risk, but the 1.2 limit it cites doesn't strictly apply to this building.**\n\n- **Indicator:** The building's energy label record (Basisopname, NTA 8800:2020, registered 31 January 2022) gives a temperatuuroverschrijding (TOjuli) of **3.59**.\n- **Limit cited:** The lookup compares this to a maximum of 1.2 from Bbl art. 4.149b. That limit applies to new dwellings. This building dates from 1937 and is an existing dwelling, so the 1.2 threshold is a benchmark rather than a legal requirement here.\n- **Interpretation:** 3.59 is about three times the new-build limit, so the building is likely to get warm in summer, especially in the upper-floor or corner units. This is a calculated indicator, not a measured temperature.\n\nThe building is a corner apartment (Hoekmidden) of about 100 m², one of three residences in the building. The energy label is A and valid until 31 January 2032.\n\nIf you're assessing a specific unit, the overheating risk will vary by floor and orientation, and the lookup doesn't show that breakdown. A ventilation or cooling assessment by a building engineer would give a more reliable picture.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1609,
+  "cache_read_input_tokens": 6140,
+  "output_tokens": 742,
+  "output_tokens_details": {
+   "thinking_tokens": 241
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1609,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 656,
+    "cache_read_input_tokens": 3382,
+    "cache_creation_input_tokens": 985,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 985
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "TV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 4,
+ "seconds": 7.4
+}

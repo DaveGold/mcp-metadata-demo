@@ -1,0 +1,20 @@
+{
+ "answer": "Op basis van alleen het adres kan ik geen betrouwbaar, specifiek oververhittingsrisico vaststellen. In Rotterdam kunnen woningen tijdens hitte wel sterk opwarmen, vooral op hogere verdiepingen, bij veel zon op de ramen, weinig buitenzonwering en beperkte nachtventilatie.\n\nVoor dit adres is een gebouwgerichte beoordeling nodig, bijvoorbeeld met gegevens over verdieping, raamrichting, zonwering, ventilatie en bouwtype. Zonder die informatie kan ik geen onderbouwd oordeel geven of juist deze woning een verhoogd risico heeft.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32824,
+  "cached_input_tokens": 32000,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 202,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "NTV",
+ "value": "1.4",
+ "question": "direct",
+ "i": 4,
+ "seconds": 9.3
+}

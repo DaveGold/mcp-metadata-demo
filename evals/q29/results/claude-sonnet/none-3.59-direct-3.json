@@ -1,0 +1,58 @@
+{
+ "answer": "**Ja, de gegevens wijzen op een verhoogd oververhittingsrisico.**\n\nHet energielabel van Van Beuningenstraat 1 (3039WB Rotterdam) geeft een temperatuuroverschrijding (TOjuli) van **3,59**.\n\n- **Wat de waarde betekent:** TOjuli is de indicator voor oververhitting in NTA 8800. Voor nieuwbouw geldt een maximum van **1,18**. Deze woning zit daar ruim drie keer boven. Voor bestaande bouw is er geen eis, maar de waarde laat zien dat de woning in de zomer waarschijnlijk te warm wordt.\n- **Mogelijke oorzaken:** De woning is uit 1937 en heeft een compactheid van 0,98. Het is een hoekmidden-appartement in een pand met 3 verblijfsobjecten. De dataset noemt zelf geen oorzaak. Of er veel zonbelast glas is, of er zonwering is en hoe er geventileerd wordt, kan ik hieruit niet zien. Dat zijn de gebruikelijke factoren bij een hoge TOjuli.\n\n**Kanttekeningen**\n- Het is een berekende waarde uit een basisopname (NTA 8800:2020). Het is geen meting van de werkelijke temperaturen.\n- Het label dateert van 31-01-2022. Als er sindsdien zonwering, andere ramen of isolatie is aangebracht, kan de waarde nu anders zijn.\n- Het label A zegt niets over oververhitting. Het gaat over energiegebruik, en een goed geïsoleerde woning kan juist sneller oververhitten.\n\n**Wat helpt meestal**\n1. Buitenzonwering of zonwerende folie op ramen aan de zon-zijde.\n2. Mogelijkheden voor nachtventilatie.\n3. Zonwerend glas.\n4. Eventueel passieve koeling, bijvoorbeeld een warmtepomp die ook kan koelen.\n\nWil je dat ik dit naast andere adressen of naast een specifieke maatregel leg?",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1475,
+  "cache_read_input_tokens": 4515,
+  "output_tokens": 956,
+  "output_tokens_details": {
+   "thinking_tokens": 141
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1475,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 870,
+    "cache_read_input_tokens": 2560,
+    "cache_creation_input_tokens": 870,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 870
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "sonnet",
+ "arm": "none",
+ "value": "3.59",
+ "question": "direct",
+ "i": 3,
+ "seconds": 10.9
+}

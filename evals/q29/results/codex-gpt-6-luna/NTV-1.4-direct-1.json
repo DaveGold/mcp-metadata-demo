@@ -1,0 +1,32 @@
+{
+ "answer": "Yes. The building data lookup reports a **TOjuli overheating indicator of 1.4**, above the **1.2 limit** used for new dwellings under Bbl art. 4.149b. That indicates overheating risk in the calculation.\n\nThe record is for an apartment built in 1937, with an energy label of A; its label assessment dates from January 2022. TOjuli is a calculated indicator, so it signals risk rather than confirming how hot the home gets in practice.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 67955,
+  "cached_input_tokens": 64384,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 273,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "NTV",
+ "value": "1.4",
+ "question": "direct",
+ "i": 1,
+ "seconds": 15.9
+}

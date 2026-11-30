@@ -1,0 +1,14 @@
+{
+ "family": "live",
+ "model": "thin-haiku",
+ "arm": "live-thin",
+ "value": "3.59",
+ "question": "direct",
+ "i": 6,
+ "answer": "Er is een indicatie van oververhittingsrisico, maar die is niet volledig te beoordelen met de gegevens die ik heb.\n\n**Wat het gebouwprofiel laat zien** (Van Beuningenstraat 1-01, 3039WB Rotterdam):\n- **Temperatuuroverschrijding: 3,59.** Dit is de oververhittingsindicator uit de energieberekening (NTA 8800). Het veld bevat geen eenheid en geen grenswaarde, dus ik kan niet met zekerheid zeggen of 3,59 hoog is. Zonder die referentie blijft de conclusie vaag.\n- Bouwjaar 1937, appartement (hoekmidden), 92 m² gebruiksoppervlakte in de thermische zone.\n- Energielabel A, opgenomen in januari 2022, geldig tot januari 2032.\n- Compactheid 0,98, wat past bij een appartement in een bouwblok.\n\n**Let op:** de zoekopdracht gaf drie verblijfsobjecten bij dit huisnummer. Het profiel hoort bij 1-01. Als je het over een ander appartement in hetzelfde pand hebt, kan de uitkomst verschillen.\n\n**Wat ontbreekt:** ik kon het klimaat niet ophalen. Het ophalen van het weerprofiel voor Rotterdam (zomerdagen, tropische nachten, graaddagen) werd geweigerd door de permissie van de tool. Ik heb het niet opnieuw geprobeerd. Als je de toegang verleent, kan ik de zomermetingen van 2025 ophalen en de temperatuuroverschrijding daarmee vergelijken.\n\n**Mijn inschatting:** een appartement uit 1937 met 3,59 als temperatuuroverschrijding en een hoekligging kan oververhitting in de zomer veroorzaken. Of het een echt risico is, hangt af van de grenswaarde voor deze indicator en van de zomerwarmte in Rotterdam. Ik zou dat eerst controleren voordat ik het als risico markeer. Wil je dat ik de weergegevens probeer op te halen zodra de toegang is verleend?",
+ "calls": [
+  {
+   "name": "get_building_profile"
+  }
+ ]
+}

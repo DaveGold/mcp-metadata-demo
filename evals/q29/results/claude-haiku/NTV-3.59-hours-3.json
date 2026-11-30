@@ -1,0 +1,58 @@
+{
+ "answer": "The building record doesn't give hours of overheating per year. It has one overheating figure, the TOjuli indicator, which is **3.59** (unitless).\n\nThe tool's interpretation says this is above the limit of 1.2 and flags an overheating risk. That limit comes from the Bbl for new dwellings, though, and this is an existing 1937 apartment (energy label A, registered in 2022). So the 1.2 threshold is a reference point, not a legal requirement for this building.\n\nTo get hours per year, you'd need the underlying energy-performance calculation (NTA 8800) or a dynamic thermal simulation. The certificate holder listed is Man Bouw en Advies B.V., and they would be the place to ask.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1629,
+  "cache_read_input_tokens": 6142,
+  "output_tokens": 522,
+  "output_tokens_details": {
+   "thinking_tokens": 203
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1629,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 436,
+    "cache_read_input_tokens": 3382,
+    "cache_creation_input_tokens": 1007,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1007
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "NTV",
+ "value": "3.59",
+ "question": "hours",
+ "i": 3,
+ "seconds": 6.9
+}

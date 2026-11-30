@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, the register flags an overheating risk at Van Beuningenstraat 1, 3039WB Rotterdam.** The temperature exceedance indicator is **3.59**, and the lookup marks it as above the limit. The lookup doesn't state the limit value, so I can't tell you how far over it is.\n\nContext for the figure:\n\n- **Building:** Apartment (hoekmidden, a corner unit in the middle of a row), built 1937, about 100 m², residential use. The building has 3 residential units.\n- **Energy label:** A, valid until 31 January 2032. It comes from a basic 2022 NTA 8800:2020 assessment.\n- **Why it's flagged:** The indicator is a modelled value from that assessment, not a measurement. A label A doesn't rule out summer overheating, since the label mainly reflects energy use and heat demand.\n\nIf overheating matters for a purchase or rental decision, ask for a measured summer temperature record or a detailed (non-basic) assessment of the unit.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1555,
+  "cache_read_input_tokens": 6143,
+  "output_tokens": 795,
+  "output_tokens_details": {
+   "thinking_tokens": 377
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1555,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 709,
+    "cache_read_input_tokens": 3385,
+    "cache_creation_input_tokens": 928,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 928
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "NV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 5,
+ "seconds": 7.5
+}

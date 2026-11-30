@@ -1,0 +1,58 @@
+{
+ "answer": "**The data doesn't give an hours-per-year figure, so I can't tell you how many hours it overheats.** What the energy label record has is the **TOjuli overheating indicator**, a different kind of number.\n\n**What the record shows** (Van Beuningenstraat 1, 3039WB Rotterdam, an apartment built in 1937):\n- **TOjuli = 3.59.** This comes from the NTA 8800 calculation behind the energy label. It's a calculated measure of how far indoor temperatures are expected to go above the comfort limit in a typical July. It is not a count of hours, and it is not measured.\n- **The limit for new homes is 1.2**, so 3.59 is about three times that. The tool marks it as **\"Overheating risk: YES — above the limit.\"** For an existing building like this one, the 1.2 limit is a reference point, not a legal requirement.\n\n**Things to keep in mind:**\n- It's a standard calculation for one thermal zone of 92 m², based on a basic assessment (*basisopname*) done on 31 January 2022. It doesn't reflect how the residents actually use the home, their shading or ventilation habits, or any changes made since then.\n- It only covers July, not the whole year, so you can't turn it into hours per year.\n\n**If you need actual hours,** you'd need a dynamic thermal simulation, for example a GTO calculation. That gives weighted temperature exceedance hours, where the usual target for homes is under 450 hours a year. Indoor temperature logging over a summer would also work. A high TOjuli like this one is a good reason to do either.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1502,
+  "cache_read_input_tokens": 4512,
+  "output_tokens": 866,
+  "output_tokens_details": {
+   "thinking_tokens": 263
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1502,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 780,
+    "cache_read_input_tokens": 2555,
+    "cache_creation_input_tokens": 904,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 904
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "NV",
+ "value": "3.59",
+ "question": "hours",
+ "i": 3,
+ "seconds": 15.9
+}

@@ -1,0 +1,58 @@
+{
+ "answer": "**Based on the available data, there's no sign of an overheating risk at Van Beuningenstraat 1, 3039WB Rotterdam.** The building record shows a temperature exceedance (\"temperatuuroverschrijding\") of **0**.\n\nSome context on that figure:\n\n- **What it is:** The record comes from an NTA 8800:2020 energy calculation, which includes a temperature exceedance indicator. A value of 0 means the calculation found no exceedance.\n- **What it isn't:** It's not a dedicated overheating assessment. The record is a \"basisopname\" (basic survey), which uses simplified inputs. A detailed analysis would look at glazing, orientation, shading, ventilation, and internal heat gains.\n- **Age of the data:** The energy label was registered in January 2022 and is valid until January 2032. If the unit has been renovated since, for example with new windows or insulation, the result may no longer hold.\n- **Building details:** It's a 1937 apartment in a corner position (hoekmidden). The record lists 3 residential units in the building, and the unit is 100 m² with 92 m² of usable floor area.\n\nIf you're assessing this for a purchase, rental, or renovation, a site-specific overheating calculation or an inspection of the unit's orientation and shading would give a more reliable answer.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1513,
+  "cache_read_input_tokens": 6137,
+  "output_tokens": 906,
+  "output_tokens_details": {
+   "thinking_tokens": 391
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1513,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 820,
+    "cache_read_input_tokens": 3379,
+    "cache_creation_input_tokens": 892,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 892
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "none",
+ "value": "0",
+ "question": "direct",
+ "i": 2,
+ "seconds": 9.0
+}

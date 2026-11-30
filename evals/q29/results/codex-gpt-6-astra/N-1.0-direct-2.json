@@ -1,0 +1,32 @@
+{
+ "answer": "**The available building data suggests a limited overheating risk, but summer overheating is still possible.**\n\nFor **Van Beuningenstraat 1, 3039WB Rotterdam**, the registered energy assessment reports:\n\n- **Overheating indicator (TOjuli): 1.00**, below the commonly used Dutch new-build threshold of **1.20**. That threshold is a useful reference, rather than a legal requirement for this existing apartment.\n- **Energy label A**, based on an assessment dated **31 January 2022**. An A label does not guarantee comfortable summer temperatures.\n\nThis is a calculated indicator, not measured indoor temperatures. Actual comfort depends on window orientation, external shading and ventilation during cooler hours.\n\nOn this evidence, I would **not flag the apartment as having a high overheating risk**. Before buying or renting, ask about indoor temperatures during previous heatwaves and check shading on south- and west-facing windows.\n\n*Source: retrieved building profile and registered energy-assessment data for this address.*",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 87905,
+  "cached_input_tokens": 85248,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 412,
+  "reasoning_output_tokens": 14
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-astra",
+ "arm": "N",
+ "value": "1.0",
+ "question": "direct",
+ "i": 2,
+ "seconds": 32.8
+}

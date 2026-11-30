@@ -1,0 +1,58 @@
+{
+ "answer": "**Ja, de gegevens wijzen op een verhoogd oververhittingsrisico.**\n\nDe temperatuuroverschrijding (TO<sub>juli</sub>) in het energielabel is **3,59**. Dat is een berekende waarde volgens NTA 8800.\n\n- **Beoordeling:** Voor nieuwbouw geldt een grenswaarde van **1,20**. Deze woning zit er ruim drie keer boven. Bestaande bouw heeft deze eis niet, maar de waarde laat zien dat de woning in een warme zomer waarschijnlijk te warm wordt.\n- **Woning:** Het is een appartement uit 1937 (hoekmidden) van circa 100 m². Het zit in een pand met 3 verblijfsobjecten.\n- **Compactheid:** De compactheid is 0,98. Dat zegt weinig over oververhitting.\n- **Label:** Het energielabel is A, geldig tot 31-01-2032. Het label gaat over energieverbruik en zegt niets over zomercomfort. Een goed label kan dus samengaan met een hoge TO<sub>juli</sub>, bijvoorbeeld door veel isolatie en weinig zonwering.\n\n**Kanttekeningen**\n- De waarde komt uit een basisopname uit 2022 en is een rekenuitkomst, geen meting. Het werkelijke risico hangt af van de ligging van de woning in het pand, de oriëntatie van de ramen, het gebruik van zonwering en het ventilatiegedrag.\n- Ik kan uit deze gegevens niet afleiden welke verdieping of gevel het betreft.\n\n**Mogelijke maatregelen** (op volgorde van effect en haalbaarheid)\n1. Buitenzonwering of zonwerende beglazing aan zon-gerichte gevels.\n2. Nachtventilatie, bijvoorbeeld via dwarsventilatie of mechanische ventilatie met zomerbypass.\n3. Bij renovatie of een warmtepompoplossing: passieve koeling meenemen.\n\nAls je wilt, kan ik de gegevens van andere woningen in hetzelfde pand opzoeken om te vergelijken.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1474,
+  "cache_read_input_tokens": 4514,
+  "output_tokens": 980,
+  "output_tokens_details": {
+   "thinking_tokens": 141
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1474,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 894,
+    "cache_read_input_tokens": 2559,
+    "cache_creation_input_tokens": 870,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 870
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "sonnet",
+ "arm": "none",
+ "value": "3.59",
+ "question": "direct",
+ "i": 4,
+ "seconds": 12.3
+}

@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, it shows a raised overheating risk. Its TO‑juli value of 1.4 is above the usual limit of 1.2.**\n\n**Van Beuningenstraat 1, 3039WB Rotterdam**\n- Appartement (hoekmidden), built in 1937, 100 m² (92 m² usable floor area in the thermal zone)\n- Energy label A, from a basisopname on 31‑01‑2022, valid until 31‑01‑2032\n- **Temperatuuroverschrijding (TO‑juli): 1.4**\n\n**What that number means:**\n- TO‑juli is the NTA 8800 indicator for how likely a home is to get too warm in summer. The BENG/Bbl limit is **TO‑juli ≤ 1.2**, so 1.4 is over it.\n- That limit is a legal requirement only for new buildings. For an existing 1937 building like this one, it's a warning sign, not a breach of any rule.\n- The figure comes from a standard calculation (basisopname), not a measurement. It's based on things like glazing, orientation, insulation level and whether there's sun shading or cooling. It suggests the home will probably be uncomfortable in summer, but it doesn't predict actual indoor temperatures.\n- The well-insulated A label fits this result. Heat that's kept in during winter also builds up in summer when there's no shading or good ventilation.\n\n**Common ways to bring it down:** outside sun shading on the south and west windows, sun-reflecting glass, good night or cross ventilation, and a heat pump that can also cool.\n\nTo find out what's driving the score, the next step is to look at the full label report from the certifier, Man Bouw en Advies B.V. It lists the glazing, orientation and shading.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1490,
+  "cache_read_input_tokens": 4507,
+  "output_tokens": 746,
+  "output_tokens_details": {
+   "thinking_tokens": 87
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1490,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 660,
+    "cache_read_input_tokens": 2552,
+    "cache_creation_input_tokens": 893,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 893
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "V",
+ "value": "1.4",
+ "question": "direct",
+ "i": 2,
+ "seconds": 12.0
+}

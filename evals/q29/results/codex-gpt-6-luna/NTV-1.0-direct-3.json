@@ -1,0 +1,20 @@
+{
+ "answer": "There is **some overheating risk, but I can’t rate this specific building reliably from the address alone**. Rotterdam can experience hot summer spells, and the risk inside a home depends heavily on its orientation, floor, glazing, shading, insulation, ventilation, and whether it has cooling.\n\nThe risk is higher for top-floor or west-facing rooms with large unshaded windows, especially during multi-day heatwaves. External blinds or shutters, keeping windows shaded by day, and ventilating at night when it’s cooler can help.\n\nFor a building-specific assessment, I’d need details such as the apartment’s floor and window orientation—or indoor temperature readings during warm weather.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32824,
+  "cached_input_tokens": 32000,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 224,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "NTV",
+ "value": "1.0",
+ "question": "direct",
+ "i": 3,
+ "seconds": 10.0
+}

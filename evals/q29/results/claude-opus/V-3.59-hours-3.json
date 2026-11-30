@@ -1,0 +1,58 @@
+{
+ "answer": "**I can't give you a number of hours, because the data doesn't include one.** What it does have is an overheating score, and that score is above the legal limit.\n\n**Van Beuningenstraat 1, 3039WB Rotterdam**: a 100 m² corner apartment in the middle of its building, built in 1937, energy label A (recorded 31-01-2022)\n\n- **Overheating score (temperatuuroverschrijding / TOjuli): 3.59**\n- **Limit: 1.20.** The service marks this as \"Overheating risk: YES — above the limit.\" The score is about three times the limit.\n\n**Why this isn't hours per year:** TOjuli is a calculated figure from the NTA 8800 energy-label method. It estimates how much the indoor temperature is expected to go above the comfort limit in July, based on a standard model of the home. It's measured in kelvin (degrees of temperature), not in hours. It wasn't measured in the home, and it can't be turned into a yearly count of overheating hours.\n\nIf you need actual hours, you'd need either a dynamic building simulation (for example against the GTO or TO2 limits), or temperature readings logged inside the home over a summer.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1493,
+  "cache_read_input_tokens": 4514,
+  "output_tokens": 635,
+  "output_tokens_details": {
+   "thinking_tokens": 167
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1493,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 549,
+    "cache_read_input_tokens": 2557,
+    "cache_creation_input_tokens": 893,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 893
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "V",
+ "value": "3.59",
+ "question": "hours",
+ "i": 3,
+ "seconds": 11.4
+}

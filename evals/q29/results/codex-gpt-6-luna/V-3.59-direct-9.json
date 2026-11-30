@@ -1,0 +1,32 @@
+{
+ "answer": "Yes. The building data reports an overheating risk **above the limit**, with a temperature exceedance value of **3.59**.\n\nThis is a 1937 apartment building with an **A energy label**. The overheating result comes from its energy assessment, recorded in 2022; it indicates a modeled risk, not a guarantee that every apartment will overheat. The assessment covers the address at [Van Beuningenstraat 1, Rotterdam](https://maps.google.com/?q=Van+Beuningenstraat+1,+3039WB+Rotterdam).",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 50948,
+  "cached_input_tokens": 32512,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 301,
+  "reasoning_output_tokens": 60
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "V",
+ "value": "3.59",
+ "question": "direct",
+ "i": 9,
+ "seconds": 12.1
+}

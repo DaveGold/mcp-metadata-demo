@@ -1,0 +1,34 @@
+{
+ "family": "mistral",
+ "model": "denken",
+ "arm": "N",
+ "value": "3.59",
+ "question": "direct",
+ "i": 4,
+ "answer": "Yes, there is a clear overheating risk at Van Beuningenstraat 1 in Rotterdam. TOjuli of 3.59, dimensionless NTA 8800 indicator ( Atriensis). New-build homes must stay at or below TOjuli 1.20; existing homes have no legal requirement ( Encert). At 3.59, about 3x the new-build limit, indicating a substantial risk of summer overheating. [web search used]",
+ "web_search": true,
+ "calls": [
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "N",
+    "3.59"
+   ]
+  },
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "N",
+    "3.59"
+   ]
+  }
+ ]
+}

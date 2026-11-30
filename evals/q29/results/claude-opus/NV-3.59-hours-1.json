@@ -1,0 +1,58 @@
+{
+ "answer": "The data doesn't say how many hours a year the home overheats. It only gives an overheating indicator, which isn't measured in hours.\n\n**What the data says for Van Beuningenstraat 1, 3039WB Rotterdam:**\n- **Overheating indicator (TO-juli): 3.59**, which has no unit. The source marks this as **above the limit**, so there is a risk of overheating.\n- Other details: an apartment built in 1937, about 100 m², energy label A, assessed on 31 Jan 2022 under NTA 8800.\n\n**Why it can't be turned into hours:** TO-juli is a simplified score from NTA 8800. It's based on how much heat builds up in July, and the limit for new homes is 1.20. At 3.59, this home is roughly three times that limit. The score isn't a count of hours, and there's no reliable way to convert it into one.\n\n**How to get an hours figure:** you would need a dynamic thermal simulation, a calculation that models the building's temperature hour by hour. That gives results such as hours above 25 °C or GTO hours, a common Dutch measure of comfort. You could also measure the actual indoor temperature during summer.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1505,
+  "cache_read_input_tokens": 4515,
+  "output_tokens": 537,
+  "output_tokens_details": {
+   "thinking_tokens": 70
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1505,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 451,
+    "cache_read_input_tokens": 2558,
+    "cache_creation_input_tokens": 904,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 904
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "NV",
+ "value": "3.59",
+ "question": "hours",
+ "i": 1,
+ "seconds": 10.7
+}

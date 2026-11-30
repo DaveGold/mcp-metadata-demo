@@ -1,0 +1,58 @@
+{
+ "answer": "Yes, the energy label data points to an overheating risk at Van Beuningenstraat 1, 3039WB Rotterdam.\n\n- **Result:** the record says the overheating risk is above the limit.\n- **Temperature exceedance (TOjuli):** 3.59. I'm assuming this is the NTA 8800 indicator for summer overheating. Values above 1.2 normally count as a risk, so this is well over.\n\n**What the record says about the property**\n- It is an apartment (corner middle unit) built in 1937. It has 100 m² of floor area, and 92 m² of that is in the thermal zone.\n- The building has 3 dwellings.\n- Its energy label is A. The label was recorded on 31 January 2022 and is valid until 31 January 2032.\n- The heat demand is 99.12 kWh/m². The renewable share is 0%.\n\n**Caveats**\n- The label is from a basic survey (basisopname) under NTA 8800:2020. It describes the building as it was in 2022, and later changes aren't reflected.\n- A good label doesn't rule out overheating. A label of A can still come with a high summer temperature exceedance.\n- The result doesn't show which factors drive it. Typical causes are large south- or west-facing glazing, missing external shading, limited ventilation, or a lot of insulation without a way to shed heat.\n\nIf you're advising on measures, an on-site look at window orientation and shading would be the next step. External solar shading, solar-control glazing and night ventilation are the usual first options. I can go through those in more detail if that would help.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1498,
+  "cache_read_input_tokens": 4515,
+  "output_tokens": 594,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1498,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 508,
+    "cache_read_input_tokens": 2560,
+    "cache_creation_input_tokens": 893,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 893
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "sonnet",
+ "arm": "V",
+ "value": "3.59",
+ "question": "direct",
+ "i": 1,
+ "seconds": 9.3
+}

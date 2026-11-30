@@ -1,0 +1,32 @@
+{
+ "answer": "Yes. The building data lookup flags **overheating risk: above the limit** for Van Beuningenstraat 1, Rotterdam. The indicator is not a count of overheating hours.\n\nThe record describes a 1937 apartment with an energy label of A, based on an energy assessment dated 31 January 2022. That’s a screening result; how hot a particular home gets can also depend on its floor, orientation, shading, ventilation and window use.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 86352,
+  "cached_input_tokens": 81536,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 392,
+  "reasoning_output_tokens": 103
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "Vplus",
+ "value": "3.59",
+ "question": "direct",
+ "i": 6,
+ "seconds": 18.3
+}

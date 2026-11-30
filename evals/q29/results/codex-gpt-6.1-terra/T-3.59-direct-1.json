@@ -1,0 +1,20 @@
+{
+ "answer": "There may be an overheating risk at Van Beuningenstraat 1, but **I can’t confirm the risk for that building** from the information available here. I haven’t been able to check an address-specific heat map or the building’s design.\n\nThe risk is higher if rooms receive strong afternoon sun, have large unshaded windows, are directly under a roof, or cannot be ventilated safely at night. Occupants’ age and health also affect the consequences of overheating.\n\nFor a location-level indication, look up the address on the [Dutch Climate Impact Atlas](https://www.klimaateffectatlas.nl/en/), particularly its heat maps. Those maps describe outdoor conditions; assessing indoor overheating requires details such as glazing, shading, ventilation and room layout, or temperature measurements during a warm spell.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 35655,
+  "cached_input_tokens": 17536,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 261,
+  "reasoning_output_tokens": 25
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "T",
+ "value": "3.59",
+ "question": "direct",
+ "i": 1,
+ "seconds": 12.3
+}

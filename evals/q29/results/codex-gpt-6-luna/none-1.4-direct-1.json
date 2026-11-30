@@ -1,0 +1,32 @@
+{
+ "answer": "The available building record indicates a **low modeled overheating signal**: its NTA 8800 assessment reports a temperature-exceedance value of **1.4**. The home is an apartment built in 1937, with energy label A; the assessment dates from January 2022.\n\nThat’s a screening result, not a guarantee about comfort during a heatwave. Actual overheating also depends on the apartment’s floor, window orientation, shading, ventilation, and how it’s used. A building-specific check would need those details and ideally indoor temperature measurements.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 67878,
+  "cached_input_tokens": 47872,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 318,
+  "reasoning_output_tokens": 23
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "none",
+ "value": "1.4",
+ "question": "direct",
+ "i": 1,
+ "seconds": 15.2
+}

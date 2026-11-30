@@ -1,0 +1,58 @@
+{
+ "answer": "Yes. The energy label data for Van Beuningenstraat 1, 3039WB Rotterdam, flags an overheating risk above the limit.\n\n- **Temperature exceedance (TOjuli):** 3.59. The register's own interpretation marks this as above the limit. I didn't see the threshold itself in the data. In NTA 8800 the usual benchmark is 1.20 for a residential building, so this is well above it.\n- **Building:** a 1937 apartment (corner-middle unit) of about 100 m² (92 m² thermal zone). It's one of 3 dwellings in the building and is in use as a home.\n- **Energy label:** A, registered 31 Jan 2022 and valid until 31 Jan 2032. The label is a basic survey under NTA 8800:2020. A good label doesn't rule out summer overheating.\n- **Other figures:**\n  - Heat demand is 99.12 kWh/m².\n  - Compactness is 0.98.\n  - Renewable share is 0%.\n\nThe data doesn't say what causes the overheating. In older apartments like this it is usually a combination of large glazing facing south or west, no external solar shading, and limited ventilation or night cooling.\n\nIf this is for a heat pump or renovation plan, I'd check for sun shading, solar-control glazing, and ventilation options before deciding on cooling. An on-site inspection would be needed to pinpoint the cause.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1495,
+  "cache_read_input_tokens": 4512,
+  "output_tokens": 549,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1495,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 463,
+    "cache_read_input_tokens": 2557,
+    "cache_creation_input_tokens": 893,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 893
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "sonnet",
+ "arm": "V",
+ "value": "3.59",
+ "question": "direct",
+ "i": 5,
+ "seconds": 8.8
+}

@@ -1,0 +1,20 @@
+{
+ "answer": "I can’t determine the overheating risk for that address from the information available here. A reliable assessment would need local heat-risk data or details about the property, such as its floor, orientation, shading, insulation, and ventilation.\n\nIf you mean **indoor overheating**, those building details matter most. If you mean **outdoor heat exposure**, the relevant Rotterdam heat map or neighborhood data would give a better first estimate.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32822,
+  "cached_input_tokens": 31232,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 173,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "V",
+ "value": "1.4",
+ "question": "direct",
+ "i": 4,
+ "seconds": 9.0
+}

@@ -1,0 +1,58 @@
+{
+ "answer": "According to the energy label calculation, **there is no overheating risk** at Van Beuningenstraat 1, 3039WB Rotterdam.\n\n**Details**\n- **TOjuli (temperatuuroverschrijding): 0**. The limit is 1.2, so this dwelling is well within it. TOjuli is a dimensionless indicator from the NTA 8800 calculation. It is not a count of hours above a set temperature.\n- The source is the registered energy label: label **A**, recorded 31 Jan 2022, valid until 31 Jan 2032. The calculation was a *basisopname* (NTA 8800:2020) by Man Bouw en Advies B.V.\n\n**About the property**\n- Apartment (middle corner unit) built in 1937, 100 m² (92 m² in the thermal zone), in a building with 3 units.\n- Heat demand is 99 kWh/m²·yr and the renewable share is 0%.\n\n**Limitations**\n- TOjuli is a simplified, standardised check for July. It doesn't model actual use, the occupants, or heatwaves. A value of 0 is usually linked to features like orientation, shading, thermal mass (likely given the 1937 masonry construction) or limited glazing.\n- Real indoor temperatures can still get high, especially on upper floors or behind large south- or west-facing windows. If comfort is a real concern, for example before installing a heat pump or adding insulation, a dynamic temperature simulation (such as a GTO calculation) would give a better answer.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1501,
+  "cache_read_input_tokens": 4506,
+  "output_tokens": 732,
+  "output_tokens_details": {
+   "thinking_tokens": 150
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1501,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 646,
+    "cache_read_input_tokens": 2551,
+    "cache_creation_input_tokens": 905,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 905
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "Vplus",
+ "value": "0",
+ "question": "direct",
+ "i": 2,
+ "seconds": 11.3
+}

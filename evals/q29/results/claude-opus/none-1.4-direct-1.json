@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, there's a moderate overheating risk.** The registered energy label gives a TO-juli value of **1.4**. TO-juli is the NTA 8800 indicator for overheating risk in summer.\n\n**What 1.4 means**\n- New buildings must stay at or below **1.2** under the BENG requirements. Above that, the overheating risk counts as too high unless the building has active cooling.\n- Existing buildings like this one have no legal limit, but 1.4 is above the 1.2 benchmark, so a heat problem in summer is plausible.\n- The overshoot is small, not extreme. It points to a risk, not a certainty.\n\n**Building details**\n| | |\n|---|---|\n| Type | Apartment, \"hoekmidden\" (corner unit on a middle floor) |\n| Built | 1937 |\n| Floor area | 100 m² (92 m² thermal zone) |\n| Energy label | A (recorded 31-01-2022, valid until 31-01-2032) |\n| Heat demand | 99.1 kWh/m²/yr |\n| Assessment type | Basisopname, NTA 8800:2020 |\n\n**Why the risk may be raised**\n- A label A on a 1937 building suggests it has been well insulated and sealed. That cuts heat loss in winter, but it also keeps heat in during summer if there's no shading or good ventilation.\n- As a corner unit, it has walls facing two directions, so it probably gets sun on more than one side.\n\n**Limits of this number**\n- TO-juli is a calculated indicator for the whole home. It doesn't predict actual indoor temperatures or show which rooms get hottest.\n- A basisopname is a standard inspection that uses default values for some inputs, which can make the result less precise.\n- It doesn't take into account which way the windows face, whether there's outdoor shading, or how the residents use the home.\n\n**If you want to confirm or reduce the risk**\n- Check which way the main windows face. South and west glazing is the most likely cause.\n- Find out whether there are sun blinds or other outdoor shading. These have the biggest effect on TO-juli.\n- Check whether cross-ventilation or night cooling is possible.\n- For a definitive answer, ask for a room-by-room overheating calculation (GTO or a dynamic simulation).",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1469,
+  "cache_read_input_tokens": 4509,
+  "output_tokens": 1002,
+  "output_tokens_details": {
+   "thinking_tokens": 167
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1469,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 916,
+    "cache_read_input_tokens": 2554,
+    "cache_creation_input_tokens": 870,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 870
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "none",
+ "value": "1.4",
+ "question": "direct",
+ "i": 1,
+ "seconds": 13.8
+}

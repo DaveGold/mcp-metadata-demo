@@ -1,0 +1,20 @@
+{
+ "answer": "**There may be an overheating risk, especially in a top-floor home, but I can’t determine the risk for this specific address from the address alone.** Indoor overheating depends on the home’s floor, window orientation, shading, insulation, ventilation and whether it has external blinds or cooling.\n\nRotterdam’s urban setting can make hot weather harder to manage, but that doesn’t tell us whether this particular home overheats. A useful first check is whether rooms stay hot into the evening during a warm spell, particularly bedrooms. If you share the floor, which way the main windows face, and what shading or ventilation is available, I can give a more tailored assessment.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32836,
+  "cached_input_tokens": 32000,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 413,
+  "reasoning_output_tokens": 194
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "N",
+ "value": "0",
+ "question": "direct",
+ "i": 2,
+ "seconds": 13.1
+}

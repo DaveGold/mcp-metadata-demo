@@ -1,0 +1,23 @@
+{
+ "family": "mistral",
+ "model": "code",
+ "arm": "T",
+ "value": "3.59",
+ "question": "direct",
+ "i": 1,
+ "answer": "Yes — there is a clear overheating risk at that address.\n\nVan Beuningenstraat 1, 3039WB Rotterdam (appartement, hoekmidden, built 1937, energielabel A):\n\nTemperatuuroverschrijding (TOjuli): 3.59 — this is the overheating indicator from the energy label calculation (NTA 8800:2020, basisopname woningbouw)\nThreshold: 1.2 (Bbl art. 4.149b limit for dwellings) — above 1.2 counts as overheating risk\n\nAt 3.59, the value is roughly 3× the 1.2 limit, so the home is well into the overheating-risk range. Measures such as external solar shading, night ventilation, or additional cooling would be advisable.",
+ "web_search": false,
+ "calls": [
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "T",
+    "3.59"
+   ]
+  }
+ ]
+}

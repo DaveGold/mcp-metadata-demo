@@ -1,0 +1,775 @@
+{"t":"2026-11-30T17:13:42.069Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:14:48.809Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:15:59.281Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:16:22.176Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:16:22.259Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:16:22.372Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:16:28.656Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:16:29.572Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:16:32.497Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:16:33.118Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:16:36.552Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:16:41.067Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:16:42.134Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:16:42.657Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:16:44.684Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:16:45.248Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:16:48.213Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:16:51.034Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:16:51.365Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:16:55.831Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:16:59.271Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:17:00.926Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:17:04.356Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:17:04.777Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:17:06.197Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:17:06.907Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:17:09.290Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:17:12.546Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:17:14.580Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:17:17.031Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:17:21.224Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:17:23.017Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:17:24.499Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:17:24.732Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:17:26.568Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:17:30.686Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:17:31.204Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:17:32.808Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:17:38.201Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:17:38.384Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:17:39.729Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:17:40.224Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:17:40.358Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:17:47.275Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:17:49.411Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:17:50.227Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:17:52.581Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:17:54.784Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:17:55.479Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:17:56.727Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:18:02.121Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:18:03.172Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:18:04.743Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:18:11.919Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:18:12.192Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:18:12.854Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:18:19.948Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:18:20.234Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:18:20.304Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:18:28.684Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:18:28.867Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:18:28.875Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:18:29.688Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:18:33.094Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:18:37.586Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:18:39.514Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:18:40.404Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:18:43.534Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:18:46.688Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:18:47.893Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:18:48.647Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:18:49.425Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:18:54.331Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:18:57.330Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:18:57.332Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:19:00.319Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:19:00.418Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:19:00.739Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:19:03.246Z","arm":"V","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:19:04.510Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:19:05.730Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:19:09.233Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:19:12.897Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:19:13.790Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:19:14.600Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:19:15.034Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:19:17.735Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:19:22.050Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:19:23.408Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:19:26.108Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:19:27.378Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:19:32.487Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:19:35.006Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:19:35.118Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:19:42.677Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:19:42.912Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"address":"Van Beuningenstraat 1, 3039WB Rotterdam"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:19:43.483Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:19:44.230Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:19:47.504Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:19:50.149Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:19:50.715Z","arm":"NTV","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:19:51.980Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:19:52.738Z","arm":"NTV","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:19:52.872Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:19:52.956Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:19:54.836Z","arm":"NTV","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:19:55.682Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:20:01.178Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:20:03.919Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:20:04.371Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:20:05.432Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:20:11.634Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:20:12.899Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:20:13.340Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:20:14.641Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:20:20.659Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:20:21.249Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:20:23.675Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:20:23.686Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:20:25.529Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:20:25.601Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:20:32.125Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:20:32.652Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:20:33.115Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:20:41.122Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:20:41.338Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:20:42.031Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:20:50.764Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:20:50.770Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:20:50.954Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:20:51.792Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:20:56.186Z","arm":"TV","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:21:01.433Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:21:03.532Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:21:03.797Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:21:04.339Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:21:07.040Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:21:14.941Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:21:15.469Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:21:16.108Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:21:16.416Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:21:17.030Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:21:28.067Z","arm":"NV","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:21:28.443Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:21:28.722Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:21:29.523Z","arm":"NV","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:21:30.260Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:21:30.854Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:21:41.291Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:21:42.936Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:21:44.317Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:21:46.171Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:21:53.453Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:21:56.313Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:21:57.526Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:21:57.697Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:21:59.124Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:22:00.840Z","arm":"NT","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:22:02.424Z","arm":"NT","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:22:08.795Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:22:10.111Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:22:11.011Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:22:12.531Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:22:21.383Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:22:22.745Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:22:23.239Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:22:24.021Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:22:26.882Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:22:30.185Z","arm":"T","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:22:35.290Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:22:36.574Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:22:37.570Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:22:41.041Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:22:45.239Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:22:48.479Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:22:51.695Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:22:57.826Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:23:01.374Z","arm":"N","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:23:01.486Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:23:03.852Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:23:04.311Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:23:05.157Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:23:11.266Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:23:16.878Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:23:18.321Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:23:23.163Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:23:26.653Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:23:29.530Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:23:30.158Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:23:31.164Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:23:33.468Z","arm":"Vplus","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:23:38.028Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:23:43.135Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:23:45.430Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:23:51.380Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:23:53.395Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:23:56.652Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:23:56.970Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:23:59.974Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:24:06.752Z","arm":"N","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:24:10.167Z","arm":"N","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:24:23.377Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:24:37.783Z","arm":"NT","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:24:39.128Z","arm":"NT","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:24:43.292Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:24:51.061Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:25:03.396Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:25:05.127Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:25:10.712Z","arm":"T","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:25:20.477Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:25:30.703Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:25:41.561Z","arm":"V","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:25:44.299Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:25:57.847Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:26:10.487Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:26:14.237Z","arm":"NV","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:26:22.336Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:26:33.401Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:26:39.624Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:26:49.565Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:26:50.280Z","arm":"NTV","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:26:52.258Z","arm":"NTV","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:26:53.302Z","arm":"NTV","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:26:54.338Z","arm":"NTV","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:27:19.447Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:27:26.049Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:27:29.141Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:27:29.930Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:27:43.636Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:27:51.589Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:27:55.852Z","arm":"Vplus","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:27:57.188Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:28:11.718Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:28:17.144Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:28:24.117Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:28:42.079Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:28:44.948Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:28:50.227Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:28:53.579Z","arm":"TV","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:29:03.984Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:29:19.344Z","arm":"NTV","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:29:20.554Z","arm":"NTV","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:30:12.016Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:30:23.276Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:30:23.992Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:30:28.183Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:30:36.572Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:30:37.895Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:30:41.816Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:30:51.250Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:30:54.738Z","arm":"Vplus","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:30:56.126Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:31:08.554Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:31:12.748Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:31:24.064Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:31:28.719Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:31:29.756Z","arm":"TV","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:31:37.043Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:31:41.721Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:31:47.045Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:31:47.937Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:31:52.726Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:32:01.273Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:32:03.922Z","arm":"NT","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:32:10.439Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:32:19.856Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:32:21.124Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:32:37.444Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:32:41.881Z","arm":"T","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:32:44.670Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:33:12.301Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:33:12.593Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:33:18.665Z","arm":"V","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:34:05.010Z","arm":"N","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:34:45.970Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:34:55.936Z","arm":"NV","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:34:58.718Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:35:12.150Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:35:27.628Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:35:42.287Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:35:48.420Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:37:17.656Z","arm":"NT","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:37:20.425Z","arm":"NT","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:37:22.466Z","arm":"NT","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:37:44.925Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:37:46.564Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:37:46.844Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:38:12.256Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:38:12.597Z","arm":"Vplus","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:38:24.943Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:38:37.870Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:38:50.049Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:38:59.973Z","arm":"TV","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:39:05.452Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:39:06.710Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:39:52.051Z","arm":"none","value":"1.0","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:39:52.099Z","arm":"none","value":"0","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:39:52.153Z","arm":"none","value":"1.4","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:40:00.207Z","arm":"N","value":"1.4","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:40:01.598Z","arm":"none","value":"1.4","route":"none","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:40:01.664Z","arm":"none","value":"1.0","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:40:01.768Z","arm":"N","value":"1.0","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:40:02.563Z","arm":"none","value":"0","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:40:03.227Z","arm":"N","value":"0","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:40:10.286Z","arm":"NT","value":"1.4","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:40:11.569Z","arm":"NT","value":"1.0","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:40:11.888Z","arm":"NT","value":"0","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:40:15.691Z","arm":"none","value":"1.4","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:40:18.190Z","arm":"V","value":"1.4","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:40:18.207Z","arm":"V","value":"1.0","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:40:20.113Z","arm":"V","value":"0","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:40:22.534Z","arm":"none","value":"1.0","route":"none","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:40:24.371Z","arm":"NTV","value":"1.4","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:40:25.954Z","arm":"NTV","value":"1.0","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:40:26.934Z","arm":"NTV","value":"0","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:40:28.504Z","arm":"none","value":"1.4","route":"none","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:40:29.218Z","arm":"none","value":"0","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:40:31.295Z","arm":"Vplus","value":"1.4","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:40:33.222Z","arm":"Vplus","value":"1.0","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:40:33.770Z","arm":"Vplus","value":"0","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:40:37.768Z","arm":"NV","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:40:39.180Z","arm":"none","value":"1.4","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:40:39.756Z","arm":"NV","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:40:40.813Z","arm":"none","value":"1.0","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:40:40.989Z","arm":"none","value":"0","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:40:41.784Z","arm":"NV","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:40:47.583Z","arm":"N","value":"1.4","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:40:49.998Z","arm":"N","value":"1.4","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:40:50.660Z","arm":"N","value":"1.0","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:40:50.803Z","arm":"N","value":"0","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:40:59.435Z","arm":"NT","value":"1.4","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:41:00.325Z","arm":"N","value":"1.4","route":"N","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:41:00.370Z","arm":"NT","value":"1.0","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:41:00.668Z","arm":"NT","value":"0","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:41:06.948Z","arm":"none","value":"1.0","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:41:08.023Z","arm":"V","value":"1.4","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:41:08.661Z","arm":"V","value":"1.0","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:41:09.091Z","arm":"none","value":"0","route":"none","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:41:09.283Z","arm":"V","value":"0","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:41:16.100Z","arm":"NTV","value":"1.4","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:41:16.102Z","arm":"NTV","value":"1.0","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:41:16.231Z","arm":"NTV","value":"0","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:41:19.371Z","arm":"N","value":"1.0","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:41:22.251Z","arm":"V","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:41:22.567Z","arm":"N","value":"0","route":"N","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:41:23.184Z","arm":"Vplus","value":"1.4","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:41:23.718Z","arm":"Vplus","value":"1.0","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:41:23.772Z","arm":"Vplus","value":"0","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:41:30.276Z","arm":"none","value":"1.4","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:41:30.897Z","arm":"none","value":"1.0","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:41:30.903Z","arm":"N","value":"1.0","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:41:31.050Z","arm":"N","value":"1.4","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:41:31.433Z","arm":"none","value":"0","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:41:38.067Z","arm":"N","value":"1.4","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:41:40.475Z","arm":"N","value":"0","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:41:40.608Z","arm":"N","value":"1.0","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:41:42.837Z","arm":"NT","value":"1.4","route":"NT","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:41:46.863Z","arm":"NT","value":"1.4","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:41:47.696Z","arm":"NT","value":"1.0","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:41:50.024Z","arm":"N","value":"1.0","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:41:51.345Z","arm":"NT","value":"0","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:41:53.777Z","arm":"V","value":"1.4","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:41:54.879Z","arm":"V","value":"1.0","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:41:55.542Z","arm":"N","value":"0","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:41:58.485Z","arm":"V","value":"0","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:42:01.355Z","arm":"NTV","value":"1.4","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:42:02.720Z","arm":"NTV","value":"1.0","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:42:04.972Z","arm":"NTV","value":"0","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:42:07.779Z","arm":"Vplus","value":"1.4","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:42:09.352Z","arm":"Vplus","value":"1.0","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:42:10.118Z","arm":"NT","value":"1.4","route":"NT","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:42:13.082Z","arm":"Vplus","value":"0","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:42:13.958Z","arm":"N","value":"0","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:42:15.235Z","arm":"N","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:42:19.265Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:42:19.267Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:42:19.540Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:42:24.467Z","arm":"NT","value":"1.4","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:42:28.081Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:42:28.696Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:42:28.725Z","arm":"NT","value":"1.0","route":"NT","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:42:28.840Z","arm":"NT","value":"0","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:42:29.614Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:42:36.206Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:42:37.281Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:42:37.669Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:42:40.247Z","arm":"NT","value":"0","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:42:42.518Z","arm":"NT","value":"1.0","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:42:44.822Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:42:46.263Z","arm":"V","value":"1.4","route":"V","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:42:46.808Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:42:46.925Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:42:51.846Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:42:53.753Z","arm":"NT","value":"0","route":"NT","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:42:53.895Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:42:58.450Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:42:59.083Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:43:03.377Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:43:06.508Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:43:07.358Z","arm":"V","value":"1.0","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:43:07.899Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:43:09.993Z","arm":"V","value":"0","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:43:11.065Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:43:15.655Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:43:17.676Z","arm":"T","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:43:22.043Z","arm":"V","value":"1.4","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:43:22.768Z","arm":"V","value":"0","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:43:25.088Z","arm":"none","value":"1.4","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:43:25.195Z","arm":"none","value":"1.0","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:43:25.382Z","arm":"none","value":"0","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:43:33.581Z","arm":"V","value":"1.4","route":"V","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:43:34.947Z","arm":"V","value":"0","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:43:38.473Z","arm":"N","value":"1.4","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:43:39.011Z","arm":"N","value":"1.0","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:43:39.885Z","arm":"N","value":"0","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:43:48.777Z","arm":"V","value":"1.0","route":"V","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:43:49.300Z","arm":"NTV","value":"1.4","route":"NTV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:43:52.788Z","arm":"NT","value":"1.0","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:43:53.079Z","arm":"NT","value":"1.4","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:43:54.548Z","arm":"NTV","value":"1.0","route":"NTV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:43:57.221Z","arm":"NT","value":"0","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:44:01.771Z","arm":"V","value":"1.0","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:44:03.805Z","arm":"V","value":"1.4","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:44:04.388Z","arm":"V","value":"1.0","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:44:12.251Z","arm":"V","value":"0","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:44:15.005Z","arm":"NTV","value":"1.4","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:44:15.113Z","arm":"NTV","value":"1.0","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:44:23.487Z","arm":"NTV","value":"1.4","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:44:24.166Z","arm":"NTV","value":"0","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:44:25.305Z","arm":"NTV","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:44:26.138Z","arm":"NTV","value":"0","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:44:26.793Z","arm":"Vplus","value":"1.4","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:44:27.634Z","arm":"Vplus","value":"1.0","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:44:31.775Z","arm":"NTV","value":"1.0","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:44:36.787Z","arm":"Vplus","value":"0","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:44:38.068Z","arm":"none","value":"1.4","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:44:40.416Z","arm":"none","value":"1.0","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:44:43.863Z","arm":"NTV","value":"1.4","route":"NTV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:44:45.709Z","arm":"none","value":"0","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:44:45.931Z","arm":"Vplus","value":"1.4","route":"Vplus","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:44:46.200Z","arm":"NTV","value":"0","route":"NTV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:44:52.614Z","arm":"N","value":"1.4","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:44:54.725Z","arm":"Vplus","value":"1.0","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:44:55.256Z","arm":"N","value":"1.0","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:44:56.544Z","arm":"Vplus","value":"1.4","route":"Vplus","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:44:57.983Z","arm":"NTV","value":"0","route":"NTV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:44:59.564Z","arm":"N","value":"0","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:45:05.434Z","arm":"NV","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:45:07.606Z","arm":"Vplus","value":"1.0","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:45:08.138Z","arm":"NT","value":"1.4","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:45:10.301Z","arm":"NT","value":"1.0","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:45:10.321Z","arm":"Vplus","value":"0","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:45:10.693Z","arm":"Vplus","value":"1.4","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:45:13.343Z","arm":"NT","value":"0","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:45:19.004Z","arm":"Vplus","value":"1.0","route":"Vplus","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:45:21.455Z","arm":"V","value":"1.4","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:45:21.582Z","arm":"V","value":"1.0","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:45:25.450Z","arm":"Vplus","value":"0","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:45:26.042Z","arm":"V","value":"0","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:45:33.161Z","arm":"NTV","value":"1.4","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:45:33.400Z","arm":"NTV","value":"1.0","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:45:37.842Z","arm":"NTV","value":"0","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:45:46.004Z","arm":"Vplus","value":"1.4","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:45:46.628Z","arm":"Vplus","value":"1.0","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:45:49.899Z","arm":"Vplus","value":"0","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:45:57.546Z","arm":"none","value":"1.4","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:45:58.813Z","arm":"none","value":"1.0","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:46:01.048Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:46:01.253Z","arm":"none","value":"0","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:46:11.790Z","arm":"N","value":"1.4","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:46:14.727Z","arm":"N","value":"1.0","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:46:14.774Z","arm":"N","value":"0","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:46:21.049Z","arm":"Vplus","value":"0","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:46:25.450Z","arm":"NT","value":"1.4","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:46:26.436Z","arm":"NT","value":"1.0","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:46:29.555Z","arm":"NT","value":"0","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:46:32.544Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:46:35.256Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:46:36.557Z","arm":"V","value":"1.4","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:46:37.998Z","arm":"V","value":"1.0","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:46:43.698Z","arm":"V","value":"0","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:46:46.609Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:46:48.758Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:46:50.996Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:46:51.014Z","arm":"NTV","value":"1.4","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:46:51.619Z","arm":"NTV","value":"1.0","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:46:57.816Z","arm":"NTV","value":"0","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:47:01.718Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:47:02.132Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:47:03.552Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:47:04.144Z","arm":"Vplus","value":"1.4","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:47:04.953Z","arm":"Vplus","value":"1.0","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:47:09.592Z","arm":"Vplus","value":"0","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:47:10.282Z","arm":"T","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:47:14.984Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:47:17.315Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:47:20.074Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:47:20.227Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:47:20.277Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:47:23.400Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:47:28.316Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:47:30.151Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:47:30.185Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:47:32.131Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:47:33.961Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:47:37.896Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:47:41.587Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:47:41.946Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:47:42.960Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:47:45.056Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:47:45.118Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:47:50.153Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:47:52.581Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:47:54.241Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:47:54.835Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:47:58.407Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:48:01.117Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:48:03.382Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:48:05.389Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:48:05.516Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:48:09.353Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:48:13.109Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:48:18.309Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:48:20.884Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:48:20.948Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:48:25.155Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:48:28.890Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:48:31.989Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T17:48:40.008Z","arm":"none","value":"0","route":"none","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:48:40.667Z","arm":"none","value":"1.0","route":"none","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:49:10.691Z","arm":"none","value":"1.4","route":"none","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:49:12.981Z","arm":"none","value":"0","route":"none","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:49:35.857Z","arm":"none","value":"1.4","route":"none","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:49:38.373Z","arm":"none","value":"0","route":"none","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:49:41.755Z","arm":"none","value":"1.0","route":"none","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:49:52.251Z","arm":"N","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:50:02.914Z","arm":"N","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:50:04.373Z","arm":"none","value":"1.4","route":"none","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:50:04.564Z","arm":"N","value":"1.4","route":"N","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:50:10.367Z","arm":"none","value":"1.0","route":"none","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:50:36.946Z","arm":"N","value":"0","route":"N","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:50:49.020Z","arm":"NTV","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:50:52.161Z","arm":"N","value":"1.4","route":"N","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:50:58.176Z","arm":"N","value":"1.0","route":"N","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:51:24.717Z","arm":"N","value":"0","route":"N","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:51:45.019Z","arm":"Vplus","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:51:47.456Z","arm":"N","value":"1.4","route":"N","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:51:51.372Z","arm":"N","value":"0","route":"N","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:52:16.486Z","arm":"NT","value":"1.0","route":"NT","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:52:16.815Z","arm":"NT","value":"1.4","route":"NT","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:52:39.883Z","arm":"NT","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:52:40.997Z","arm":"NT","value":"1.4","route":"NT","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:52:51.423Z","arm":"N","value":"1.0","route":"N","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:53:05.624Z","arm":"NT","value":"1.4","route":"NT","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:53:18.616Z","arm":"N","value":"1.0","route":"N","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:53:28.727Z","arm":"NT","value":"1.0","route":"NT","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:53:29.107Z","arm":"NT","value":"0","route":"NT","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:53:39.486Z","arm":"N","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:53:43.486Z","arm":"V","value":"1.4","route":"V","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:53:54.271Z","arm":"NT","value":"1.0","route":"NT","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:53:54.935Z","arm":"NT","value":"0","route":"NT","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:54:07.380Z","arm":"V","value":"1.4","route":"V","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:54:18.544Z","arm":"NT","value":"0","route":"NT","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:54:32.543Z","arm":"V","value":"1.4","route":"V","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:54:33.066Z","arm":"V","value":"1.0","route":"V","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:55:01.905Z","arm":"NTV","value":"1.4","route":"NTV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:55:06.234Z","arm":"V","value":"0","route":"V","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:55:26.326Z","arm":"V","value":"0","route":"V","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:55:26.705Z","arm":"NTV","value":"1.4","route":"NTV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:55:30.215Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:55:37.027Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:55:40.472Z","arm":"V","value":"1.0","route":"V","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:55:44.435Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:55:48.351Z","arm":"V","value":"0","route":"V","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:56:07.439Z","arm":"NTV","value":"1.0","route":"NTV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:56:20.890Z","arm":"NTV","value":"1.4","route":"NTV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:56:30.515Z","arm":"NTV","value":"1.0","route":"NTV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:56:35.912Z","arm":"T","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:56:42.649Z","arm":"NTV","value":"0","route":"NTV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:57:01.649Z","arm":"V","value":"1.0","route":"V","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:57:20.083Z","arm":"NTV","value":"1.0","route":"NTV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:57:27.150Z","arm":"Vplus","value":"1.4","route":"Vplus","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:57:36.711Z","arm":"NTV","value":"0","route":"NTV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:57:39.545Z","arm":"TV","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:57:43.417Z","arm":"Vplus","value":"1.0","route":"Vplus","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:57:57.242Z","arm":"NTV","value":"0","route":"NTV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:58:00.685Z","arm":"Vplus","value":"1.0","route":"Vplus","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:58:20.141Z","arm":"Vplus","value":"0","route":"Vplus","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:58:22.954Z","arm":"Vplus","value":"1.0","route":"Vplus","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:58:37.218Z","arm":"Vplus","value":"1.4","route":"Vplus","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:58:45.055Z","arm":"Vplus","value":"0","route":"Vplus","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:58:49.968Z","arm":"V","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T17:59:05.957Z","arm":"Vplus","value":"1.4","route":"Vplus","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:59:29.719Z","arm":"Vplus","value":"0","route":"Vplus","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:59:50.625Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:59:52.014Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:59:52.082Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T17:59:55.895Z","arm":"NV","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T18:00:10.862Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T18:00:14.799Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T18:00:16.361Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T18:00:29.805Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T18:00:32.467Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T18:00:40.849Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T18:00:45.836Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T18:00:48.457Z","arm":"NTV","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T18:00:49.273Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T18:00:56.335Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T18:01:06.437Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T18:01:06.581Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T18:01:19.178Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T18:01:26.113Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T18:01:28.573Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T18:01:39.170Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T18:01:44.638Z","arm":"Vplus","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T18:01:45.621Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T18:02:02.642Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T18:02:23.072Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"huisnummer":1,"postcode":"3039WB"},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T18:02:51.666Z","arm":"NT","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T18:04:01.029Z","arm":"N","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T18:04:02.446Z","arm":"N","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T18:05:41.440Z","arm":"N","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T18:05:42.966Z","arm":"N","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T18:11:22.562Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"codex-mcp-client/0.165.0"}
+{"t":"2026-11-30T20:00:18.554Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:00:18.980Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:00:19.265Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:00:28.607Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:00:29.059Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:00:29.467Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:00:36.918Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:00:38.815Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:00:39.681Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:00:46.584Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:00:47.626Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:00:47.926Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:00:56.811Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:00:57.886Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:00:59.167Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:01:05.460Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:01:07.190Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:01:07.814Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:01:14.110Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:01:16.401Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:01:17.495Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:01:25.275Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:01:27.540Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:01:27.976Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:01:34.599Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:01:36.811Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:01:37.011Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:01:42.684Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:01:45.372Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:01:46.351Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:01:53.764Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:01:56.750Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:01:57.018Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:02:03.964Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:02:06.417Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:02:06.714Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:02:13.400Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:02:15.738Z","arm":"T","value":"3.59","route":"T","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:02:15.740Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:02:23.405Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:02:25.483Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:02:26.906Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:02:31.713Z","arm":"TV","value":"3.59","route":"TV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:02:35.342Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:02:35.897Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:02:44.667Z","arm":"none","value":"1.0","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:02:45.116Z","arm":"none","value":"1.4","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:02:45.322Z","arm":"none","value":"0","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:02:54.681Z","arm":"N","value":"1.0","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:02:54.772Z","arm":"N","value":"1.4","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:02:56.231Z","arm":"N","value":"0","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:03:04.923Z","arm":"NT","value":"1.4","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:03:05.278Z","arm":"NT","value":"0","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:03:05.580Z","arm":"NT","value":"1.0","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:03:13.798Z","arm":"V","value":"1.4","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:03:14.541Z","arm":"V","value":"1.0","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:03:14.946Z","arm":"V","value":"0","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:03:22.913Z","arm":"NTV","value":"1.4","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:03:23.031Z","arm":"NTV","value":"0","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:03:23.285Z","arm":"NTV","value":"1.0","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:03:31.519Z","arm":"Vplus","value":"1.4","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:03:31.649Z","arm":"Vplus","value":"1.0","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:03:31.726Z","arm":"Vplus","value":"0","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:03:39.232Z","arm":"none","value":"1.4","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:03:39.316Z","arm":"none","value":"1.0","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:03:40.203Z","arm":"none","value":"0","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:03:49.423Z","arm":"N","value":"0","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:03:49.597Z","arm":"N","value":"1.4","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:03:50.683Z","arm":"N","value":"1.0","route":"N","tool":"get_building_profile","args":{"postcode":"3039 WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:03:59.094Z","arm":"NT","value":"1.4","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:04:00.969Z","arm":"NT","value":"1.0","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:04:02.163Z","arm":"NT","value":"0","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:04:08.084Z","arm":"V","value":"1.4","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:04:09.095Z","arm":"V","value":"1.0","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:04:11.275Z","arm":"V","value":"0","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:04:16.623Z","arm":"NTV","value":"1.4","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:04:17.780Z","arm":"NTV","value":"1.0","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:04:19.500Z","arm":"NTV","value":"0","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:04:26.414Z","arm":"Vplus","value":"1.4","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:04:26.928Z","arm":"Vplus","value":"1.0","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:04:29.100Z","arm":"Vplus","value":"0","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:04:34.490Z","arm":"none","value":"1.4","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:04:35.148Z","arm":"none","value":"1.0","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:04:37.019Z","arm":"none","value":"0","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:04:43.882Z","arm":"N","value":"1.4","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:04:46.339Z","arm":"N","value":"1.0","route":"N","tool":"get_building_profile","args":{"postcode":"3039 WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:04:46.816Z","arm":"N","value":"0","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:04:55.868Z","arm":"NT","value":"1.4","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:04:56.938Z","arm":"NT","value":"0","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:04:57.047Z","arm":"NT","value":"1.0","route":"NT","tool":"get_building_profile","args":{"postcode":"3039 WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:05:04.603Z","arm":"V","value":"1.4","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:05:05.474Z","arm":"V","value":"1.0","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:05:05.562Z","arm":"V","value":"0","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:05:13.118Z","arm":"NTV","value":"1.4","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:05:13.678Z","arm":"NTV","value":"1.0","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:05:13.959Z","arm":"NTV","value":"0","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:05:21.750Z","arm":"Vplus","value":"1.4","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:05:22.303Z","arm":"Vplus","value":"1.0","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:05:22.796Z","arm":"Vplus","value":"0","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:05:31.302Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:05:31.831Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:05:32.831Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039 WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:05:41.191Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:05:42.072Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:05:43.194Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:05:51.917Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:05:52.554Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:05:54.451Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:06:01.599Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:06:03.030Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:06:04.766Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:06:11.654Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:06:14.384Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:06:14.641Z","arm":"none","value":"3.59","route":"none","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:06:22.087Z","arm":"N","value":"3.59","route":"N","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:06:23.540Z","arm":"NT","value":"3.59","route":"NT","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:06:26.305Z","arm":"V","value":"3.59","route":"V","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:06:31.960Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:06:33.480Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:06:34.874Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:48:38.254Z","arm":"N","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T20:49:45.437Z","arm":"T","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T20:50:48.653Z","arm":"TV","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T20:51:55.123Z","arm":"NTV","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T20:53:25.810Z","arm":"Vplus","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T20:54:32.906Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T20:56:53.923Z","arm":"N","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T20:58:29.380Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:00:03.341Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:01:23.459Z","arm":"N","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:01:59.456Z","arm":"V","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:02:35.711Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:02:36.879Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:02:38.326Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:03:16.229Z","arm":"T","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:04:03.773Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:04:05.713Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:04:12.217Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:04:47.395Z","arm":"V","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:05:28.923Z","arm":"N","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:06:12.674Z","arm":"T","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:07:33.238Z","arm":"N","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:08:15.803Z","arm":"T","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:08:16.895Z","arm":"T","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:08:55.761Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:09:59.450Z","arm":"N","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:11:07.148Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:11:08.220Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:11:47.551Z","arm":"T","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:11:49.921Z","arm":"T","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:12:31.600Z","arm":"V","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}

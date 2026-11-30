@@ -1,0 +1,32 @@
+{
+ "answer": "**Yes.** The building profile for Van Beuningenstraat 1 reports an overheating indicator of **3.59** and flags it as above the limit.\n\nThe figure comes from the dwelling’s energy assessment, recorded on 31 January 2022 using NTA 8800:2020. It is an indicator of potential overheating, not a measurement of indoor temperatures or proof that the dwelling currently overheats. Changes since the assessment, such as added external shading or cooling, could affect the actual risk.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 73508,
+  "cached_input_tokens": 70912,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 253,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "NV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 3,
+ "seconds": 14.1
+}

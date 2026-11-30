@@ -1,0 +1,32 @@
+{
+ "answer": "The available building assessment indicates a **low overheating risk**: its TOjuli indicator is **1.0**, below the **1.2** threshold used for new dwellings. The address is listed as an apartment built in 1937, with energy label A; the assessment dates from January 2022.\n\nThat indicator is a standardized estimate, not a guarantee of comfort during a heatwave. Actual indoor temperatures depend on factors such as the apartment’s orientation, shading, ventilation, and how it is used.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 50947,
+  "cached_input_tokens": 47232,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 233,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "NT",
+ "value": "1.0",
+ "question": "direct",
+ "i": 3,
+ "seconds": 12.5
+}

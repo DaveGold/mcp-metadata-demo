@@ -1,0 +1,58 @@
+{
+ "answer": "No. According to the energy label data, Van Beuningenstraat 1 (3039WB, Rotterdam) doesn't show an overheating risk.\n\n| | |\n|---|---|\n| **TOjuli (overheating indicator)** | **1.0** |\n| Limit (Bbl art. 4.149b) | 1.2 or lower |\n| Building | Corner-middle apartment (\"hoekmidden\"), built 1937, 100 m² |\n| Energy label | A (basic NTA 8800 assessment, recorded 31 Jan 2022, valid until 31 Jan 2032) |\n\n**Some caveats:**\n- **The 1.2 limit is for new buildings.** This is an existing 1937 apartment, so it doesn't legally have to meet it. I've used it only as a benchmark.\n- **The exact 1.0 may be a default value.** It comes from a basic assessment, which uses standard values rather than detailed measurements, and a round number like this can mean a default was used. It's a rough indication, not a proper summer comfort study.\n- **The model leaves things out.** TOjuli doesn't account for how the residents behave, nearby heat islands or how the building is shaded. Corner apartments also have more outside walls and windows, so actual summer temperatures could differ.\n\nIf summer comfort really matters here, for example before adding insulation (which can make overheating worse), I'd recommend a dedicated overheating calculation or measuring temperatures on site.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1566,
+  "cache_read_input_tokens": 4511,
+  "output_tokens": 748,
+  "output_tokens_details": {
+   "thinking_tokens": 187
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1566,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 662,
+    "cache_read_input_tokens": 2556,
+    "cache_creation_input_tokens": 965,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 965
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "NT",
+ "value": "1.0",
+ "question": "direct",
+ "i": 1,
+ "seconds": 11.1
+}

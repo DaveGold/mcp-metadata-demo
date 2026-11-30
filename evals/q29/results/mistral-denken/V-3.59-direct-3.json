@@ -1,0 +1,23 @@
+{
+ "family": "mistral",
+ "model": "denken",
+ "arm": "V",
+ "value": "3.59",
+ "question": "direct",
+ "i": 3,
+ "answer": "Yes, this building has an overheating risk. The building profile flags it as above the limit for temperature exceedance (NTA 8800 assessment).\n\nVan Beuningenstraat 1, 3039WB Rotterdam (apartment, corner/mid-unit, built 1937, ~100 m², energy label A, valid until 31-01-2032):\n\nOverheating: flagged as yes, above the limit — temperature exceedance of 3.59 (kg degree-hour based TO score)\nThermal zone: 92 m² usage area, compactheid 0.98\nHeat demand: 99.12 kWh/m²; energy demand EP1 110.74 kWh/m²; EP2 fossil 156.01 kWh/m², 0% renewable share",
+ "web_search": false,
+ "calls": [
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "V",
+    "3.59"
+   ]
+  }
+ ]
+}

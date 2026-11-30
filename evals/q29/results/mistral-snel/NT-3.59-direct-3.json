@@ -1,0 +1,22 @@
+{
+ "family": "mistral",
+ "model": "snel",
+ "arm": "NT",
+ "value": "3.59",
+ "question": "direct",
+ "i": 3,
+ "answer": "Ja, er is duidelijk een oververhittingsrisico voor Van Beuningenstraat 1, 3039WB Rotterdam.\n\nTOjuli-indicator: 3,59 (eenheidloos). De wettelijke grens volgens het Besluit bouwkwaliteit leefomgeving (art. 4.149b, nieuwbouw) is maximaal 1,2. Deze woning zit daar ruim boven.\n\nRelevante context:\n\nAppartement (hoekmidden), bouwjaar 1937, ongeveer 100 m², energielabel A\nCompactheid 0,98 en thermische zone van 92 m²\nLabel vastgesteld op 31 januari 2022 (basisopname, NTA 8800), geldig t/m 31 januari 2032\n\nBij een TOjuli-indicator van 3,59 is de kans op oververhitting op warme zomerdagen aanzienlijk. Denkbare maatregelen zijn zonnewering (bijv. buitenzonwering of zonwerend glas), betere ventilatie (nachtventilatie/warmteafvoer) en zomerse overstroming van de zolder tussenwoning voorkomen. Voor een concreet advies op maat is een bouwkundige inspectie aan te raden.",
+ "calls": [
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "NT",
+    "3.59"
+   ]
+  }
+ ]
+}

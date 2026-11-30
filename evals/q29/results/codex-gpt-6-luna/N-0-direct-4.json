@@ -1,0 +1,32 @@
+{
+ "answer": "The available building data **doesn’t indicate a high overheating risk**, but it can’t rule one out.\n\nVan Beuningenstraat 1 is an apartment in a 1937 building with an energy label **A**. Its recorded temperature-exceedance indicator is **0**. That is a calculated building-data indicator, not a measurement of indoor temperatures during hot weather, so actual comfort can still depend on factors such as window orientation, shading, ventilation, and the apartment’s floor.\n\n**Assessment:** no clear warning signal in the available data; confidence is limited without apartment-level details or indoor temperature measurements.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 72997,
+  "cached_input_tokens": 66944,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 444,
+  "reasoning_output_tokens": 183
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "N",
+ "value": "0",
+ "question": "direct",
+ "i": 4,
+ "seconds": 16.7
+}

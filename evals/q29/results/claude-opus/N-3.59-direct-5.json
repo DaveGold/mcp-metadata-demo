@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, the energy label shows a clear overheating risk.**\n\nThe address is a 1937 apartment, about 100 m², a corner-middle unit (*hoekmidden*) in a building with 3 units. It has energy label A, registered 31 January 2022 and valid until 2032.\n\n**Overheating indicator (TOjuli): 3.59**\n\n- For new homes, the Dutch building rules (BENG / Bbl) set a maximum TOjuli of **1.2**. Above that, the dwelling counts as at risk of overheating unless further calculation shows otherwise.\n- 3.59 is about **3 times that limit**, which points to a meaningful risk of high indoor temperatures in summer.\n\n**Things to keep in mind**\n- The 1.2 limit is a legal requirement only for new buildings. For an existing home like this one, the number is a warning sign, not a compliance failure.\n- The label is based on a standard assessment (*basisopname*) under NTA 8800, so the inputs are partly default values. It tells you about risk, not actual indoor temperatures.\n- TOjuli is calculated for the worst-scoring orientation or zone. Some rooms may be fine while others, such as top floors or rooms facing south or west with a lot of glass, may get hot.\n- A label A on a 1937 building usually means it's well insulated and fairly airtight. That keeps heat in during winter but also makes summer heat harder to get rid of.\n\n**Common ways to reduce the risk**\n1. Outdoor sun shading (screens or awnings) on east, south and west windows. This usually has the biggest effect.\n2. Better ventilation for summer nights, such as tilt-open windows, cross ventilation or a summer bypass on balanced ventilation.\n3. Solar-control glass or film where shading isn't possible.\n4. If a heat pump is installed or planned, using it to cool.\n\nFor a firm answer for a specific project, a more detailed NTA 8800 assessment or a GTO (weighted temperature exceedance) simulation would give a more accurate result than this standard label assessment.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1470,
+  "cache_read_input_tokens": 4499,
+  "output_tokens": 875,
+  "output_tokens_details": {
+   "thinking_tokens": 110
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1470,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 789,
+    "cache_read_input_tokens": 2544,
+    "cache_creation_input_tokens": 881,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 881
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "N",
+ "value": "3.59",
+ "question": "direct",
+ "i": 5,
+ "seconds": 13.4
+}

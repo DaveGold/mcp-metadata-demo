@@ -1,0 +1,58 @@
+{
+ "answer": "**The data doesn't give a number of overheating hours per year.** The building record has an overheating figure, but it measures something else.\n\n**What the record shows for Van Beuningenstraat 1, 3039WB Rotterdam:**\n- **Temperature exceedance (TO-juli): 3.59.** This comes from the energy label calculation (NTA 8800). It indicates how far the indoor temperature is expected to go above the comfort limit in July, under standard conditions. It is not a count of hours, and it only covers July.\n- **Rating: above the limit.** The usual limit is 1.2, which is the requirement for new homes. 3.59 is about three times that, so the overheating risk is high. Older homes like this one aren't legally required to meet the limit, so that comparison is only a guide.\n\n**Context:** It's a corner apartment in the middle of the block, about 100 m², built in 1937, with energy label A (recorded January 2022). The building does not use any renewable energy.\n\nTo get actual overheating hours per year (for example, hours above 25 °C or under the GTO/ATG comfort methods), someone would need to run a dynamic simulation of the home, such as a TO-juli-to-GTO calculation in a tool like VABI or DesignBuilder. The energy label doesn't include that figure.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1781,
+  "cache_read_input_tokens": 4226,
+  "output_tokens": 648,
+  "output_tokens_details": {
+   "thinking_tokens": 142
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1781,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 562,
+    "cache_read_input_tokens": 2557,
+    "cache_creation_input_tokens": 893,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 893
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "V",
+ "value": "3.59",
+ "question": "hours",
+ "i": 1,
+ "seconds": 11.1
+}

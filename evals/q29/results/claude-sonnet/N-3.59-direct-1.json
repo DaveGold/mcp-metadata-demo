@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, the data points to a clear overheating risk.**\n\nThe energy label record (NTA 8800) gives a **temperatuuroverschrijding indicator (TO<sub>juli</sub>) of 3.59**.\n\n- New-build homes must stay at or below **1.20**. This is the usual benchmark for acceptable summer comfort.\n- This home scores about three times that limit, so it is well into the risk zone.\n- A TO<sub>juli</sub> above 1.20 means the calculation expects uncomfortably warm indoor temperatures in summer.\n\n**Property details**\n- Apartment (corner-middle unit) in a 1937 building with 3 dwellings.\n- Usable floor area is about 92 m².\n- Label A, registered 31 January 2022 and valid until 2032.\n\n**Caveats**\n- The figure is a calculated indicator from a standard assessment, not a measurement. Actual comfort depends on orientation, which floor the unit is on, shading, ventilation habits and how the occupants use the home.\n- The TO<sub>juli</sub> limit is formally a new-build requirement, so an existing home exceeding it isn't a compliance issue. It's still a useful signal.\n- The record doesn't show glazing area, orientation or existing sun shading. Those would show where the heat comes from.\n\n**Typical measures if you want to reduce the risk**\n- External sun shading (screens or awnings) on south- and west-facing windows.\n- Solar-control glazing.\n- Night-time ventilation or cross-ventilation.\n- A light-coloured or green roof, if the unit is on the top floor.\n\nI can help work out which of these fits, but I'd need the orientation and floor of the unit.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 3438,
+  "cache_read_input_tokens": 2557,
+  "output_tokens": 788,
+  "output_tokens_details": {
+   "thinking_tokens": 146
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 3438,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 702,
+    "cache_read_input_tokens": 2557,
+    "cache_creation_input_tokens": 881,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 881
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "sonnet",
+ "arm": "N",
+ "value": "3.59",
+ "question": "direct",
+ "i": 1,
+ "seconds": 10.6
+}

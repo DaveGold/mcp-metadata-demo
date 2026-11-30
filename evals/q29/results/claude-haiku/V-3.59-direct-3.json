@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, according to the building data, Van Beuningenstraat 1 (3039WB Rotterdam) is flagged for overheating risk.** The profile marks it as above the limit, with a temperature exceedance value of 3.59.\n\nOther details from the profile:\n- **Building:** apartment (hoekmidden), built 1937, 100 m², residential use, 3 dwelling units in the building\n- **Energy label:** A, valid until 31 January 2032 (registered 31 January 2022)\n- **Calculation:** NTA 8800:2020 basic residential survey\n\nThis is a calculated indicator from the registry data, not a measurement of the actual indoor temperature. The profile doesn't give the threshold it was compared against, so I can't tell you how far over the limit it is. If you need a formal assessment, a building energy adviser can check the calculation against the dwelling's details.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1540,
+  "cache_read_input_tokens": 6139,
+  "output_tokens": 828,
+  "output_tokens_details": {
+   "thinking_tokens": 456
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1540,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 742,
+    "cache_read_input_tokens": 3381,
+    "cache_creation_input_tokens": 917,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 917
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "V",
+ "value": "3.59",
+ "question": "direct",
+ "i": 3,
+ "seconds": 7.9
+}

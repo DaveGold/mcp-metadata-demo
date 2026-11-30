@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, the data points to elevated overheating risk, though the indicator needs some context.**\n\nFor Van Beuningenstraat 1 (3039WB Rotterdam), the building profile shows a `temperatuuroverschrijding_indicator` of **3.59** (unitless). Under the Dutch NTA 8800 framework, the overheating limit for new residential buildings is around **1.0**, so this value is well above that norm. I'm recalling that threshold from memory, so check it against NTA 8800 or the Bouwbesluit before relying on it.\n\nOther details from the profile:\n- **Building:** a 1937 corner apartment (*Appartement, Hoekmidden*) in residential use, with 3 residential units in the building.\n- **Energy label:** A, valid until 2032. The label doesn't measure overheating, so a good label doesn't rule it out.\n- **Thermal zone:** about 92 m² of usable floor area, with a compactness of 0.98.\n\nThe profile doesn't break down the cause, such as window area, orientation, shading, or ventilation. Since this is a basic registration (*basisopname*) and the existing building wasn't modelled against a reference building, the value is an estimate. A detailed assessment would be needed to confirm the risk and identify its source.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1527,
+  "cache_read_input_tokens": 6138,
+  "output_tokens": 1234,
+  "output_tokens_details": {
+   "thinking_tokens": 731
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1527,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1148,
+    "cache_read_input_tokens": 3380,
+    "cache_creation_input_tokens": 905,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 905
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "N",
+ "value": "3.59",
+ "question": "direct",
+ "i": 4,
+ "seconds": 10.6
+}

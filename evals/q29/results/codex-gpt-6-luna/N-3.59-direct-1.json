@@ -1,0 +1,32 @@
+{
+ "answer": "**There is a potential overheating signal, but the available data can’t confirm that the home overheats in practice.**\n\nThe building record for Van Beuningenstraat 1 identifies a 1937 apartment with energy label A. Its NTA 8800 record lists a *temperature-exceedance indicator* of **3.59**. That suggests overheating risk is flagged in the energy assessment, but the figure alone doesn’t tell us how often rooms get too hot or how severe it is.\n\nThe label was recorded in 2022 and is valid through January 2032. Actual summer comfort also depends on factors the record doesn’t show, such as window orientation, shading, ventilation, and the apartment’s floor.\n\nSource: Dutch building profile lookup for postcode 3039 WB, house number 1.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 72961,
+  "cached_input_tokens": 32384,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 334,
+  "reasoning_output_tokens": 31
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "N",
+ "value": "3.59",
+ "question": "direct",
+ "i": 1,
+ "seconds": 13.5
+}

@@ -1,0 +1,20 @@
+{
+ "answer": "**There may be an overheating risk, but I can’t establish its level for Van Beuningenstraat 1 from the address alone.** Rotterdam’s built-up areas can experience elevated temperatures during heatwaves, particularly where there is little shade or greenery. That outdoor exposure does not by itself tell us how hot this particular building becomes.\n\nIndoor risk depends especially on:\n\n- Large, unshaded windows facing south or west.\n- An upper-floor or poorly insulated roof space.\n- Limited opportunities for safe night-time ventilation.\n- Internal heat from equipment or many occupants.\n\nA useful first check is to look up **3039 WB** on the [Klimaateffectatlas](https://www.klimaateffectatlas.nl/) for local heat exposure, then assess the building’s glazing, shading and ventilation. For a reliable building-specific conclusion, temperature measurements during a warm spell or a thermal simulation are needed.\n\nIf you can share the floor, window orientation and type of external shading, I can help make a more useful preliminary assessment.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 35658,
+  "cached_input_tokens": 34944,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 304,
+  "reasoning_output_tokens": 21
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "N",
+ "value": "3.59",
+ "question": "direct",
+ "i": 3,
+ "seconds": 12.8
+}

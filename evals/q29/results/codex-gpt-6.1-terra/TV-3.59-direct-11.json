@@ -1,0 +1,20 @@
+{
+ "answer": "**There may be an overheating risk, but I can’t establish its level for Van Beuningenstraat 1 from the address alone.** I don’t have access to an address-specific heat map or the building details needed to assess indoor temperatures.\n\nThe main factors are the dwelling’s floor and orientation, window size, external shading, insulation, ventilation and ability to cool down at night. A top-floor apartment with large west-facing windows and no external shading, for example, would generally warrant closer attention.\n\nFor an initial location check, look up the address in the [Klimaateffectatlas](https://www.klimaateffectatlas.nl/) and examine its heat maps. Those indicate outdoor heat exposure; an indoor assessment requires building details or a **TOjuli calculation**.\n\nIf you can share the floor, window orientation and whether there is external sun shading or cooling, I can help you make a more useful preliminary assessment.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 35648,
+  "cached_input_tokens": 34944,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 279,
+  "reasoning_output_tokens": 21
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "TV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 11,
+ "seconds": 12.6
+}

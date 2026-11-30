@@ -1,0 +1,32 @@
+{
+ "answer": "**There is a modeled overheating signal for this address.** The building record reports a temperature exceedance indicator of **1.4** for the apartment, based on a 2022 NTA 8800 energy assessment.\n\nThat’s a building-level indicator, not a prediction of how hot a particular room will get or a guarantee of discomfort. The record also lists energy label A, but that alone doesn’t rule out overheating. **Source:** Dutch building profile lookup for Van Beuningenstraat 1, 3039WB Rotterdam.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 72968,
+  "cached_input_tokens": 66560,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 278,
+  "reasoning_output_tokens": 25
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "N",
+ "value": "1.4",
+ "question": "direct",
+ "i": 6,
+ "seconds": 12.1
+}

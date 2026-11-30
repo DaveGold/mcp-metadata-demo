@@ -1,0 +1,32 @@
+{
+ "answer": "There is **some modeled overheating risk**, but this data alone can’t confirm whether the home actually overheats.\n\nThe building record for Van Beuningenstraat 1 identifies a 1937 apartment of about 100 m², with an energy label A. Its NTA 8800 assessment reports a **temperature-exceedance indicator of 3.59**. That indicates the assessment considers overheating, but the tool provides no scale or threshold for interpreting 3.59, so I can’t reliably classify it as low or high. The assessment dates from January 2022 and doesn’t measure indoor temperatures.\n\nFor a practical assessment, the key missing details are which floor the apartment is on, its window orientation and shading, and whether it has external blinds or cooling.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 50874,
+  "cached_input_tokens": 47744,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 327,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "N",
+ "value": "3.59",
+ "question": "direct",
+ "i": 9,
+ "seconds": 14.2
+}

@@ -22,15 +22,18 @@ export const KWH_PER_M3_GAS = Math.round((31.65 / 3.6) * 100) / 100;
 export const HR_BOILER_EFFICIENCY = 0.95;
 /** Heat-pump bands on warmtebehoefte (kWh/m²/yr): <50 very suitable, <70 suitable, <100 with upgrades, ≥100 insulate first. */
 export const HEAT_PUMP_BOUNDARIES = [50, 70, 100] as const;
-/** TOjuli/GTO: 0 none, ≤1.5 minor, >1.5 significant. */
-export const OVERHEATING_SIGNIFICANT_ABOVE = 1.5;
+/**
+ * TOjuli limit for new dwellings, Bbl art. 4.149b (IPLO, checked 2026-11-30): at most 1.2. Replaces an
+ * unsourced 1.5 with minor/significant bands. For existing buildings the value is an indicator only.
+ */
+export const OVERHEATING_LIMIT_NEW_DWELLINGS = 1.2;
 
 export const BUILDING_CONSTANTS = {
   kwhPerM3Gas: KWH_PER_M3_GAS,
   gasMjPerM3: 31.65,
   hrBoilerEfficiency: HR_BOILER_EFFICIENCY,
   heatPumpBandBoundariesKwhM2: [...HEAT_PUMP_BOUNDARIES],
-  overheatingSignificantAbove: OVERHEATING_SIGNIFICANT_ABOVE,
+  overheatingLimitNewDwellings: OVERHEATING_LIMIT_NEW_DWELLINGS,
 };
 
 export type LabelMethod = 'NTA 8800' | 'NEN 7120' | 'Nader Voorschrift' | 'other';
@@ -53,9 +56,9 @@ export interface HeatPumpBand {
 }
 
 export interface OverheatingVerdict {
-  level: 'none' | 'minor' | 'significant';
+  level: 'above_limit' | 'within_limit';
   indicator: number;
-  significantAbove: number;
+  limitNewDwellings: number;
 }
 
 export interface BuildingDerived {
@@ -168,9 +171,9 @@ export function computeBuildingDerived(p: ProfileCore): BuildingDerived {
     : to === null
       ? { value: null, reason: 'this label method does not produce an overheating indicator' }
       : {
-          level: to > OVERHEATING_SIGNIFICANT_ABOVE ? 'significant' : to > 0 ? 'minor' : 'none',
+          level: to > OVERHEATING_LIMIT_NEW_DWELLINGS ? 'above_limit' : 'within_limit',
           indicator: to,
-          significantAbove: OVERHEATING_SIGNIFICANT_ABOVE,
+          limitNewDwellings: OVERHEATING_LIMIT_NEW_DWELLINGS,
         };
 
   const thermalZoneToBagAreaRatio: Derived =
@@ -286,14 +289,16 @@ export const BUILDING_RULES: readonly Rule<BuildingCtx>[] = [
   {
     id: 'bp.overheating',
     kind: 'verdict',
-    relates_to_fields: ['temperatuuroverschrijding_indicator_eenheidloos', 'derived.overheatingRisk'],
+    relates_to_fields: ['temperatuuroverschrijding_tojuli_k', 'derived.overheatingRisk'],
     applies: (c) => isValue(c.d.overheatingRisk),
     render: (c) => {
       const o = c.d.overheatingRisk as OverheatingVerdict;
-      return `Overheating risk: ${o.level.toUpperCase()} — indicator ${o.indicator} (TOjuli/GTO, unitless; not °C, not hours). Thresholds: 0 none, up to ${o.significantAbove} minor, above ${o.significantAbove} significant.`;
+      return o.level === 'above_limit'
+        ? `Overheating risk: YES — TOjuli ${o.indicator} is above the ${o.limitNewDwellings} limit for new dwellings (Bbl art. 4.149b). TOjuli is a mean July temperature exceedance in kelvin (usually written without the unit), not hours per year. For an existing building this is an indicator, not a legal requirement.`
+        : `Overheating risk: NO — TOjuli ${o.indicator} is within the ${o.limitNewDwellings} limit for new dwellings (Bbl art. 4.149b). TOjuli is a mean July temperature exceedance in kelvin (usually written without the unit), not hours per year.`;
     },
     provenance:
-      '2026-09-22 · the bare index was read as hours or °C; the verdict in words removes that reading · evals/results/2026-09-22-overheating-alert-verification.json',
+      '2026-09-22 · the bare index was read as hours or °C; the verdict in words removes that reading · evals/results/2026-09-22-overheating-alert-verification.json. 2026-11-30 · the former 1.5 limit had no source; the Bbl limit is 1.2 · evals/results/2026-11-30-q29-overheating-ablation.json',
   },
   {
     id: 'bp.heat_pump',
@@ -400,10 +405,10 @@ export const BUILDING_RULES: readonly Rule<BuildingCtx>[] = [
   {
     id: 'bp.null.temperatuuroverschrijding',
     kind: 'null-note',
-    relates_to_fields: ['temperatuuroverschrijding_indicator_eenheidloos'],
+    relates_to_fields: ['temperatuuroverschrijding_tojuli_k'],
     applies: (c) => c.hasLabel && c.p.temperatuuroverschrijding === null,
     render: (c) =>
-      `temperatuuroverschrijding_indicator_eenheidloos is null: the ${c.method ?? 'label'} method does not produce it, so overheating risk cannot be assessed from this data.`,
+      `temperatuuroverschrijding_tojuli_k is null: the ${c.method ?? 'label'} method does not produce it, so overheating risk cannot be assessed from this data.`,
     provenance:
       '2026-09-22 · null means the label method did not produce it, as for warmtebehoefte · evals/results/2026-09-22-absent-sizing-input-haiku-n20.json',
   },

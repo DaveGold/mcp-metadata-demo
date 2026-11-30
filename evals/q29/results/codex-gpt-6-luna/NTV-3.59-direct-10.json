@@ -1,0 +1,32 @@
+{
+ "answer": "Yes. The building data reports a **TOjuli overheating indicator of 3.59**, above the **1.2 limit** used for new dwellings under Bbl article 4.149b. That indicates a modeled overheating risk.\n\nThe record describes an apartment in a building dating from 1937, with an energy label of A. The energy label doesn’t cancel out the overheating result. The assessment is based on a 2022 NTA 8800 calculation; it’s an indicator, not a guarantee of the temperatures in every room or during every heatwave.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 86188,
+  "cached_input_tokens": 82560,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 358,
+  "reasoning_output_tokens": 51
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "NTV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 10,
+ "seconds": 15.8
+}

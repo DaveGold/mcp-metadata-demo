@@ -1,0 +1,32 @@
+{
+ "answer": "Yes. The building data for **Van Beuningenstraat 1, 3039 WB Rotterdam** flags an overheating risk: its calculated temperature-exceedance indicator is **3.59**, which the building-data source identifies as above the limit.\n\nThat figure is an indicator, **not the number of hours per year** the apartment overheats. It comes from an energy assessment dated 31 January 2022, so it does not establish the current indoor temperature or account for any changes since the assessment.\n\nThe property is recorded as an apartment built in 1937 with energy label A. If you need to establish how severe the risk is in practice, a room-by-room assessment of glazing, external shading and ventilation would be a useful next step.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 55143,
+  "cached_input_tokens": 52864,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 272,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "Vplus",
+ "value": "3.59",
+ "question": "direct",
+ "i": 4,
+ "seconds": 12.2
+}

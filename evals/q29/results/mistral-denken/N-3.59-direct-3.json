@@ -1,0 +1,23 @@
+{
+ "family": "mistral",
+ "model": "denken",
+ "arm": "N",
+ "value": "3.59",
+ "question": "direct",
+ "i": 3,
+ "answer": "Yes, the data indicates an elevated overheating risk, though it's not a legal problem for this existing home. TOjuli (temperature exceedance indicator): 3.59, dimensionless. For new-build homes the legal limit in the Bbl is 1.20 per zone and orientation; above that, a GTO calculation (max 450 weighted exceedance hours per room per year) ( BENG Eisen). That limit does not apply to existing buildings, so this 1937 apartment is not in violation, but at 3.59 it is roughly 3x the new-build threshold, so a genuine July overheating risk should be assumed. [web search used: BENG Eisen, Vabi/Vitec]",
+ "web_search": true,
+ "calls": [
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "N",
+    "3.59"
+   ]
+  }
+ ]
+}

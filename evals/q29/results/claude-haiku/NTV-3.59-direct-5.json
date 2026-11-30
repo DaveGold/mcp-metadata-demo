@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, the energy label data shows a high overheating indicator, but the tool's \"risk: YES\" verdict needs a caveat.**\n\n- **Indicator:** TOjuli (summer temperature overshoot) is **3.59**.\n- **Threshold:** The tool compares this to a limit of **1.2** under Bbl art. 4.149b, which applies to new dwellings. The building is an existing 1937 apartment (Hoekmidden), so that limit isn't a legal requirement for it. The tool's own note says the limit applies to new dwellings.\n- **Interpretation:** The value is about three times the new-build limit, so the building likely gets uncomfortably warm in summer, especially under the roof or on exposed corners. That's a reasonable reading of the number, but I haven't confirmed it against the building's actual conditions.\n\nOther details from the record: a 100 m² dwelling in use, an energy label A (valid until 31 Jan 2032), and a compactness of 0.98. The label was based on a basic survey (basisopname) in January 2022.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1632,
+  "cache_read_input_tokens": 6141,
+  "output_tokens": 765,
+  "output_tokens_details": {
+   "thinking_tokens": 334
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1632,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 679,
+    "cache_read_input_tokens": 3383,
+    "cache_creation_input_tokens": 1007,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1007
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "NTV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 5,
+ "seconds": 7.4
+}

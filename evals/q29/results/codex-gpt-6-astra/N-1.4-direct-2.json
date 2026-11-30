@@ -1,0 +1,29 @@
+{
+ "answer": "**Summer overheating is possible, but I can’t confirm the risk at Van Beuningenstraat 1, 3039 WB Rotterdam from the address alone.** I couldn’t access live building or heat-map data, so an address-specific rating would be speculative.\n\nTwo factors matter:\n\n- **Neighbourhood heat:** dense paving, little shade and limited greenery can keep surroundings warm, especially overnight. The [Klimaateffectatlas](https://www.klimaateffectatlas.nl/) provides heat maps for checking local exposure.\n- **The dwelling itself:** top-floor rooms, large south- or west-facing windows, no external shading and limited nighttime ventilation increase indoor overheating risk. A heat map alone cannot establish this.\n\nWhich floor is the dwelling on, which direction do the main windows face, and does it have external blinds or air conditioning? Those details would let me give a more useful preliminary assessment.",
+ "calls": [
+  {
+   "type": "command_execution",
+   "server": null,
+   "tool": null,
+   "arguments": null,
+   "command": "/bin/zsh -lc \"curl -L --max-time 20 -sS 'https://api.pdok.nl/bzk/locatieserver/search/v3_1/free?q=Van%20Beuningenstraat%201%203039WB%20Rotterdam&rows=1'\"",
+   "status": "failed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 51098,
+  "cached_input_tokens": 50432,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 452,
+  "reasoning_output_tokens": 100
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n2026-11-30T17:50:20.811366Z ERROR codex_models_manager::manager: failed to renew cache TTL: EOF while parsing a value at line 1 column 0\n",
+ "family": "codex",
+ "model": "gpt-6-astra",
+ "arm": "N",
+ "value": "1.4",
+ "question": "direct",
+ "i": 2,
+ "seconds": 25.2
+}

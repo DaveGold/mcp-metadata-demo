@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, the energy label points to a real overheating risk, but the 1.2 limit is not a legal requirement for this building.**\n\n**The figures for Van Beuningenstraat 1, 3039WB Rotterdam:**\n- **TOjuli score: 3.59.** This is the overheating indicator from the energy label calculation. The limit is 1.2, so this is about three times over.\n- Corner-middle apartment (hoekmidden) built in 1937, about 100 m², in a building with 3 units.\n- Energy label A, recorded 31-01-2022 using the standard assessment method (basisopname, NTA 8800). The label is valid until 31-01-2032.\n- Heating demand is 99 kWh/m² per year.\n\n**What this means:**\n- **The 1.2 limit only applies to new homes.** It comes from the building code (Bbl art. 4.149b) for new construction. A 1937 existing home doesn't have to meet it, so 3.59 is a warning sign rather than a breach of the rules.\n- **The score is a rough estimate.** The standard assessment uses default values for things like sun shading, ventilation and the heat stored in the walls and floors. A score this high usually means a lot of sun through the windows, little or no outside sun shading, and limited ways to cool the home at night. It is not a measured indoor temperature. It does still show the home is likely to get uncomfortably warm in summer.\n- **A label A with a fairly high heating demand suggests heavy insulation and/or a heat pump or similar installation.** Adding insulation without adding sun shading or ventilation often raises the overheating score, which may be what happened here.\n\n**Ways to reduce the risk, most effective first:**\n1. Outside sun shading on windows facing south, west or east, such as awnings or screens.\n2. Better ventilation, especially at night: windows that can be left open safely, or more airflow through the ventilation system.\n3. Solar-control glass or film where outside shading isn't possible.\n4. If there's a heat pump, check whether it can also cool.\n\nIf you need a firm conclusion, for example because a renovation is planned, a detailed TOjuli calculation or a full temperature simulation (GTO/TO) using the actual window directions and shading would give a much more reliable answer than this standard assessment.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1580,
+  "cache_read_input_tokens": 4507,
+  "output_tokens": 1021,
+  "output_tokens_details": {
+   "thinking_tokens": 189
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1580,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 935,
+    "cache_read_input_tokens": 2552,
+    "cache_creation_input_tokens": 983,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 983
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "NTV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 2,
+ "seconds": 14.8
+}

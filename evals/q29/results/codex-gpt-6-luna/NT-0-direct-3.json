@@ -1,0 +1,32 @@
+{
+ "answer": "The available building record does **not indicate an overheating risk**: its TOjuli indicator is **0**, below the **1.2** threshold used for new dwellings.\n\nThe record describes an apartment built in 1937 and uses a 2022 energy-label calculation. That indicator is a model result, not a guarantee about indoor temperatures during a heatwave; the apartment’s orientation, shading, ventilation, and top-floor location can still matter.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 73162,
+  "cached_input_tokens": 67840,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 283,
+  "reasoning_output_tokens": 46
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "NT",
+ "value": "0",
+ "question": "direct",
+ "i": 3,
+ "seconds": 12.8
+}

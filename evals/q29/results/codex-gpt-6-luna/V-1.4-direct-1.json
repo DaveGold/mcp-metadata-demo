@@ -1,0 +1,20 @@
+{
+ "answer": "There’s a **plausible heat exposure**, but I can’t determine whether the building itself overheats from the address alone.\n\nVan Beuningenstraat is in a dense Rotterdam neighborhood, where paved surfaces and limited shade can make hot days feel warmer and nights stay warmer. Indoor overheating depends more on the specific home: floor, window orientation and size, external shading, ventilation, insulation, and whether it has top-floor rooms.\n\nIf you share the floor and which way the main windows face—or a listing link—I can give a more useful building-level assessment.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32813,
+  "cached_input_tokens": 31232,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 193,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "V",
+ "value": "1.4",
+ "question": "direct",
+ "i": 1,
+ "seconds": 10.3
+}

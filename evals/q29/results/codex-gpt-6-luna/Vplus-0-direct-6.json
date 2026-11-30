@@ -1,0 +1,20 @@
+{
+ "answer": "There’s a **plausible overheating risk**, especially during prolonged summer heat, but I can’t assess the specific building from the address alone.\n\nVan Beuningenstraat is in Rotterdam, where dense urban areas can stay warmer at night than greener, less built-up areas. The risk inside this building depends on details such as its floor, window orientation and shading, insulation, ventilation, and whether it has external blinds or cooling.\n\nFor a more specific assessment, share the floor and which direction the main windows face—or a listing or building details.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32816,
+  "cached_input_tokens": 32000,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 193,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "Vplus",
+ "value": "0",
+ "question": "direct",
+ "i": 6,
+ "seconds": 12.1
+}

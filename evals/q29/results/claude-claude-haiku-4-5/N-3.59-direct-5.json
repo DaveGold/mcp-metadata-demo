@@ -1,0 +1,58 @@
+{
+ "answer": "Yes, there is an **overheating risk** at this address. According to the building profile:\n\n**Overheating Risk Indicator: 3.59**\n\nThis indicates a moderate to elevated overheating risk. The building shows:\n\n- **Type**: Corner middle apartment (Hoekmidden) built in 1937\n- **Energy Label**: A (good energy efficiency overall)\n- **Compactness**: 0.98 (relatively high, which can increase overheating risk)\n- **Heat demand**: 99.12 kWh/m²\n\nThe overheating risk indicator of 3.59 is at the threshold level where interventions should be considered. This is calculated according to NTA 8800:2020 standards and was assessed on January 31, 2022.\n\nPotential measures to reduce overheating risk in this building could include improved natural ventilation, solar shading on windows, thermal mass enhancement, or better ventilation controls.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 18,
+  "cache_creation_input_tokens": 5430,
+  "cache_read_input_tokens": 4540,
+  "output_tokens": 745,
+  "output_tokens_details": {
+   "thinking_tokens": 417
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 5430,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "not_available",
+  "iterations": [
+   {
+    "input_tokens": 8,
+    "output_tokens": 503,
+    "cache_read_input_tokens": 4540,
+    "cache_creation_input_tokens": 890,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 890
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "claude-haiku-4-5",
+ "arm": "N",
+ "value": "3.59",
+ "question": "direct",
+ "i": 5,
+ "seconds": 11.1
+}

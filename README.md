@@ -37,7 +37,7 @@ The closing slide promised three things. Here they are:
    record, capabilities with their meaning, skills, activation (a prompt, a schedule, an event),
    and a general agent on top: [Capability architecture](docs/capability-architecture.md#the-shape-in-one-view)
 3. **A reference MCP server**: one capability with the meaning built in. The 3.59 from
-   _Is this building at risk of overheating?_, in code: [`bp.overheating`](src/domain/best-building-rules.ts#L287);
+   _Is this building at risk of overheating?_, in code: [`bp.overheating`](src/domain/best-building-rules.ts#L290);
    read through in [`docs/reference-implementation.md`](docs/reference-implementation.md), and
    [try it live](#try-it-live) next to the thin server that gets it wrong
 
@@ -70,7 +70,7 @@ The closing slide promised six things. Here they are:
 4. **The reference implementation, and the runs behind it**: walked through by WHY / HOW / WHAT in
    [`docs/reference-implementation.md`](docs/reference-implementation.md); every run, with its
    registered prediction, in [`evals/`](evals/README.md). The 3.59 from the opening slide, in
-   code: [`bp.overheating`](src/domain/best-building-rules.ts#L287), and
+   code: [`bp.overheating`](src/domain/best-building-rules.ts#L290), and
    [how to try it](#try-it-live)
 5. **thin, rich and best: three MCP servers on the same public API**: [try it live](#try-it-live)
 6. **These slides, as a PDF**: [_Domain knowledge belongs in the MCP server_](talks/domain-knowledge-belongs-in-the-mcp-server-vibekode-2026.pdf)
@@ -198,16 +198,19 @@ Then ask each the **same question**:
 
 The VibeKode talk's opening example. Thin returns `temperatuuroverschrijding: 3.59` and nothing
 about what it counts, so the model picks a unit, and 3.59 hours or degrees sounds like low risk.
-It is a unitless indicator, and above 1.5 means significant. Best says so in its response:
-_"Overheating risk: SIGNIFICANT — indicator 3.59 (TOjuli/GTO, unitless; not °C, not hours)"_.
+It is the TOjuli indicator from the label calculation, and the Bbl limit for new dwellings is 1.2.
+Best says so in its response: _"Overheating risk: YES — TOjuli 3.59 is above the 1.2 limit for new
+dwellings (Bbl art. 4.149b). TOjuli is a mean July temperature exceedance in kelvin … not hours per
+year."_ (Until 2026-11-30 this used a 1.5 threshold
+with no source; [Q29](evals/open-questions.md) replaced it.)
 In code, that one line is three pieces:
 
 - the field name that carries the unit:
-  [`temperatuuroverschrijding_indicator_eenheidloos`](src/domain/best-field-names.ts#L107-L108)
-- the verdict the server computes, against [the 1.5 threshold](src/domain/best-building-rules.ts#L26):
-  [`overheatingRisk`](src/domain/best-building-rules.ts#L166)
+  [`temperatuuroverschrijding_tojuli_k`](src/domain/best-field-names.ts#L107-L108)
+- the verdict the server computes, against [the Bbl 1.2 limit](src/domain/best-building-rules.ts#L29):
+  [`overheatingRisk`](src/domain/best-building-rules.ts#L169)
 - the rule that renders it, only when the value is there, with its provenance:
-  [`bp.overheating`](src/domain/best-building-rules.ts#L287)
+  [`bp.overheating`](src/domain/best-building-rules.ts#L290)
 
 The eval behind it: [Q14](evals/results/2026-09-22-q14-one-line-response.json), where the
 threshold was cited 0 of 20 times without the line and 20 of 20 with it.

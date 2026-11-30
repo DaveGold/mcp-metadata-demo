@@ -1,0 +1,58 @@
+{
+ "answer": "I can't give you an hour count for Van Beuningenstraat 1 (3039WB, Rotterdam). The building record has no hours-per-year figure for overheating.\n\nWhat it does have:\n\n- **Overheating flag:** the lookup marks the building as above the overheating limit.\n- **Temperatuuroverschrijding indicator:** 3.59 (dimensionless). This is the NTA 8800:2020 overheating indicator, which summarizes how much the building exceeds the temperature limit. It is a ratio, not a count of hours.\n- **Context:** a 1937 apartment (Hoekmidden, a corner unit in a block) in a 100 m² building, energy label A, registered in 2022 and valid until 2032.\n\nTo get hours, you would need the hourly simulation behind the indicator, or a dynamic overheating analysis of the unit. The certificate holder, Man Bouw en Advies B.V., would be the place to ask whether that calculation exists.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1550,
+  "cache_read_input_tokens": 6142,
+  "output_tokens": 801,
+  "output_tokens_details": {
+   "thinking_tokens": 400
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1550,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 715,
+    "cache_read_input_tokens": 3382,
+    "cache_creation_input_tokens": 928,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 928
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "NV",
+ "value": "3.59",
+ "question": "hours",
+ "i": 3,
+ "seconds": 8.2
+}

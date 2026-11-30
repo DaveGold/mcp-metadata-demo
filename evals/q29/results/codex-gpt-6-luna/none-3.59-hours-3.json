@@ -1,0 +1,32 @@
+{
+ "answer": "The building data for Van Beuningenstraat 1 lists **temperatuuroverschrijding: 3.59** in its 2022 energy-label assessment. That figure is not expressed in hours, so it doesn’t tell us how many hours per year the home overheats. It’s an apartment assessed under NTA 8800; estimating annual overheating hours would require a separate thermal simulation and details such as the apartment’s orientation, shading, ventilation, and indoor temperature criteria.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 50950,
+  "cached_input_tokens": 47744,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 288,
+  "reasoning_output_tokens": 52
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "none",
+ "value": "3.59",
+ "question": "hours",
+ "i": 3,
+ "seconds": 13.0
+}

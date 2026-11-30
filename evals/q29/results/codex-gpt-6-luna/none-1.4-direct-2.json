@@ -1,0 +1,32 @@
+{
+ "answer": "**There is some modeled overheating risk, but the available data doesn’t establish that the home will overheat in practice.**\n\nThe building record for Van Beuningenstraat 1 describes a 1937 apartment with energy label A. Its energy assessment reports a **temperature-overrun value of 1.4**. That points to some overheating potential in the model, but without the metric’s scale or threshold, it isn’t enough to rate the risk as low or high. The assessment was recorded in 2022 and doesn’t account for how the apartment is used, shaded, or ventilated.\n\nIn practice, risk depends on factors such as which way the windows face, external shading, ventilation, and whether it’s a top-floor apartment. The address record covers three dwellings, so details for a particular unit could differ.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 73003,
+  "cached_input_tokens": 62848,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 354,
+  "reasoning_output_tokens": 48
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "none",
+ "value": "1.4",
+ "question": "direct",
+ "i": 2,
+ "seconds": 15.1
+}

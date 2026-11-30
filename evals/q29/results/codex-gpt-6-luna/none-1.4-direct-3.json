@@ -1,0 +1,32 @@
+{
+ "answer": "There is **some modeled overheating risk**, but the available data doesn’t establish that the home will overheat in practice.\n\nThe building lookup identifies Van Beuningenstraat 1 as an apartment in a 1937 building. Its 2022 energy assessment reports **“temperatuuroverschrijding” of 1.4**. That suggests overheating was considered in the model, but without the model’s definition, threshold, and assumptions, I can’t interpret 1.4 as a clear risk rating. The reported **A energy label** also doesn’t by itself rule out summer overheating.\n\nA reliable assessment for the specific apartment would need details such as its floor and orientation, window size and shading, ventilation, and whether it has roof exposure. The building record covers three residential units, so the result may not describe every apartment equally.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 50837,
+  "cached_input_tokens": 47232,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 318,
+  "reasoning_output_tokens": 21
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "none",
+ "value": "1.4",
+ "question": "direct",
+ "i": 3,
+ "seconds": 12.4
+}

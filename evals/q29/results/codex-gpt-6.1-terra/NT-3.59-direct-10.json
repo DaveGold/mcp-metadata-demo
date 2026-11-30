@@ -1,0 +1,32 @@
+{
+ "answer": "Yes. The registered **TOjuli overheating indicator is 3.59** for Van Beuningenstraat 1, which signals a potential overheating risk. For comparison, the Dutch threshold for new homes is 1.2; that threshold does not necessarily apply as a legal requirement to this existing apartment, built in 1937.\n\nThe figure comes from its energy assessment dated 31 January 2022. It is a calculated indicator, not a measurement of indoor temperatures, and conditions may have changed since the assessment. The apartment’s energy label A does not rule out overheating.\n\nFor a more reliable assessment, check whether the 2022 calculation reflects the current glazing, external shading and ventilation, and measure indoor temperatures during a warm period. External shading and safe night-time ventilation are practical measures to consider.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 91638,
+  "cached_input_tokens": 88192,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 326,
+  "reasoning_output_tokens": 10
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "NT",
+ "value": "3.59",
+ "question": "direct",
+ "i": 10,
+ "seconds": 16.3
+}

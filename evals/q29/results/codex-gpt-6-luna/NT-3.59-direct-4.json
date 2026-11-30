@@ -1,0 +1,20 @@
+{
+ "answer": "I can’t establish a building-specific overheating risk from the address alone. That depends on factors such as the home’s orientation, top-floor exposure, glazing, shading, ventilation, and insulation.\n\nFor outdoor heat exposure, the address is in Rotterdam, but I don’t have access here to a current address-level heat-risk map or local measurements to give a reliable rating. If you share a heat-risk map or details about the building, I can help interpret them.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32816,
+  "cached_input_tokens": 32000,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 176,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "NT",
+ "value": "3.59",
+ "question": "direct",
+ "i": 4,
+ "seconds": 8.6
+}

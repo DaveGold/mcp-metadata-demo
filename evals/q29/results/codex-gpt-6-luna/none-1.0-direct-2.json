@@ -1,0 +1,32 @@
+{
+ "answer": "**There is a signal of possible overheating risk, but the available data can’t confirm how often or how severely the home overheats.**\n\nThe building record for Van Beuningenstraat 1 identifies it as an apartment built in 1937 and reports **“temperatuuroverschrijding: 1.”** That suggests the energy assessment flagged a temperature exceedance. It also lists energy label A, but that label alone doesn’t establish summer comfort.\n\nThis is a building-level indicator, not a room-by-room overheating study. The risk for a particular apartment can depend on its floor, window orientation, shading, ventilation, and how the occupants use it. The record covers a building with three dwellings, so it may not describe every apartment equally.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 73020,
+  "cached_input_tokens": 66944,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 345,
+  "reasoning_output_tokens": 47
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "none",
+ "value": "1.0",
+ "question": "direct",
+ "i": 2,
+ "seconds": 14.7
+}

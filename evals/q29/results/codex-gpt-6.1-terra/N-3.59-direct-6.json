@@ -1,0 +1,37 @@
+{
+ "answer": "There may be an overheating risk at Van Beuningenstraat 1, but I can’t reliably rate it for this address without building-specific information or a local heat-map assessment.\n\nIndoor risk is higher where there are large unshaded windows, especially facing south or west, rooms directly under an insulated or poorly insulated roof, limited ventilation, or no external shading. An urban setting can also make it harder for the building to cool down overnight.\n\nFor an initial location check, look up the address on the [Klimaateffectatlas](https://www.klimaateffectatlas.nl/) and inspect its heat maps. To assess the building itself, check its window orientation, external shading, ventilation and temperatures during a warm spell. A **TOjuli calculation** or a dynamic overheating assessment can give a more defensible building-specific answer.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "codex",
+   "tool": "list_mcp_resources",
+   "arguments": {},
+   "command": null,
+   "status": "completed"
+  },
+  {
+   "type": "mcp_tool_call",
+   "server": "codex",
+   "tool": "list_mcp_resource_templates",
+   "arguments": {},
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 53761,
+  "cached_input_tokens": 51584,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 289,
+  "reasoning_output_tokens": 10
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "N",
+ "value": "3.59",
+ "question": "direct",
+ "i": 6,
+ "seconds": 15.6
+}

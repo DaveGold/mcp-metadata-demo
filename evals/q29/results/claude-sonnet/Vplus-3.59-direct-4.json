@@ -1,0 +1,58 @@
+{
+ "answer": "Yes, the energy label data indicates an overheating risk at Van Beuningenstraat 1, 3039WB Rotterdam.\n\n**Result:** The registered \"temperatuuroverschrijding\" (temperature exceedance) indicator is **3.59**, and the data flags this as **above the limit**. This value is not a number of hours per year. It is the NTA 8800 indicator for summer overheating risk.\n\n**Dwelling details:**\n- It is an apartment (corner-middle unit) built in 1937, with about 100 m² of floor area (92 m² thermal zone).\n- Its energy label is A, valid until 2032-01-31. The survey was done on 2022-01-31, as a basic survey under NTA 8800:2020.\n- The building is very compact (compactness 0.98).\n- Heat demand is 99.12 kWh/m², and there is no renewable energy share (0%).\n\n**Caveat:** A good energy label does not rule out overheating. The label mostly reflects winter performance, such as insulation and heating. A well-insulated dwelling with a lot of glazing and no solar shading can still get too warm in summer.\n\nIf you're assessing measures, the usual options are exterior solar shading, solar-control glazing, and ventilation or night cooling. The registered data doesn't show which of these are already in place, so an on-site check or the full label report would tell you more.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1509,
+  "cache_read_input_tokens": 4512,
+  "output_tokens": 532,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1509,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 446,
+    "cache_read_input_tokens": 2557,
+    "cache_creation_input_tokens": 907,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 907
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "sonnet",
+ "arm": "Vplus",
+ "value": "3.59",
+ "question": "direct",
+ "i": 4,
+ "seconds": 8.4
+}

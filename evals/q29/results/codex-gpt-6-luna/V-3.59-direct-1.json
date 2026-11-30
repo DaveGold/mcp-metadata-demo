@@ -1,0 +1,20 @@
+{
+ "answer": "I can’t determine the overheating risk for that specific address from the sources available in this chat. The postcode places it in Rotterdam, where heat risk can vary sharply by building and street.\n\nA useful assessment would check the municipality’s heat-stress map for the address and consider the home’s floor, roof exposure, shading, ventilation, and insulation. If you share a map or building details, I can help interpret them.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32820,
+  "cached_input_tokens": 16000,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 172,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "V",
+ "value": "3.59",
+ "question": "direct",
+ "i": 1,
+ "seconds": 10.0
+}

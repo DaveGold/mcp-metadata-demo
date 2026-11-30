@@ -7,8 +7,9 @@
  * both for each frozen arm; the snapshot was recorded on the commit before the
  * `best` arm was added (base 0986cb8). A diff here means an old arm moved —
  * re-baseline deliberately, never by updating the snapshot to make CI green.
- * Re-baselines so far, each with its proof in evals/results/: 2026-09-24 (render_chart schema) and
- * 2026-11-23 (MCP SDK v2: $schema URI and execution field only, no metadata).
+ * Re-baselines so far, each with its proof in evals/results/: 2026-09-24 (render_chart schema),
+ * 2026-11-23 (MCP SDK v2: $schema URI and execution field only, no metadata) and 2026-11-30
+ * (`best` only: one output field renamed, TOjuli is in kelvin — 2026-11-30-best-rebaseline-tojuli.json).
  */
 import { describe, it, expect } from 'vitest';
 import { createHash } from 'node:crypto';

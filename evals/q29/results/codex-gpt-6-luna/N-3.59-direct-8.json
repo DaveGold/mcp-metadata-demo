@@ -1,0 +1,32 @@
+{
+ "answer": "**There’s a potential overheating signal, but this data can’t establish whether the home actually overheats.**\n\nThe building lookup identifies Van Beuningenstraat 1 as a 1937 apartment and reports a **temperature exceedance indicator of 3.59** from its 2022 energy assessment. That indicator suggests overheating was flagged in the calculation, but it is not a measurement of indoor temperatures or a prediction of how hot the home will get. The lookup also reports energy label A.\n\nFor a practical assessment, details such as floor level, window orientation and shading, ventilation, and whether the apartment has experienced hot indoor temperatures would matter.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 50824,
+  "cached_input_tokens": 47744,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 255,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "N",
+ "value": "3.59",
+ "question": "direct",
+ "i": 8,
+ "seconds": 12.2
+}

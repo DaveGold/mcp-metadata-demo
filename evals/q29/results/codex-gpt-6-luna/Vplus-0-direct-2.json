@@ -1,0 +1,32 @@
+{
+ "answer": "The available building assessment indicates **no overheating risk** at Van Beuningenstraat 1: its overheating indicator is within the limit. The dwelling is listed as an apartment with energy label A; the assessment dates from January 2022 and is based on a standard NTA 8800 calculation.\n\nThat’s a model-based result, not a guarantee about indoor temperatures during a heatwave. Top-floor position, window orientation, shading, ventilation, and changes since the assessment can affect actual conditions.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 86109,
+  "cached_input_tokens": 81536,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 360,
+  "reasoning_output_tokens": 66
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "Vplus",
+ "value": "0",
+ "question": "direct",
+ "i": 2,
+ "seconds": 15.4
+}

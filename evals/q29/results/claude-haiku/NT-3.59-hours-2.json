@@ -1,0 +1,58 @@
+{
+ "answer": "The building profile doesn't give a number of overheating hours for Van Beuningenstraat 1 (3039WB, Rotterdam). It gives an overheating indicator instead: **TOjuli = 3.59**.\n\n- **What the indicator is:** TOjuli is the summer overheating measure from the Dutch energy performance calculation (NTA 8800:2020). It's a dimensionless index, not a count of hours.\n- **The limit:** The tool cites Bbl art. 4.149b, which sets a maximum of 1.2 for new dwellings. At 3.59, this value is about three times that limit.\n- **Caveat:** This is an existing dwelling (bouwjaar 1937, label A, valid until 2032), so the new-build limit doesn't strictly apply to it. The value still signals a significant overheating risk.\n\nTo get an hour count, you'd need the hourly temperature simulation behind the calculation, or a dynamic thermal simulation of the unit. That would show how many hours the indoor temperature exceeds a set threshold. The building data here doesn't include that. The energy performance certificate holder, Man Bouw en Advies B.V., would be the place to ask for the underlying calculation report.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1613,
+  "cache_read_input_tokens": 6142,
+  "output_tokens": 763,
+  "output_tokens_details": {
+   "thinking_tokens": 283
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1613,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 677,
+    "cache_read_input_tokens": 3382,
+    "cache_creation_input_tokens": 991,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 991
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "NT",
+ "value": "3.59",
+ "question": "hours",
+ "i": 2,
+ "seconds": 7.0
+}

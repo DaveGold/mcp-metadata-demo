@@ -1,0 +1,20 @@
+{
+ "answer": "I can’t reliably determine the overheating risk for that exact address from the information available here. Street address and postcode alone don’t reveal how hot the home gets: orientation, floor, insulation, glazing, shading, ventilation, and nearby greenery all matter.\n\nFor a first check, look up the location in the **Klimaateffectatlas** (heat maps for Rotterdam) or ask the landlord or housing association about indoor temperatures during heat waves. If you share details such as the home’s floor, window direction, and whether it has external shading, I can help assess the likely risk.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32809,
+  "cached_input_tokens": 16000,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 194,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "V",
+ "value": "3.59",
+ "question": "direct",
+ "i": 4,
+ "seconds": 10.0
+}

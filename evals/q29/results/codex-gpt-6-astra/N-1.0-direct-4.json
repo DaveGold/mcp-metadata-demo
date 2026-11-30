@@ -1,0 +1,29 @@
+{
+ "answer": "**Overheating is a plausible concern, but I can’t confirm the risk for Van Beuningenstraat 1, 3039 WB Rotterdam.** I couldn’t access live address-level heat maps or building records, so a low, medium or high rating would be unsupported.\n\nTwo things need assessing:\n\n- **Outdoor heat:** surrounding paving, tree cover and shade affect daytime heat; dense urban areas can retain heat overnight. The [Klimaateffectatlas](https://www.klimaateffectatlas.nl/nl/kaartviewer) provides heat maps to check the neighbourhood.\n- **Indoor overheating:** risk increases with a top-floor or attic position, large south- or west-facing windows, no external shading, and limited ventilation at night. A good energy label alone does not establish summer comfort.\n\n**Are you assessing a particular apartment or the whole building?** Knowing the floor, window orientation, and whether there are external blinds or cooling would let me give a more useful preliminary assessment.",
+ "calls": [
+  {
+   "type": "command_execution",
+   "server": null,
+   "tool": null,
+   "arguments": null,
+   "command": "/bin/zsh -lc \"curl -L --max-time 20 -s 'https://api.pdok.nl/bzk/locatieserver/search/v3_1/free?q=Van%20Beuningenstraat%201%203039WB%20Rotterdam&rows=1'\"",
+   "status": "failed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 51123,
+  "cached_input_tokens": 50432,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 430,
+  "reasoning_output_tokens": 51
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-astra",
+ "arm": "N",
+ "value": "1.0",
+ "question": "direct",
+ "i": 4,
+ "seconds": 22.9
+}

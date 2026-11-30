@@ -1,0 +1,40 @@
+{
+ "answer": "**Yes—the registered energy assessment indicates a risk of summer overheating** at Van Beuningenstraat 1, 3039WB Rotterdam.\n\nThe building lookup reports a **temperature-exceedance indicator (TOjuli) of 3.59**, from the energy assessment dated 31 January 2022. This is above the **1.20 benchmark used for new Dutch homes**. For this existing 1937 apartment, that comparison signals risk; it does not establish a regulatory violation.\n\nThe apartment’s **energy label A does not guarantee summer comfort**. TOjuli is a calculated indicator, not a measured indoor temperature. Actual overheating depends on sun exposure, external shading, ventilation and cooling.\n\nBefore buying or renting, ask about indoor temperatures during heatwaves, external blinds and opportunities for night ventilation. For a more definitive assessment, request a room-by-room summer comfort calculation.\n\n*Source: address-specific building and energy-label lookup; assessment based on NTA 8800.*",
+ "calls": [
+  {
+   "type": "command_execution",
+   "server": null,
+   "tool": null,
+   "arguments": null,
+   "command": "/bin/zsh -lc 'cat ~/.codex/plugins/cache/openai-curated-remote/plugin-management/0.1.0/skills/plugin-management/SKILL.md'",
+   "status": "completed"
+  },
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 90122,
+  "cached_input_tokens": 68736,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 468,
+  "reasoning_output_tokens": 9
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-astra",
+ "arm": "none",
+ "value": "3.59",
+ "question": "direct",
+ "i": 3,
+ "seconds": 30.1
+}

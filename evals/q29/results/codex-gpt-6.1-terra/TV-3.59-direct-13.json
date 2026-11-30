@@ -1,0 +1,37 @@
+{
+ "answer": "**There may be an overheating risk, but I can’t determine its level for Van Beuningenstraat 1 from the address alone.** I don’t have access to a verified heat-risk map or building data in this session.\n\nThe main factors are how much heat builds up around the building and whether the indoor spaces can shed it. Risk is higher, for example, in top-floor rooms with large sun-facing windows, little external shading or limited ventilation.\n\nFor an initial location check, look up the address in the [Dutch Climate Impact Atlas](https://www.klimaateffectatlas.nl/) and select its heat maps. For the building itself, a reliable assessment needs details such as the floor, window orientation, external shading and ventilation; temperature measurements during a hot spell can also help.\n\nIf you know the type of building and which floor or rooms concern you, I can help assess the likely indoor risk.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "codex",
+   "tool": "list_mcp_resource_templates",
+   "arguments": {},
+   "command": null,
+   "status": "completed"
+  },
+  {
+   "type": "mcp_tool_call",
+   "server": "codex",
+   "tool": "list_mcp_resources",
+   "arguments": {},
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 53779,
+  "cached_input_tokens": 52352,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 319,
+  "reasoning_output_tokens": 11
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "TV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 13,
+ "seconds": 13.5
+}

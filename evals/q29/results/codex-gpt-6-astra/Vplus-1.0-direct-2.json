@@ -1,0 +1,32 @@
+{
+ "answer": "**The available building record does not flag an overheating risk** at Van Beuningenstraat 1, 3039WB Rotterdam. It reports a temperature-exceedance indicator of **1**, interpreted as **within the limit**—this is not a number of overheating hours per year.\n\nThe record describes a corner, middle-floor apartment with energy label A, assessed on **31 January 2022**.\n\nThis is a calculated indication, not a guarantee of comfortable summer temperatures. Actual overheating depends on sun exposure, external shading, ventilation and any changes since the assessment.\n\nSource: Dutch building profile lookup for postcode 3039WB, house number 1.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 52171,
+  "cached_input_tokens": 50432,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 262,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-astra",
+ "arm": "Vplus",
+ "value": "1.0",
+ "question": "direct",
+ "i": 2,
+ "seconds": 16.2
+}

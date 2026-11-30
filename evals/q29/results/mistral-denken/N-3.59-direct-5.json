@@ -1,0 +1,34 @@
+{
+ "family": "mistral",
+ "model": "denken",
+ "arm": "N",
+ "value": "3.59",
+ "question": "direct",
+ "i": 5,
+ "answer": "Yes, the building data indicates an elevated overheating risk. TOjuli is 3.59. 3.59 is well above the benchmark of 1.2. For new-build homes, the legal limit is a TOjuli of 1.2; above that, a dynamic GTO calculation must show the weighted exceedance stays under 450 hours per year ( Informatiepunt Leefomgeving, TVVL). It's not a legal violation for an existing home ( Encert). [web search used]",
+ "web_search": true,
+ "calls": [
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "N",
+    "3.59"
+   ]
+  },
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "N",
+    "3.59"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "answer": "Yes. The registered building profile for **Van Beuningenstraat 1, 3039 WB Rotterdam** indicates an overheating risk.\n\nIts calculated **TOjuli indicator is 3.59**, above the reference limit of 1.2 used for new homes. This is a warning indicator, not a measurement of the actual indoor temperature or proof that the existing apartment breaches a legal requirement.\n\nThe assessment comes from the apartment’s energy-label survey dated **31 January 2022**. The building dates from 1937 and has an energy label A; that label does not rule out summer overheating. Changes made since the survey could affect the current risk.\n\nFor a more reliable assessment, check the current external shading, window orientation and ventilation, and consider monitoring indoor temperatures during a warm spell or commissioning a detailed overheating calculation.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "codex",
+   "tool": "list_mcp_resources",
+   "arguments": {},
+   "command": null,
+   "status": "completed"
+  },
+  {
+   "type": "mcp_tool_call",
+   "server": "codex",
+   "tool": "list_mcp_resource_templates",
+   "arguments": {},
+   "command": null,
+   "status": "completed"
+  },
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 91914,
+  "cached_input_tokens": 89088,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 387,
+  "reasoning_output_tokens": 21
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "TV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 5,
+ "seconds": 20.0
+}

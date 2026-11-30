@@ -1,0 +1,58 @@
+{
+ "answer": "**Probably not.** The overheating indicator (TOjuli) for Van Beuningenstraat 1, 3039WB is **1.0**. The threshold is 1.2, and values above that indicate overheating risk. So this unit is below the threshold.\n\nSome context:\n- The 1.0 value comes from the 2022 energy label assessment (label A, valid until 31-01-2032). It's a calculated estimate, not a measurement.\n- The 1.2 limit comes from the Bouwbesluit rules for new dwellings. This building dates from 1937, so that limit doesn't legally apply to it. It's still a useful benchmark.\n- The unit is a corner apartment (gebouwsubtype \"Hoekmidden\"), which usually has more exposed facade than a middle unit. The indicator already accounts for the building's geometry and glazing, but actual comfort also depends on orientation, window area, shading, and ventilation.\n\nIf you're assessing comfort for a specific purpose, such as a renovation or a sale, I can look up the other units in this building for comparison.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1607,
+  "cache_read_input_tokens": 6134,
+  "output_tokens": 723,
+  "output_tokens_details": {
+   "thinking_tokens": 291
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1607,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 637,
+    "cache_read_input_tokens": 3376,
+    "cache_creation_input_tokens": 989,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 989
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "NT",
+ "value": "1.0",
+ "question": "direct",
+ "i": 3,
+ "seconds": 7.1
+}

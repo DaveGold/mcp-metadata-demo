@@ -1,0 +1,32 @@
+{
+ "answer": "**Yes.** The building profile flags an overheating risk for the apartment at **Van Beuningenstraat 1, 3039 WB Rotterdam**: its recorded temperature-exceedance indicator is **3.59**, which the source identifies as above the limit.\n\nThis is a calculated indicator from the apartment’s energy assessment, recorded on **31 January 2022**, rather than a measurement of indoor temperatures. The apartment has energy label A, but that does not rule out overheating. A current assessment of shading, ventilation and summer indoor temperatures would help establish how serious the risk is in practice.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 91608,
+  "cached_input_tokens": 88576,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 296,
+  "reasoning_output_tokens": 12
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "V",
+ "value": "3.59",
+ "question": "direct",
+ "i": 3,
+ "seconds": 17.5
+}

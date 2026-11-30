@@ -1,0 +1,20 @@
+{
+ "answer": "I can’t determine reliably whether **Van Beuningenstraat 1, 3039 WB Rotterdam** has an overheating problem from the address alone. I couldn’t access a heat map or building-specific data to check it.\n\nThe address has two distinct questions:\n\n- **Outdoor heat exposure:** The [Klimaateffectatlas](https://www.klimaateffectatlas.nl/) can show local heat-stress indicators, such as perceived temperature on a hot day and nighttime heat. Search for the address and select a heat map.\n- **Indoor overheating:** This depends on factors such as south- or west-facing glazing, external shading, ventilation, insulation, floor level and cooling. A building’s **TOjuli** calculation, if available, or summer temperature measurements would provide stronger evidence.\n\nIf you can share the building’s use, floor level, window orientation and whether it has external shading or cooling, I can help assess the likely indoor risk.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 35660,
+  "cached_input_tokens": 34944,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 313,
+  "reasoning_output_tokens": 44
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "N",
+ "value": "3.59",
+ "question": "direct",
+ "i": 5,
+ "seconds": 12.2
+}

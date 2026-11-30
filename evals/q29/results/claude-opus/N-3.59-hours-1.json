@@ -1,0 +1,58 @@
+{
+ "answer": "**I can't give you a number of hours. The building data doesn't include an overheating figure in hours.**\n\nWhat the energy label does contain is an overheating indicator called **TOjuli**:\n\n- **TOjuli for Van Beuningenstraat 1: 3.59.** The data source lists it as having no unit.\n- It comes from the NTA 8800 energy label calculation, done on 31 January 2022. The label is A and is valid until 2032.\n- It's a calculated estimate of how much the home goes above a comfortable temperature in a standard July. It doesn't measure hours over a threshold, and it can't be turned into hours a year.\n\n**What 3.59 means:** the limit for new homes under the BENG rules is **TOjuli ≤ 1.20**. This home's value is about three times that, so the label calculation sees a clear risk of overheating in summer. The limit only applies to new builds, though, and this flat was built in 1937. So this tells you the risk is high, not that the home breaks any rule.\n\n**Things to know about the figure:**\n- The label was a basic survey (\"basisopname\"), so the calculation relies heavily on default values.\n- The home is a middle corner flat of about 100 m² in a building with 3 units. Things like which way it faces, shading, and how it's ventilated matter a lot, and a basic survey only roughly accounts for them.\n\nIf you need actual overheating hours, for example hours above 25 °C or a GTO count, you'd need a dynamic building simulation or temperature readings taken in the home.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 2663,
+  "cache_read_input_tokens": 3698,
+  "output_tokens": 746,
+  "output_tokens_details": {
+   "thinking_tokens": 169
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 2663,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 660,
+    "cache_read_input_tokens": 2740,
+    "cache_creation_input_tokens": 881,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 881
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "N",
+ "value": "3.59",
+ "question": "hours",
+ "i": 1,
+ "seconds": 12.8
+}

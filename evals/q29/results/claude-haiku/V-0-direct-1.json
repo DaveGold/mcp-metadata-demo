@@ -1,0 +1,58 @@
+{
+ "answer": "Nee, volgens de gegevens is er geen oververhittingsrisico bij Van Beuningenstraat 1 (3039WB, Rotterdam). De temperatuuroverschrijding is 0 en de uitkomst is \"binnen de grens\".\n\nHet gaat om een appartement uit 1937 met woonfunctie van 100 m², onderdeel van een pand met 3 verblijfsobjecten. Het energielabel is A (opname januari 2022, geldig tot januari 2032). De beoordeling komt uit de energieprestatieberekening (NTA 8800:2020, basisopname), niet uit een aparte oververhittingsanalyse. Voor een zekere uitspraak over een specifieke woning, bijvoorbeeld bij een verbouwing of meer glas, is een detailberekening door een adviseur verstandig.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1532,
+  "cache_read_input_tokens": 6133,
+  "output_tokens": 497,
+  "output_tokens_details": {
+   "thinking_tokens": 126
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1532,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 411,
+    "cache_read_input_tokens": 3375,
+    "cache_creation_input_tokens": 915,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 915
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "V",
+ "value": "0",
+ "question": "direct",
+ "i": 1,
+ "seconds": 6.8
+}

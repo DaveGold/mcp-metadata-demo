@@ -1,0 +1,23 @@
+{
+ "family": "mistral",
+ "model": "denken",
+ "arm": "Vplus",
+ "value": "3.59",
+ "question": "direct",
+ "i": 3,
+ "answer": "Yes. The building data for Van Beuningenstraat 1, 3039WB Rotterdam shows an overheating risk: the temperature overshoot indicator (\"temperatuuroverschrijding\") is 3.59, which is above the limit. Note that this indicator is not expressed as hours per year.\n\nKey context: Corner/mid apartment (\"hoekmidden\"), built 1937, ~100 m² (thermal zone ~92 m²); energy label A; compactheid 0.98; renewable share 0%.\n\nGiven the corner apartment layout and the exceeded indicator, it's worth addressing summer overheating, e.g. through external sun shading, adequate (night) ventilation, or glazing measures.",
+ "web_search": false,
+ "calls": [
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "Vplus",
+    "3.59"
+   ]
+  }
+ ]
+}
