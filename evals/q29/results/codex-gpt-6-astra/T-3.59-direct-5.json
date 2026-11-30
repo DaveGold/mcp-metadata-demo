@@ -1,0 +1,40 @@
+{
+ "answer": "**Yes—the available building data indicates a summer overheating risk** at Van Beuningenstraat 1, 3039WB Rotterdam.\n\nThe recorded **TOjuli overheating indicator is 3.59**, above the **1.2 benchmark** used for new dwellings. TOjuli is a calculated risk indicator, not a temperature measurement.\n\nThe property is a **1937 apartment with energy label A**, assessed on **31 January 2022**. An A label does not guarantee comfortable summer temperatures. Since this is an existing dwelling, exceeding the new-build benchmark does **not by itself establish a regulatory breach**.\n\nBefore deciding on measures, check external shading, window orientation, ventilation and any improvements made since the assessment.\n\n*Source: retrieved building profile and registered energy-assessment data for this address.*",
+ "calls": [
+  {
+   "type": "command_execution",
+   "server": null,
+   "tool": null,
+   "arguments": null,
+   "command": "/bin/zsh -lc 'cat ~/.codex/plugins/cache/openai-curated-remote/plugin-management/0.1.0/skills/plugin-management/SKILL.md'",
+   "status": "completed"
+  },
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 89854,
+  "cached_input_tokens": 86912,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 439,
+  "reasoning_output_tokens": 11
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-astra",
+ "arm": "T",
+ "value": "3.59",
+ "question": "direct",
+ "i": 5,
+ "seconds": 27.5
+}

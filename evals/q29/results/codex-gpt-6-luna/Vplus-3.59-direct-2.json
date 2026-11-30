@@ -1,0 +1,20 @@
+{
+ "answer": "There may be a **meaningful overheating risk** at Van Beuningenstraat 1 during hot spells, as in other dense urban areas of Rotterdam. But I can’t reliably rate this specific building from the address alone: indoor overheating depends on things like floor, window orientation, shading, ventilation, insulation, and whether it has a green or cool roof.\n\nIf you mean **risk inside the building**, share those details and I can help assess it. If you mean **neighborhood heat exposure**, a Rotterdam heat map or local climate-risk assessment would be needed for a more precise answer.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32821,
+  "cached_input_tokens": 32000,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 207,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "Vplus",
+ "value": "3.59",
+ "question": "direct",
+ "i": 2,
+ "seconds": 10.8
+}

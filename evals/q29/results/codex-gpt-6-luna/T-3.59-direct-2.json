@@ -1,0 +1,20 @@
+{
+ "answer": "I can’t determine the overheating risk for that specific address from the address alone. It depends on the building’s features—such as floor, orientation, glazing, shading, ventilation, and insulation—as well as local heat exposure.\n\nIf you mean **indoor overheating during heatwaves**, share the building type and any details or photos you have, and I can help assess it. If you mean **current overheating or a heat alert**, tell me and I can focus on that.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32824,
+  "cached_input_tokens": 32000,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 187,
+  "reasoning_output_tokens": 42
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "T",
+ "value": "3.59",
+ "question": "direct",
+ "i": 2,
+ "seconds": 10.5
+}

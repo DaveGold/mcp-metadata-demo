@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, the indicator points to an overheating risk.** The building profile shows a temperatuuroverschrijding (TOjuli) of **3.59**. The reference limit is **1.2**, so the value is about three times above it.\n\nContext for interpreting this:\n\n- The 1.2 limit comes from Bbl art. 4.149b, which applies to **new** dwellings. This is an existing building (built 1937, energy label A registered in 2022), so the value is a risk indicator rather than a compliance failure.\n- The 3.59 figure is a calculated value from the registered energy assessment, not a measured indoor temperature. It doesn't tell you how often or how severely the flat overheats in practice.\n- The unit is a 2nd-floor-style corner apartment (gebouwsubtype \"Hoekmidden\", meaning a middle or corner unit in a block). Its usable floor area is about 92 m² in the thermal zone, and the building contains 3 residential units. Exposed corners and upper floors tend to overheat more, but I can't confirm the floor or orientation from this data.\n\nIf you're assessing this for a renovation or a sale, the next steps would be to check the solar gain, ventilation and shading in the actual unit, and to ask whether the energy assessment was calculated for the current layout.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1593,
+  "cache_read_input_tokens": 6140,
+  "output_tokens": 647,
+  "output_tokens_details": {
+   "thinking_tokens": 142
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1593,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 561,
+    "cache_read_input_tokens": 3382,
+    "cache_creation_input_tokens": 969,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 969
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "T",
+ "value": "3.59",
+ "question": "direct",
+ "i": 5,
+ "seconds": 7.6
+}

@@ -1,0 +1,37 @@
+{
+ "answer": "There may be an overheating risk, but I can’t determine its level for **Van Beuningenstraat 1, 3039 WB Rotterdam** from the address alone. I don’t have access to a live heat-risk map or building data to check this specific location.\n\nThe outdoor exposure can be checked on the [Klimaateffectatlas](https://www.klimaateffectatlas.nl/) using its heat-stress maps. Indoor risk also depends on the building: top-floor rooms, large west- or south-facing windows, limited external shading, and poor night-time ventilation can make overheating more likely.\n\nFor a building-specific assessment, the most useful next step is to review its window orientation, shading and ventilation, alongside indoor temperature measurements during a warm spell. A heat-stress map alone cannot establish whether the rooms overheat.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "codex",
+   "tool": "list_mcp_resources",
+   "arguments": {},
+   "command": null,
+   "status": "completed"
+  },
+  {
+   "type": "mcp_tool_call",
+   "server": "codex",
+   "tool": "list_mcp_resource_templates",
+   "arguments": {},
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 53801,
+  "cached_input_tokens": 52096,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 310,
+  "reasoning_output_tokens": 20
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "V",
+ "value": "3.59",
+ "question": "direct",
+ "i": 1,
+ "seconds": 13.4
+}

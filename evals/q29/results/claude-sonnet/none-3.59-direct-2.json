@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, there is a likely overheating risk.** The energy label data for Van Beuningenstraat 1 (3039WB Rotterdam) gives a temperature exceedance (TOjuli) of **3.59**.\n\n- **Benchmark:** Under NTA 8800, new homes must score **1.20 or lower**. This 1937 home is an existing building, so the limit doesn't apply to it. Even so, 3.59 is about three times that limit and points to a high risk of overheating in summer.\n- **Cooling demand:** In practice, bedrooms and living areas are likely to run too warm during heat waves unless the occupants take measures.\n\n**Context from the record:**\n- It is a ground-floor or upper apartment, a \"hoekmidden\" (corner-middle) unit, in a building with 3 dwellings. It was built in 1937, has about 100 m² of floor area and holds energy label A.\n- The heat demand is 99 kWh/m², which is fairly high. The label A therefore doesn't say much about summer comfort.\n- The label was recorded on 31-01-2022 and is valid until 2032. It was a basic survey (basisopname), so it uses default assumptions for some details.\n\n**Limits of this check:**\n- The figure is a calculated indicator for the whole dwelling, not a measured temperature.\n- It doesn't show which rooms are most affected. That depends on window orientation, glazing area, shading and floor level.\n- I can't tell whether solar shading or similar measures have been added since the 2022 survey.\n\n**If you're considering measures**, the usual options are:\n- External solar shading, such as screens or awnings, on south- and west-facing glazing.\n- Solar-control glass.\n- Night ventilation or cross-ventilation.\n- Roof or top-floor insulation, if the apartment is on the top floor.\n\nIf this is for a heat pump or renovation plan, I'd check the glazing orientation on site and consider active or passive cooling in the design.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1473,
+  "cache_read_input_tokens": 4513,
+  "output_tokens": 839,
+  "output_tokens_details": {
+   "thinking_tokens": 112
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1473,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 753,
+    "cache_read_input_tokens": 2558,
+    "cache_creation_input_tokens": 870,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 870
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "sonnet",
+ "arm": "none",
+ "value": "3.59",
+ "question": "direct",
+ "i": 2,
+ "seconds": 11.4
+}

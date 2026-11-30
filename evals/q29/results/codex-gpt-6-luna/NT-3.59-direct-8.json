@@ -1,0 +1,20 @@
+{
+ "answer": "There may be an overheating risk, but I can’t assess this specific building from its address alone. Rotterdam can experience urban heat, while indoor overheating depends heavily on the building: top-floor exposure, large unshaded windows facing south or west, insulation, ventilation and whether there is external shading or cooling.\n\nFor a useful building-level assessment, I’d need details such as the floor, window orientation, shading and building type or year. The address can also be checked against Rotterdam’s local heat-stress maps, which indicate outdoor exposure rather than indoor temperatures.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32823,
+  "cached_input_tokens": 16000,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 312,
+  "reasoning_output_tokens": 108
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "NT",
+ "value": "3.59",
+ "question": "direct",
+ "i": 8,
+ "seconds": 11.6
+}

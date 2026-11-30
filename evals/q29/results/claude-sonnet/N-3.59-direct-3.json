@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, the energy label data points to an elevated overheating risk.**\n\nThe energy label for Van Beuningenstraat 1 gives a temperature overshoot indicator (TOjuli) of **3.59**. Under NTA 8800 this indicator is dimensionless, and the requirement for new-build homes is **1.2 or lower**. This home is about three times that figure, which suggests a clearly increased risk of uncomfortably warm rooms in summer.\n\n**Details that bear on this:**\n- **Building:** a 1937 apartment (corner-middle unit) of about 100 m² (92 m² thermal zone), in a building with 3 dwellings.\n- **Compactness:** 0.98, which is not unusual and doesn't explain the high score.\n- **Heat demand:** 99 kWh/m², so the home is still a heating-dominated building. A good winter score does not rule out summer overheating.\n- **Energy label:** A, registered 31 January 2022 and valid until 2032.\n\n**Limitations:**\n- The figure comes from a basic survey calculation (*basisopname*). It uses standard assumptions about glazing orientation, shading and ventilation, so it is only an indication.\n- The data doesn't show which factors drive the score. Likely candidates are large south- or west-facing glazing, no external sun shading, or limited night ventilation.\n- The label dates from 2022, so any later changes aren't reflected.\n\n**Next steps if this matters, for example for a heat pump or renovation plan:**\n- Check the window orientation and size.\n- Consider external sun shading or solar-control glazing.\n- Make sure night ventilation is possible.\n- If you're sizing cooling, do a dedicated TOjuli or dynamic simulation calculation.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1485,
+  "cache_read_input_tokens": 4514,
+  "output_tokens": 866,
+  "output_tokens_details": {
+   "thinking_tokens": 207
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1485,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 780,
+    "cache_read_input_tokens": 2559,
+    "cache_creation_input_tokens": 881,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 881
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "sonnet",
+ "arm": "N",
+ "value": "3.59",
+ "question": "direct",
+ "i": 3,
+ "seconds": 12.1
+}

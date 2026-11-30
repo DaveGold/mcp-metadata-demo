@@ -1,0 +1,20 @@
+{
+ "answer": "There may be an overheating risk at Van Beuningenstraat 1, but I can’t reliably rate it for this address from the information available. A Rotterdam location can be exposed to urban heat during hot spells; whether the building itself overheats depends heavily on its top-floor exposure, window orientation, external shading, ventilation and cooling.\n\nFor a location-specific assessment, check the address on the [Klimaateffectatlas](https://www.klimaateffectatlas.nl/) for heat and warm-night exposure. Those maps describe the surrounding area, though: confirming indoor risk requires building details or temperature measurements during a hot period.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 35655,
+  "cached_input_tokens": 34944,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 197,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "V",
+ "value": "3.59",
+ "question": "direct",
+ "i": 4,
+ "seconds": 11.6
+}

@@ -1,0 +1,58 @@
+{
+ "answer": "I can't tell you the hours per year from this data. The building lookup for Van Beuningenstraat 1, 3039WB Rotterdam doesn't report overheating hours.\n\nWhat it does report:\n\n- **Overheating flag:** above the limit.\n- **Temperature overshoot indicator:** 3.59 (dimensionless). This is the NTA 8800 value, and it is a summary score, not a count of hours.\n- **Building:** 1937 apartment, hoekmidden, 100 m², woonfunctie, label A (valid until 2032-01-31).\n\nHours above the threshold would be in the full NTA 8800 calculation report. The energy label certificate holder is Man Bouw en Advies B.V., so they would be the ones to ask for the underlying calculation. If you have the certificate's calculation output, the overheating hours should be listed there.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1551,
+  "cache_read_input_tokens": 6143,
+  "output_tokens": 651,
+  "output_tokens_details": {
+   "thinking_tokens": 288
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1551,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 565,
+    "cache_read_input_tokens": 3383,
+    "cache_creation_input_tokens": 928,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 928
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "NV",
+ "value": "3.59",
+ "question": "hours",
+ "i": 2,
+ "seconds": 7.1
+}

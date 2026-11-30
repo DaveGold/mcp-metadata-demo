@@ -1,0 +1,20 @@
+{
+ "answer": "I can’t determine the overheating risk for that specific address from the information available here. Outdoor heat exposure depends on local factors such as shade, greenery, and building density; indoor overheating also depends on the dwelling’s orientation, glazing, insulation, ventilation, and shading.\n\nIf you share the building type or a listing/floor plan, I can help assess the indoor risk. For a quick neighborhood-level check, look for Rotterdam’s heat or climate-adaptation map.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32819,
+  "cached_input_tokens": 16000,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 179,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "none",
+ "value": "3.59",
+ "question": "direct",
+ "i": 9,
+ "seconds": 9.3
+}

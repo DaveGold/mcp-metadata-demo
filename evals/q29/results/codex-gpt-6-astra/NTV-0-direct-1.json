@@ -1,0 +1,32 @@
+{
+ "answer": "**The available data does not reliably establish whether this apartment overheats.** The building lookup reports an overheating indicator of **0**, but it comes from a **basic energy-label assessment dated 31 January 2022**. That zero alone is insufficient to confirm low risk.\n\nThe commonly used **TOjuli threshold of 1.2** applies to new dwellings; this apartment dates from **1937**, so comparing its recorded zero with that threshold would be misleading without confirming how it was calculated.\n\nFor a practical assessment, check sun-facing glazing, external shading, ventilation at night, and recorded summer indoor temperatures. **Energy label A does not by itself guarantee summer comfort.**",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 88166,
+  "cached_input_tokens": 84864,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 361,
+  "reasoning_output_tokens": 9
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-astra",
+ "arm": "NTV",
+ "value": "0",
+ "question": "direct",
+ "i": 1,
+ "seconds": 23.4
+}

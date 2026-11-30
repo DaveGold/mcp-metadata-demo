@@ -1,0 +1,32 @@
+{
+ "answer": "Ja. De gebouwgegevens voor Van Beuningenstraat 1 wijzen op een overschrijding van de grens voor oververhittingsrisico. De temperatuuroverschrijdingsindicator is **3,59**. Het gaat om een appartement uit 1937 met energielabel A; het label is gebaseerd op een opname uit 2022.\n\nDit is een berekende indicator op gebouwniveau. De werkelijke kans op te hoge binnentemperaturen hangt ook af van de woningindeling, zonwering, ventilatie en het gebruik.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 50864,
+  "cached_input_tokens": 47744,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 240,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "NV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 6,
+ "seconds": 11.9
+}

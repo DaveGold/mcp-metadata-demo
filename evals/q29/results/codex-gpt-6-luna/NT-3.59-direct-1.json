@@ -1,0 +1,32 @@
+{
+ "answer": "**Yes—there is a modeled overheating risk for this dwelling.** The building data lists a TOjuli overheating indicator of **3.59**. The cited limit for new dwellings is **1.2**, so this is well above that benchmark.\n\nThe record describes an **existing apartment**, built in **1937**, with an energy label of **A**. The indicator comes from a **2022 basic energy assessment**; it signals modeled overheating risk, but it does not tell us the apartment’s current indoor temperature or whether it is overheating today. The reading is also specific to this dwelling, though the building contains three residential units.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 73129,
+  "cached_input_tokens": 51712,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 313,
+  "reasoning_output_tokens": 46
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "NT",
+ "value": "3.59",
+ "question": "direct",
+ "i": 1,
+ "seconds": 16.9
+}

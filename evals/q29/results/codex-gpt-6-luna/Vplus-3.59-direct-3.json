@@ -1,0 +1,20 @@
+{
+ "answer": "Ik kan het risico voor dit adres niet betrouwbaar vaststellen op basis van de informatie die hier beschikbaar is. Oververhitting binnenshuis hangt sterk af van de woning zelf: ligging en grootte van ramen, zonwering, ventilatie, isolatie, verdieping en eventuele koeling.\n\nDe postcode ligt in Rotterdam, waar versteende buurten op hete dagen extra warm kunnen worden. Dat zegt iets over de omgeving, maar is geen beoordeling van de woning aan Van Beuningenstraat 1. Voor een inschatting op adresniveau zijn bijvoorbeeld woningkenmerken of een lokale hittestresskaart nodig.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32820,
+  "cached_input_tokens": 32000,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 210,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "Vplus",
+ "value": "3.59",
+ "question": "direct",
+ "i": 3,
+ "seconds": 9.2
+}

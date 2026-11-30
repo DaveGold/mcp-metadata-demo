@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, there's a moderate overheating risk.** The energy label gives a TOjuli value of **1.4**, which is above the **1.2** limit that applies to new-build homes.\n\n**Key data (EP-Online / BAG)**\n\n| | |\n|---|---|\n| Address | Van Beuningenstraat 1, 3039WB Rotterdam |\n| Type | Apartment, middle unit on a corner (*hoekmidden*), 100 m² |\n| Built | 1937 |\n| Energy label | A (recorded 31 Jan 2022, valid until 31 Jan 2032) |\n| **TOjuli (temperatuuroverschrijding)** | **1.4** |\n| Heat demand | 99.1 kWh/m²·yr |\n| Calculation | NTA 8800:2020, basic survey (*basisopname*) |\n\n**What this means**\n- **TOjuli** estimates how much the indoor temperature goes above comfort levels in July without active cooling. Under BENG, new homes must stay at or below **1.2** unless they have cooling. 1.4 fails that test, but not by much.\n- **The limit is not legally binding here.** For an existing 1937 building, 1.2 is only a benchmark. Still, the value does point to a real chance of summer discomfort.\n- **The number is a rough estimate.** A *basisopname* uses default values for things like window orientation, sun shading and ventilation, so the real risk could be higher or lower.\n\n**Things to check on site**\n- Which way the large windows face (south and west are worst) and whether there's outdoor shading\n- Whether the home is on the top floor or under the roof (a *hoekmidden* apartment usually isn't, which helps)\n- Whether night cooling is possible: windows that open, cross-ventilation, and a ventilation system with a summer bypass\n- Any insulation work done after 2022. Better insulation without shading can make overheating worse.\n\n**If you're planning renovation or a heat pump:** outdoor sun shading on the sunny sides and good night ventilation are usually the cheapest fixes. A heat pump that can also cool (reversible air-to-water) would solve the problem completely.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1474,
+  "cache_read_input_tokens": 4514,
+  "output_tokens": 992,
+  "output_tokens_details": {
+   "thinking_tokens": 196
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1474,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 906,
+    "cache_read_input_tokens": 2559,
+    "cache_creation_input_tokens": 870,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 870
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "none",
+ "value": "1.4",
+ "question": "direct",
+ "i": 3,
+ "seconds": 13.7
+}

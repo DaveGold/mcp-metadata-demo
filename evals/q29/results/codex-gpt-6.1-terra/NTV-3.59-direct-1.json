@@ -1,0 +1,32 @@
+{
+ "answer": "**Yes.** The registered energy assessment for Van Beuningenstraat 1 indicates a risk of overheating: its calculated **TOjuli indicator is 3.59**, well above the 1.2 benchmark used for new dwellings.\n\nThis is a calculated indicator, not a measurement of indoor temperatures. The apartment dates from 1937, so exceeding the new-build benchmark alone does not establish a breach of a requirement applicable to this property. The assessment was recorded on 31 January 2022; subsequent changes, such as external shading or cooling, may affect the current risk.\n\nFor a more precise assessment, check whether the dwelling has external sun shading and effective ventilation, and measure indoor temperatures during a warm period. A detailed thermal comfort calculation can also assess overheating more directly.\n\nSource: Dutch building profile and registered energy-label data for the address.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 93370,
+  "cached_input_tokens": 89088,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 359,
+  "reasoning_output_tokens": 12
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "NTV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 1,
+ "seconds": 16.6
+}

@@ -1,0 +1,32 @@
+{
+ "answer": "Yes—**the available building data indicates an overheating risk**. The apartment’s TOjuli indicator is **3.59**, above the **1.2** limit cited for new dwellings.\n\nThis is a screening indicator from the building’s energy assessment, recorded in 2022. It suggests elevated overheating risk, but it does not predict indoor temperatures for every apartment or prove that overheating is occurring now. The data identifies the address as a building with three dwellings, so conditions may vary between them.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 50950,
+  "cached_input_tokens": 48512,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 230,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "NT",
+ "value": "3.59",
+ "question": "direct",
+ "i": 7,
+ "seconds": 10.4
+}

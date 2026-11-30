@@ -1,0 +1,20 @@
+{
+ "answer": "I can’t determine the overheating risk for Van Beuningenstraat 1 from the information available here. A reliable assessment needs building details—such as floor, window orientation and size, shading, ventilation, and insulation—and ideally a local heat-risk map or indoor temperature measurements.\n\nFor a quick first check, note whether rooms get direct afternoon sun, have large unshaded windows, and can’t be ventilated safely at night. Those factors can raise overheating risk, but they don’t establish the risk at this specific address.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32827,
+  "cached_input_tokens": 31232,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 200,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "none",
+ "value": "0",
+ "question": "direct",
+ "i": 4,
+ "seconds": 10.3
+}

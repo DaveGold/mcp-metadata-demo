@@ -1,0 +1,58 @@
+{
+ "answer": "I can't give you a number of hours. The data doesn't contain it, and the overheating figure it does have can't be turned into hours.\n\n**What the data has:** the energy label record (NTA 8800, basic survey from 31-01-2022) gives a **TOjuli overheating indicator of 3.59**. TOjuli is a calculated, unitless risk score for a typical July. It is not a count of hours above a temperature, so I can't convert it.\n\n**What it means:**\n- New homes must score **1.2 or lower** under the Dutch building rules (Bbl art. 4.149b). This building is from 1937, so that rule doesn't apply to it legally, but it's a useful benchmark.\n- 3.59 is about **3 times that limit**, which indicates a **high risk of overheating in summer**.\n- The flat is 100 m², on a middle floor at the corner of the building, with energy label A and no recorded cooling or renewable energy.\n\n**If you need hours:** you'd need a dynamic temperature simulation, which gives a count such as hours above 25 °C or 28 °C (GTO hours). The label survey doesn't produce that, so an energy advisor or building physics consultant would have to run it.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 2752,
+  "cache_read_input_tokens": 3701,
+  "output_tokens": 514,
+  "output_tokens_details": {
+   "thinking_tokens": 40
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 2752,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 428,
+    "cache_read_input_tokens": 2743,
+    "cache_creation_input_tokens": 967,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 967
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "NT",
+ "value": "3.59",
+ "question": "hours",
+ "i": 1,
+ "seconds": 10.2
+}

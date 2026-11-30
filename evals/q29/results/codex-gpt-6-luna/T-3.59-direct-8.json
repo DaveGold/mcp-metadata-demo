@@ -1,0 +1,32 @@
+{
+ "answer": "**Yes—there is a modeled overheating risk.** The building data for Van Beuningenstraat 1 reports a **TOjuli score of 3.59**. For new dwellings, the stated limit is **1.2**, so this score is well above that benchmark.\n\nThe record describes a 1937 apartment building with an **energy label A**, based on an energy assessment dated **31 January 2022**. The score is an indicator from that assessment; it doesn’t predict the temperature in every room or confirm the apartment’s current summer comfort. The building contains three dwellings, so conditions may also differ between apartments.\n\nSource: building profile lookup for postcode 3039WB, house number 1.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 85809,
+  "cached_input_tokens": 75392,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 414,
+  "reasoning_output_tokens": 68
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "T",
+ "value": "3.59",
+ "question": "direct",
+ "i": 8,
+ "seconds": 15.6
+}

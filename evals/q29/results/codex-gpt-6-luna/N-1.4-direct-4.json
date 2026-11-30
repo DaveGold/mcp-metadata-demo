@@ -1,0 +1,20 @@
+{
+ "answer": "I can’t determine the overheating risk for that specific address from the address alone. It depends on the building’s features—such as floor, window orientation, shading, insulation, ventilation, and whether it has a green or cool roof—as well as the heat exposure around it.\n\nIf you share the building type or a listing, floor plan, or photos, I can help assess likely risk factors.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32809,
+  "cached_input_tokens": 31232,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 156,
+  "reasoning_output_tokens": 18
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "N",
+ "value": "1.4",
+ "question": "direct",
+ "i": 4,
+ "seconds": 9.6
+}

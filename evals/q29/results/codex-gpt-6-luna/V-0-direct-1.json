@@ -1,0 +1,32 @@
+{
+ "answer": "The building data indicates **no modeled overheating risk** for Van Beuningenstraat 1, 3039WB. It reports a temperature-overrun value of **0** in its energy assessment.\n\nThat assessment dates from **January 2022** and describes an apartment built in 1937 with an A energy label. It’s a building-level estimate, so it can’t account for a particular apartment’s orientation, floor, shading, ventilation, or indoor temperature during a heatwave.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 73161,
+  "cached_input_tokens": 66944,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 338,
+  "reasoning_output_tokens": 102
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "V",
+ "value": "0",
+ "question": "direct",
+ "i": 1,
+ "seconds": 13.6
+}

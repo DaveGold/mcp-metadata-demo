@@ -1,0 +1,20 @@
+{
+ "answer": "There may be an overheating risk at **Van Beuningenstraat 1, 3039 WB Rotterdam**, but I can’t determine how high it is from the address alone. I don’t have access to a location-specific heat map or information about the building’s glazing, shading, ventilation and construction.\n\nRotterdam’s urban environment can make hot periods harder to manage, particularly where there is little shade or where bedrooms and living spaces receive afternoon sun. Upper-floor spaces can also be more exposed.\n\nFor a reliable assessment, check the address on the [Klimaateffectatlas](https://www.klimaateffectatlas.nl/) for local heat exposure, then assess the building itself. For a dwelling, a **TOjuli or detailed overheating calculation** can account for its windows, shading, ventilation and thermal properties. Measurements during a hot spell can also establish whether rooms are already overheating.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 35656,
+  "cached_input_tokens": 34944,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 283,
+  "reasoning_output_tokens": 26
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "Vplus",
+ "value": "3.59",
+ "question": "direct",
+ "i": 10,
+ "seconds": 12.3
+}

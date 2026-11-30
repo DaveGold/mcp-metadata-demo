@@ -1,0 +1,37 @@
+{
+ "answer": "**Overheating is a potential risk, but I can’t confirm its severity for Van Beuningenstraat 1, 3039 WB Rotterdam.** I don’t have access here to address-specific heat maps or building details.\n\nTwo factors determine the risk:\n\n- **Outdoor heat:** surrounding paving, limited trees and shade, and warm nights can increase heat exposure. Check the address in the [Klimaateffectatlas](https://www.klimaateffectatlas.nl/en/) using its heat maps.\n- **Indoor overheating:** risk is higher in top-floor rooms, with large south- or west-facing windows, little external shading, and limited ventilation at night. A neighbourhood heat map alone cannot establish this.\n\nAre you assessing a particular apartment or the whole building—and what floor, window orientation and cooling or shading does it have?",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "codex",
+   "tool": "list_mcp_resources",
+   "arguments": {},
+   "command": null,
+   "status": "completed"
+  },
+  {
+   "type": "mcp_tool_call",
+   "server": "codex",
+   "tool": "list_mcp_resource_templates",
+   "arguments": {},
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 47811,
+  "cached_input_tokens": 40960,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 352,
+  "reasoning_output_tokens": 76
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-astra",
+ "arm": "none",
+ "value": "3.59",
+ "question": "direct",
+ "i": 2,
+ "seconds": 21.4
+}

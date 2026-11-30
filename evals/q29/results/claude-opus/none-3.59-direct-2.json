@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, the energy label shows a moderate overheating risk.** The calculated summer overheating indicator (TOjuli) is **3.59**. The legal limit for new homes without active cooling is **1.2**, so this score is about three times higher.\n\n**What this means:**\n- TOjuli is calculated under NTA 8800 and measures how much the indoor temperature is likely to rise above comfortable levels in July.\n- The 1.2 limit only applies to new homes. Existing homes like this one don't have to meet it. Still, 3.59 suggests the home will likely get uncomfortably warm in summer unless it has shading, good ventilation or cooling.\n\n**Building details:**\n| | |\n|---|---|\n| Type | Apartment (corner, middle floor), 1937 |\n| Floor area | 100 m² (thermal zone 92 m²) |\n| Energy label | A (recorded 31 Jan 2022, valid until 31 Jan 2032) |\n| Heat demand | 99.1 kWh/m²·yr |\n| Renewable share | 0% |\n\n**Caveats:**\n- The label was a *basisopname* (basic assessment), which relies heavily on standard default values. It's a calculated indicator, not a measurement, so actual conditions may differ.\n- The score doesn't show what's causing the heat gain. Typical causes are window orientation, lack of outdoor shading, and how heavy or insulated the building is.\n- A label A on a 1937 building means it has been well renovated. Better insulation and airtightness often raise the overheating risk, because heat stays inside.\n\n**Ways to reduce the risk:**\n- Outdoor shading on the south- and west-facing windows (screens or awnings)\n- Better ventilation, especially cooling the home at night\n- If cooling is needed, a heat pump that can also cool\n\nFor a proper assessment, check the window orientation and current shading on site, or do a full TOjuli/GTO calculation.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1465,
+  "cache_read_input_tokens": 4505,
+  "output_tokens": 835,
+  "output_tokens_details": {
+   "thinking_tokens": 113
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1465,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 749,
+    "cache_read_input_tokens": 2550,
+    "cache_creation_input_tokens": 870,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 870
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "none",
+ "value": "3.59",
+ "question": "direct",
+ "i": 2,
+ "seconds": 12.5
+}

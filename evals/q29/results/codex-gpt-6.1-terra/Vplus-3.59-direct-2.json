@@ -1,0 +1,20 @@
+{
+ "answer": "**Overheating is a plausible risk at this address, but I can’t determine its severity from the address alone.** I can’t access a location-specific heat map or building assessment in this session.\n\nThe risk depends on two things: how much the surrounding streets and buildings retain heat, and how the building itself responds. Large sun-facing windows, limited external shading, top-floor rooms and poor night-time ventilation can all increase indoor temperatures.\n\nFor an initial location check, look up the address in the [Klimaateffectatlas](https://www.klimaateffectatlas.nl/) and examine its heat maps. Those indicate **outdoor exposure**; a building-specific overheating assessment is needed to judge whether rooms are likely to become too hot.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 35665,
+  "cached_input_tokens": 34944,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 266,
+  "reasoning_output_tokens": 33
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "Vplus",
+ "value": "3.59",
+ "question": "direct",
+ "i": 2,
+ "seconds": 11.9
+}

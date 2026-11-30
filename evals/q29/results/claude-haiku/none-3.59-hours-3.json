@@ -1,0 +1,58 @@
+{
+ "answer": "I can't give you an hours-per-year figure for Van Beuningenstraat 1 (3039WB, Rotterdam). The building record doesn't include one.\n\nThe closest value is **temperatuuroverschrijding: 3.59**. This is a temperature-exceedance indicator from the NTA 8800 energy calculation, not a count of hours. I'm inferring its unit and meaning from the field name and the standard, since the record doesn't state them. If the BENG overheating metric applies, it's usually expressed as a temperature excess in K for July, and the new-build limit is about 1.0. On that reading, 3.59 is well above the limit.\n\nThe record also covers a single 1937 apartment (Appartement, Hoekmidden, label A, valid until 2032), so it's a basic registration rather than a detailed thermal simulation. To get hours above a threshold such as 25 or 27 °C, you'd need the building's hourly thermal simulation output or the energy assessor (certificaathouder: Man Bouw en Advies B.V.).",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1515,
+  "cache_read_input_tokens": 6141,
+  "output_tokens": 880,
+  "output_tokens_details": {
+   "thinking_tokens": 456
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1515,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 794,
+    "cache_read_input_tokens": 3381,
+    "cache_creation_input_tokens": 894,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 894
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "none",
+ "value": "3.59",
+ "question": "hours",
+ "i": 3,
+ "seconds": 7.9
+}

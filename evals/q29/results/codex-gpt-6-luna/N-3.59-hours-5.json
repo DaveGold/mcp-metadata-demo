@@ -1,0 +1,32 @@
+{
+ "answer": "The available building record does **not** report annual overheating hours. It gives a temperature-overrun indicator of **3.59** (unitless) from the home’s 2022 energy-label assessment; that is not a number of hours.\n\nSo I can’t determine annual overheating hours from this address data alone. That would require a separate overheating simulation or monitoring data for the specific dwelling. The record identifies it as a 100 m² apartment built in 1937, with an A energy label.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 67928,
+  "cached_input_tokens": 65280,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 317,
+  "reasoning_output_tokens": 48
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "N",
+ "value": "3.59",
+ "question": "hours",
+ "i": 5,
+ "seconds": 12.4
+}

@@ -6,6 +6,14 @@ Semantic versions; each release is the git tag `skill-v<version>` in
 sharpens rules; a **patch** fixes wording, links or tooling. Every change to the skill bumps
 `metadata.version` in `SKILL.md` and adds an entry here (CI checks both).
 
+## 1.5.1 — 2026-11-30
+
+Example corrected. The renamed overheating field in `metadata.md` was
+`temperatuuroverschrijding_indicator_eenheidloos`; TOjuli is in kelvin (NTA 8800 §5.7.2), so the
+reference implementation now names it `temperatuuroverschrijding_tojuli_k`. The rule [N5] (a name
+without a unit gets one invented) is unchanged; the example had the wrong unit. Its threshold was
+also an unsourced 1.5; the Bbl limit is 1.2 [Q29].
+
 ## 1.5.0 — 2026-11-17
 
 Delivery re-measured on every host [HD2]; budgets sharpened, nothing loosened.

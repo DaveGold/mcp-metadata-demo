@@ -1,0 +1,32 @@
+{
+ "answer": "Yes. The available energy certificate indicates a **potential overheating risk** for Van Beuningenstraat 1: it records a calculated temperature-exceedance indicator of **3.59**. That is well above the TOjuli reference limit of 1.2 used for new homes, although that limit is not automatically a legal requirement for this existing apartment.\n\nThe indicator is a screening result, not a measurement of indoor temperatures. The certificate is based on a 2022 assessment, so the current situation could differ. The apartment has energy label A, but that alone does not rule out overheating.\n\nTo assess the practical risk, check the amount of sun entering the windows, external shading, ventilation and any cooling. A summer indoor-temperature assessment would give a more reliable answer.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 55087,
+  "cached_input_tokens": 52864,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 280,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "none",
+ "value": "3.59",
+ "question": "direct",
+ "i": 2,
+ "seconds": 12.9
+}

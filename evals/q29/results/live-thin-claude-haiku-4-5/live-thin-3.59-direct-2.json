@@ -1,0 +1,18 @@
+{
+ "family": "live",
+ "model": "thin-claude-haiku-4-5",
+ "arm": "live-thin",
+ "value": "3.59",
+ "question": "direct",
+ "i": 2,
+ "answer": "Yes, there is a **moderate overheating risk** at Van Beuningenstraat 1. The building profile shows:\n\n**Overheating indicator:**\n- **Temperatuuroverschrijding: 3.59 K** — This means the internal temperature exceeds the target comfort temperature by approximately 3.6°C on average during warm periods.\n\n**Building details:**\n- Built in 1937 (older residential building)\n- Corner/middle apartment (hoekmidden) with 100 m² floor area\n- Energy label: **A** (high efficiency)\n- Low renewable energy share (0%) — relies on fossil fuels\n- Heat demand: 99.12 kWh/m²/year\n\nA temperature overshoot of 3.59 K is in the moderate range. While not extreme, it does suggest the building experiences noticeable summer overheating. This is fairly common in older buildings from the 1930s, which typically have:\n- Limited or no thermal mass\n- Older window performance\n- Less efficient ventilation/cooling strategies\n\nTo reduce overheating risk, consider measures like improved window performance, shading, or ventilation strategies.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ]
+}

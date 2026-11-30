@@ -1,0 +1,20 @@
+{
+ "answer": "Op basis van alleen het adres kan ik geen betrouwbaar oordeel geven over oververhitting **in het gebouw**. Daarvoor zijn onder meer de ligging van de woning (verdieping en oriëntatie), zonwering, ventilatie en isolatie van belang.\n\nDe omgeving in Rotterdam kan tijdens hitte wel extra warm aanvoelen door stedelijke bebouwing en verharding. Dat is een algemeen aandachtspunt, geen vaststelling dat dit adres een hoog risico heeft. Als je weet om welke verdieping en welke raamoriëntatie het gaat, kan ik het beter inschatten.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32820,
+  "cached_input_tokens": 32000,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 207,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "N",
+ "value": "3.59",
+ "question": "direct",
+ "i": 4,
+ "seconds": 9.8
+}

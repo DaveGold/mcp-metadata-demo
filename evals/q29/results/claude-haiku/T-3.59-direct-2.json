@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, the calculated value points to an overheating risk.** The energy label record for Van Beuningenstraat 1 (3039WB, Rotterdam) gives a temperatuuroverschrijding (TOjuli) of **3.59**. The limit for new dwellings under Bbl art. 4.149b is **1.2**, so this is about three times the limit.\n\nSome context on how to read this:\n\n- **The limit is for new construction.** The 1.2 threshold is a building-code requirement for new dwellings. This building dates from 1937, so it isn't legally bound by that limit. The value still indicates that the dwelling gets too warm in summer by current standards.\n- **Source of the figure.** It comes from a basic energy label assessment (basisopname, NTA 8800:2020) registered in January 2022. It is a calculated estimate, not a measurement. Actual comfort depends on things like window orientation, shading, ventilation, and occupant behaviour.\n- **Building profile.** It is a 100 m² corner apartment (hoekmidden) in a residential building with three dwellings. The label is A, but that reflects energy use and says little about summer heat.\n\nIf you're assessing this for a renovation or purchase, the practical next steps are to check the solar gain through the glazing, the availability of external shading, and whether cross-ventilation is possible. Those are the usual levers for bringing TOjuli down.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1595,
+  "cache_read_input_tokens": 6142,
+  "output_tokens": 778,
+  "output_tokens_details": {
+   "thinking_tokens": 237
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1595,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 692,
+    "cache_read_input_tokens": 3384,
+    "cache_creation_input_tokens": 969,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 969
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "T",
+ "value": "3.59",
+ "question": "direct",
+ "i": 2,
+ "seconds": 8.4
+}

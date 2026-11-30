@@ -1,0 +1,20 @@
+{
+ "answer": "I can’t assess that from the address alone. Overheating risk depends on the building’s orientation, glazing, shading, ventilation, and how it’s used. I don’t have a building assessment or local temperature data for Van Beuningenstraat 1 to check those factors.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 16215,
+  "cached_input_tokens": 15232,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 61,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "V",
+ "value": "3.59",
+ "question": "direct",
+ "i": 5,
+ "seconds": 4.9
+}

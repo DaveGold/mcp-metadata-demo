@@ -1,0 +1,58 @@
+{
+ "answer": "**No, it doesn't look like it.** The registered energy label shows a TOjuli overheating indicator of **1.0**. The limit is **1.2**, and anything above it counts as an overheating risk. This home is below the limit.\n\n| | |\n|---|---|\n| Address | Van Beuningenstraat 1, 3039WB Rotterdam |\n| Type | Apartment (middle corner unit), 100 m², built 1937 |\n| Energy label | A (assessed 31 Jan 2022, valid until 31 Jan 2032) |\n| TOjuli | **1.0** (limit 1.2) |\n| Assessment | NTA 8800 basic assessment (basisopname) for an existing building |\n\n**Things to keep in mind:**\n- **The 1.2 limit is only legally required for new homes** (Bbl art. 4.149b). This building is from 1937, so here the figure is just a guide, not a test it has to pass.\n- **The 1.0 comes from a basic assessment, not a detailed one.** It's a standardised calculation, and a round 1.0 may be a default value rather than a measured result. Things that affect real summer temperatures may not be fully captured, such as which way the windows face, sun shading, top-floor exposure, ventilation and how the home is used.\n- If overheating really matters for this home (for example, you're planning to add insulation or a heat pump), a detailed assessment (maatwerkopname) or a dynamic temperature simulation would give a more reliable answer.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1562,
+  "cache_read_input_tokens": 4507,
+  "output_tokens": 734,
+  "output_tokens_details": {
+   "thinking_tokens": 161
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1562,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 648,
+    "cache_read_input_tokens": 2552,
+    "cache_creation_input_tokens": 965,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 965
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "NT",
+ "value": "1.0",
+ "question": "direct",
+ "i": 3,
+ "seconds": 11.0
+}

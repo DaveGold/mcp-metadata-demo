@@ -1,0 +1,58 @@
+{
+ "answer": "Probably not, based on the data available. The building record for Van Beuningenstraat 1 (3039WB, Rotterdam) has a temperature-exceedance indicator of **0**, which means the energy-label calculation found no overheating risk.\n\nOther details from the record:\n- **Building:** apartment (gebouwsubtype \"Hoekmidden\", a middle unit in a corner block), built in 1937, 100 m², three verblijfsobjecten in the pand.\n- **Energy label:** A, registered 31 January 2022, valid until 31 January 2032.\n\nThis indicator comes from the basic NTA 8800:2020 energy-label calculation, not a dedicated overheating assessment. It doesn't account for things like your specific orientation, window sizes, shading, or any recent renovations. If overheating is a concern for a particular unit, check the actual windows, shading, and ventilation, or ask for a detailed thermal comfort assessment.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1521,
+  "cache_read_input_tokens": 6134,
+  "output_tokens": 560,
+  "output_tokens_details": {
+   "thinking_tokens": 167
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1521,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 474,
+    "cache_read_input_tokens": 3376,
+    "cache_creation_input_tokens": 903,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 903
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "N",
+ "value": "0",
+ "question": "direct",
+ "i": 1,
+ "seconds": 6.7
+}

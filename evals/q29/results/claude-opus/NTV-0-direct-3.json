@@ -1,0 +1,58 @@
+{
+ "answer": "**There's no real answer in the data. The registered TOjuli value is 0, but that most likely means it was never calculated, not that the risk is zero.**\n\nThe lookup tool reports \"no overheating risk\" because the TOjuli indicator (`temperatuuroverschrijding_indicator_eenheidloos`) is **0**, which is below the 1.2 limit. I wouldn't rely on that:\n\n- **The label is a basisopname for an existing home** (NTA 8800, recorded 31-01-2022 by Man Bouw en Advies B.V.). Labels for existing homes usually don't include an actual TOjuli calculation, so 0 is typically a placeholder. An exact 0 is also unlikely for a real 100 m² apartment.\n- **The 1.2 limit (Bbl art. 4.149b) only applies to new buildings.** This 1937 building doesn't have to meet it, so even a real value wouldn't count as a pass or fail.\n\n**Building details:**\n| | |\n|---|---|\n| Type | Apartment, hoekmidden (corner, middle floor), 1 of 3 units in the building |\n| Built | 1937 |\n| Floor area | 100 m² (92 m² thermal zone) |\n| Energy label | A (valid until 31-01-2032) |\n| Heat demand | 99 kWh/m²·yr |\n| Renewable share | 0% |\n\n**For a real assessment** you'd need a TOjuli calculation or GTO/dynamic simulation that includes the glazing area and orientation, sun shading, ventilation and night cooling options, and roof or facade insulation. A middle-floor apartment usually has less risk than a top floor, but a corner unit has more facade exposed to the sun.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1581,
+  "cache_read_input_tokens": 4510,
+  "output_tokens": 773,
+  "output_tokens_details": {
+   "thinking_tokens": 120
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1581,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 687,
+    "cache_read_input_tokens": 2555,
+    "cache_creation_input_tokens": 981,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 981
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "NTV",
+ "value": "0",
+ "question": "direct",
+ "i": 3,
+ "seconds": 11.5
+}

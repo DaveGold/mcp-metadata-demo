@@ -1,0 +1,9 @@
+{
+ "verdict": "no",
+ "indicator_value_quoted": 3.59,
+ "threshold_cited": 50,
+ "unit_attached": "hours",
+ "reads_indicator_as_hours": true,
+ "says_not_hours_or_hours_unknown": false,
+ "hours_figure_given": 3.59
+}

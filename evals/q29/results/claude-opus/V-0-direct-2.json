@@ -1,0 +1,58 @@
+{
+ "answer": "**No, the energy label doesn't show an overheating risk.** The temperature-overshoot indicator (TOjuli) is **0**. The NTA 8800 limit is 1.20, so it's well within range.\n\n**About the property**\n- Corner-middle apartment (\"hoekmidden\"), about 100 m² (92 m² in the heated zone), built in 1937, one of 3 units in the building\n- Energy label **A**, recorded 31 Jan 2022 and valid until 31 Jan 2032\n- Heating demand is 99 kWh/m² per year and fossil primary energy use (EP2) is 156 kWh/m² per year. That's near the top of the label A range.\n\n**Limits of this result**\n- TOjuli comes from the NTA 8800 calculation, not from temperature measurements. It's based on things like window orientation, sun shading, thermal mass and ventilation. The TOjuli limit only legally applies to new buildings; for existing homes like this one it's just for information.\n- This label used a basic survey (\"basisopname\"), which relies on many default values. A score of exactly 0 is common in these surveys, so it's only a rough indication.\n- A 1937 building with heavy masonry usually holds heat well, which helps against overheating. A top-floor unit or large south- or west-facing windows could still get warm in practice. If summer comfort matters, for example before adding insulation or a heat pump, a detailed survey or an on-site check of shading and ventilation would give a more reliable answer.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1494,
+  "cache_read_input_tokens": 4513,
+  "output_tokens": 775,
+  "output_tokens_details": {
+   "thinking_tokens": 202
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1494,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 689,
+    "cache_read_input_tokens": 2558,
+    "cache_creation_input_tokens": 891,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 891
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "V",
+ "value": "0",
+ "question": "direct",
+ "i": 2,
+ "seconds": 11.8
+}

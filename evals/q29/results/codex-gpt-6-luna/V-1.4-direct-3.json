@@ -1,0 +1,20 @@
+{
+ "answer": "I can’t determine the overheating risk for that specific address from the address alone. It depends on the building’s features—such as floor, window orientation, shading, insulation and ventilation—and on what you mean by risk: indoor overheating during a heatwave, or the area’s broader heat exposure.\n\nIf you share the building type or a listing/floor plan, I can help assess indoor risk. For neighborhood heat exposure, Rotterdam’s climate maps or climate-adaptation information would be the right source.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32856,
+  "cached_input_tokens": 31232,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 223,
+  "reasoning_output_tokens": 45
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "V",
+ "value": "1.4",
+ "question": "direct",
+ "i": 3,
+ "seconds": 10.5
+}

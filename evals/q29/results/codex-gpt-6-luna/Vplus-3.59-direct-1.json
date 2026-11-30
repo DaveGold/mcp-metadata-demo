@@ -1,0 +1,20 @@
+{
+ "answer": "There may be an overheating risk during heatwaves, but I can’t determine the risk inside this specific property from the address alone. Rotterdam can experience extra heat from the urban environment; indoor risk depends on the building’s floor, window direction and size, external shading, insulation, and night ventilation.\n\nIf you share the building type or details such as which rooms get afternoon sun and whether windows can be safely opened at night, I can give a more specific assessment.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32814,
+  "cached_input_tokens": 16000,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 354,
+  "reasoning_output_tokens": 207
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "Vplus",
+ "value": "3.59",
+ "question": "direct",
+ "i": 1,
+ "seconds": 13.2
+}

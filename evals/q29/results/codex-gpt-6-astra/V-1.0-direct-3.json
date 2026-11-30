@@ -1,0 +1,20 @@
+{
+ "answer": "**Overheating is a plausible risk, but I can’t confirm the level for Van Beuningenstraat 1, 3039 WB Rotterdam.** I don’t have access here to address-specific heat maps or building details.\n\nFor **indoor overheating**, the main risk factors are:\n\n- A top-floor room or dwelling directly beneath the roof.\n- Large south- or west-facing windows without external shading.\n- Limited opportunities to ventilate safely at night.\n- Little surrounding shade and no effective cooling.\n\nRotterdam can experience urban heat buildup during hot spells, but that alone doesn’t establish whether this particular building overheats. An address-level assessment should combine local heat-map information with the building’s glazing, shading, roof and ventilation.\n\nWhich floor is the space on, and which direction do its main windows face?",
+ "calls": [],
+ "usage": {
+  "input_tokens": 33900,
+  "cached_input_tokens": 33280,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 350,
+  "reasoning_output_tokens": 86
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-astra",
+ "arm": "V",
+ "value": "1.0",
+ "question": "direct",
+ "i": 3,
+ "seconds": 20.1
+}

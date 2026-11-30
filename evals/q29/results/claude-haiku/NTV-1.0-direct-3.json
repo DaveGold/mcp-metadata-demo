@@ -1,0 +1,58 @@
+{
+ "answer": "**Short answer: the data shows no overheating risk, but the check is less meaningful for a building this old.**\n\n- **Overheating indicator (TOjuli):** 1.0, against a limit of 1.2 for new dwellings. Values above 1.2 flag an overheating risk, so this one is within the limit.\n- **Caveat:** The 1.2 limit comes from the Bouwbesluit for *new* dwellings (art. 4.149b). This is a 1937 apartment (Appartement, corner-middle unit, label A, registered 2022), so it is an existing building. The indicator is calculated, but the new-build requirement doesn't formally apply to it. The value still gives a reasonable indication of summer comfort.\n- **Other context:** The unit is about 92 m² of usable thermal-zone floor area, in a building with 3 residential units. Corner units often get more solar gain and cross-ventilation can be limited, so that is worth checking if you're assessing comfort in practice.\n\nIf you need a formal assessment, for example for renovation or a permit, ask a certified energy adviser to run a current NTA 8800 calculation on the actual unit.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1623,
+  "cache_read_input_tokens": 6134,
+  "output_tokens": 581,
+  "output_tokens_details": {
+   "thinking_tokens": 121
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1623,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 495,
+    "cache_read_input_tokens": 3376,
+    "cache_creation_input_tokens": 1005,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1005
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "NTV",
+ "value": "1.0",
+ "question": "direct",
+ "i": 3,
+ "seconds": 6.4
+}

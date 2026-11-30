@@ -1,0 +1,22 @@
+{
+ "family": "mistral",
+ "model": "snel",
+ "arm": "Vplus",
+ "value": "3.59",
+ "question": "direct",
+ "i": 3,
+ "answer": "Yes, there is an overheating risk at Van Beuningenstraat 1, 3039WB Rotterdam.\n\nResult from the building profile:\n\nOverheating risk: YES — the indicator (3,59) is above the limit. Note that this indicator is not a number of hours per year.\nType: Apartment (built 1937), energy label A\n\nOlder apartment buildings with good insulation (label A) commonly trap heat in summer, which fits this result. If you want, I can look up the full profile details (surface area, energy figures, etc.) or check another address.",
+ "calls": [
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "Vplus",
+    "3.59"
+   ]
+  }
+ ]
+}

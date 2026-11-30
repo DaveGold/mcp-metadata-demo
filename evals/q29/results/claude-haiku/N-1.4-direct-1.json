@@ -1,0 +1,58 @@
+{
+ "answer": "**Probably yes, moderately.** The building's temperature exceedance indicator is **1.4**.\n\n- **What the number means:** It's the NTA 8800 indicator for how often the indoor temperature exceeds the comfort threshold, mainly in summer. Under Dutch new-build rules, the reference limit is generally **1.0**. Because this building is from 1937, the limit doesn't legally apply, but 1.4 is above that benchmark, so the dwelling is likely to get warm in summer.\n- **Context:** It's an apartment (gebouwsubtype \"Hoekmidden,\" a corner unit with the building's 3 dwellings), with about 92 m² of usable floor area. Corner units often get more sun and less cross-ventilation, which can add to summer heat.\n- **Energy label A** (valid until 2032) reflects energy use, not overheating. A good label doesn't rule out summer heat, and insulation that keeps heat in can make it worse in summer.\n\nThe indicator is calculated for the building as a whole, so it can't tell you how a specific apartment on each floor or side performs. If you're considering buying or renting, ask about summer comfort, shading, and whether the unit has cross-ventilation or cooling.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1523,
+  "cache_read_input_tokens": 6134,
+  "output_tokens": 1131,
+  "output_tokens_details": {
+   "thinking_tokens": 645
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1523,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1045,
+    "cache_read_input_tokens": 3376,
+    "cache_creation_input_tokens": 905,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 905
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "N",
+ "value": "1.4",
+ "question": "direct",
+ "i": 1,
+ "seconds": 10.0
+}

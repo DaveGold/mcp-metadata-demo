@@ -1,0 +1,58 @@
+{
+ "answer": "**No, the energy-label data shows no significant overheating risk.**\n\n**Van Beuningenstraat 1, 3039WB Rotterdam** (apartment, middle corner unit, built 1937, 100 m²)\n\n- **Overheating indicator (TOjuli):** 1. This is below the 1.2 limit used in the NTA 8800 method. It is a calculated measure of how much the indoor temperature goes above comfort levels in July, not a count of hours per year.\n- **Energy label:** A, recorded 31 Jan 2022 from a standard survey (basisopname), valid until 31 Jan 2032.\n- **Heat demand:** 99 kWh/m² per year\n\n**Limitations:**\n- The 1.2 limit is formally a requirement for new buildings. For an existing home like this one, the figure is only an indication.\n- The value is close to the limit, so the margin is small. It also comes from a standard calculation, not measurements. How the home is used, the sun on specific windows, the top floor or a heat wave could still make it warmer in practice.\n\nIf summer comfort really matters, for example when planning insulation or a heat pump, a dedicated overheating calculation or a check of shading and ventilation would give a more reliable answer.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1502,
+  "cache_read_input_tokens": 4507,
+  "output_tokens": 660,
+  "output_tokens_details": {
+   "thinking_tokens": 171
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1502,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 574,
+    "cache_read_input_tokens": 2552,
+    "cache_creation_input_tokens": 905,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 905
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "Vplus",
+ "value": "1.0",
+ "question": "direct",
+ "i": 2,
+ "seconds": 11.1
+}

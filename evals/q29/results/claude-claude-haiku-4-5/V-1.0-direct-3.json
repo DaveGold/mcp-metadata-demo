@@ -1,0 +1,58 @@
+{
+ "answer": "No, there is **no overheating risk** at Van Beuningenstraat 1, 3039WB Rotterdam. The building is well within acceptable limits.\n\nAdditional details about the property:\n- **Energy Label:** A (excellent)\n- **Temperature overshoot:** 1°C (minimal)\n- **Building type:** Corner middle apartment (Hoekmidden)\n- **Year built:** 1937\n- **Compactness ratio:** 0.98 (good thermal performance)\n- **Energy performance:** 155.77 kWh/m² (well-managed)\n\nThe building demonstrates good thermal characteristics and energy efficiency, with no concerning overheating indicators.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 18,
+  "cache_creation_input_tokens": 5409,
+  "cache_read_input_tokens": 4542,
+  "output_tokens": 522,
+  "output_tokens_details": {
+   "thinking_tokens": 262
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 5409,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "not_available",
+  "iterations": [
+   {
+    "input_tokens": 8,
+    "output_tokens": 310,
+    "cache_read_input_tokens": 4542,
+    "cache_creation_input_tokens": 867,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 867
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "claude-haiku-4-5",
+ "arm": "V",
+ "value": "1.0",
+ "question": "direct",
+ "i": 3,
+ "seconds": 8.6
+}

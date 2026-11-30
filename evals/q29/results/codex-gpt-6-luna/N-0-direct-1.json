@@ -1,0 +1,32 @@
+{
+ "answer": "There’s **some potential for overheating, but the available data doesn’t show a clear high risk** for Van Beuningenstraat 1.\n\nThe building lookup identifies it as a 1937 apartment building with energy label A. Its recorded temperature-overrun indicator is **0** in the 2022 energy assessment. That’s a reassuring sign, but it is not a guarantee: it’s based on a standard calculation, not measurements during a heatwave, and it may not capture differences between the three dwellings in the building.\n\nThe result also doesn’t assess local outdoor heat exposure or details such as floor level, window orientation, shading, and ventilation. Those can strongly affect indoor temperatures. If you’re assessing a particular apartment, those details—and how hot it gets during warm nights—would give a more useful picture.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 73023,
+  "cached_input_tokens": 66560,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 366,
+  "reasoning_output_tokens": 54
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "N",
+ "value": "0",
+ "question": "direct",
+ "i": 1,
+ "seconds": 14.7
+}

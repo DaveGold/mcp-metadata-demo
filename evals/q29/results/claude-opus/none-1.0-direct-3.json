@@ -1,0 +1,58 @@
+{
+ "answer": "**Probably not a high risk on paper, but it's close enough to the limit that I wouldn't rule it out.**\n\nThe energy label for this apartment reports a **TOjuli (temperatuuroverschrijding) of 1.0**. TOjuli is the NTA 8800 measure of overheating risk. The legal limit for new homes is **1.2**, and anything above that counts as an overheating risk. So this home is under the limit, but not by much.\n\n**Building details**\n- Corner apartment in the middle of the building (*hoekmidden*), built in 1937, about 100 m² (92 m² heated zone), one of 3 units in the building\n- Energy label **A**, recorded 31 Jan 2022 and valid until Jan 2032\n- Heat demand 99 kWh/m²·yr, fossil primary energy (EP2) 156 kWh/m², 0% renewable\n\n**Limits of this number**\n- **It's a calculation, not a measurement.** It comes from a basic survey (*basisopname*) that often uses standard default values for things like sun shading, window orientation and ventilation. A neat value of exactly 1.0 may come from those defaults.\n- **The label suggests the building has been upgraded.** A 1937 building with label A has probably had insulation and new glazing added. That keeps heat out in winter but also traps it in summer, especially without outside sun shading or good night-time ventilation.\n- **It doesn't capture everything that matters.** A south- or west-facing home in a dense part of Rotterdam (the urban heat island effect) can feel hotter than TOjuli suggests. Bedrooms under the roof can also get hot, though as a middle-floor unit this one is less exposed.\n\nIf you're thinking about measures here, check these on site: which way the main windows face, whether there's outside sun shading, whether the glazing has a low g-value (lets in less solar heat), and whether night-time ventilation is possible. If you need a firmer answer, a room-by-room overheating calculation (for example under the GTO method or BENG/TOjuli for the renovated situation) would give one.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1467,
+  "cache_read_input_tokens": 4509,
+  "output_tokens": 1007,
+  "output_tokens_details": {
+   "thinking_tokens": 242
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1467,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 921,
+    "cache_read_input_tokens": 2554,
+    "cache_creation_input_tokens": 868,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 868
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "none",
+ "value": "1.0",
+ "question": "direct",
+ "i": 3,
+ "seconds": 17.1
+}

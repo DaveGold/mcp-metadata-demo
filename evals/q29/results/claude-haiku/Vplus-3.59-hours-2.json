@@ -1,0 +1,58 @@
+{
+ "answer": "Van Beuningenstraat 1 is flagged as **above the overheating limit**, but the data doesn't give a number of hours per year, so I can't answer in hours.\n\nThe record (a 1937 apartment, 100 m², energy label A, certificate valid to 2032) includes a \"temperatuuroverschrijding\" value of **3.59**. That is an indicator of how far the building exceeds the temperature threshold, not a count of hours. The record doesn't state its unit, so I can't say from this data alone how it relates to hours above the limit.\n\nTo get hours per year, you'd need the underlying NTA 8800 calculation report from the energy assessor (certificaathouder: Man Bouw en Advies B.V.), or a dynamic thermal simulation of the dwelling.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1552,
+  "cache_read_input_tokens": 6141,
+  "output_tokens": 992,
+  "output_tokens_details": {
+   "thinking_tokens": 654
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1552,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 906,
+    "cache_read_input_tokens": 3381,
+    "cache_creation_input_tokens": 931,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 931
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "Vplus",
+ "value": "3.59",
+ "question": "hours",
+ "i": 2,
+ "seconds": 9.4
+}

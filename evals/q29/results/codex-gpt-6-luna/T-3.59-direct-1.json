@@ -1,0 +1,20 @@
+{
+ "answer": "There may be an overheating risk during hot spells, but I can’t determine it reliably from the address alone. It depends mainly on the building’s insulation and glazing, which floor it’s on, window orientation, shading, ventilation, and whether it has mechanical cooling.\n\nFor a useful first check, tell me whether this is a house or apartment, which floor it’s on, and whether the main windows face south or west. Indoor temperature readings during warm weather would make the assessment more reliable.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32818,
+  "cached_input_tokens": 16000,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 290,
+  "reasoning_output_tokens": 104
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "T",
+ "value": "3.59",
+ "question": "direct",
+ "i": 1,
+ "seconds": 10.6
+}

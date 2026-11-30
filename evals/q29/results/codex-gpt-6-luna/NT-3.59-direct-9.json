@@ -1,0 +1,20 @@
+{
+ "answer": "Ik kan op basis van alleen het adres geen betrouwbare uitspraak doen over het oververhittingsrisico. Dat hangt af van de woning zelf — bijvoorbeeld verdieping, zonwering, isolatie en ventilatie — en van lokale hitte- en schaduwgegevens.\n\nAls je de woning- of bouwgegevens deelt, kan ik helpen het risico in te schatten. Voor een eerste controle kun je ook de Klimaateffectatlas raadplegen voor hitte in de buurt; die geeft gebiedsinformatie, geen meting van de binnentemperatuur van dit adres.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32828,
+  "cached_input_tokens": 31232,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 210,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "NT",
+ "value": "3.59",
+ "question": "direct",
+ "i": 9,
+ "seconds": 9.9
+}

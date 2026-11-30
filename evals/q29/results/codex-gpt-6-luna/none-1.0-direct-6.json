@@ -1,0 +1,32 @@
+{
+ "answer": "There’s a **possible overheating signal**, but the available data can’t confirm how hot the apartment gets in practice.\n\nThe building record identifies it as a 1937 apartment and reports **“temperatuuroverschrijding: 1”** in its 2022 energy assessment. That suggests the assessment flagged temperature exceedance, but the record doesn’t define the scale or show indoor temperatures, so it isn’t enough to judge the severity. The **A energy label** does not by itself rule out overheating.\n\nFor a clearer assessment, you’d need details such as the apartment’s floor, window orientation and shading, ventilation, and indoor temperatures during hot weather.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 72959,
+  "cached_input_tokens": 66560,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 304,
+  "reasoning_output_tokens": 26
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "none",
+ "value": "1.0",
+ "question": "direct",
+ "i": 6,
+ "seconds": 14.1
+}

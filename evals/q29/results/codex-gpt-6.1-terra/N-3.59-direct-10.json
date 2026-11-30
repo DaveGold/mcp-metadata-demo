@@ -1,0 +1,20 @@
+{
+ "answer": "There is **a potential overheating risk**, but I can’t reliably rate it as low, medium or high for Van Beuningenstraat 1 from the address alone. I don’t have access to a location-specific heat map or details of the building.\n\nIn Rotterdam, dense urban surroundings can retain heat overnight. The risk **inside** the building also depends on the dwelling’s floor and orientation, window area, external shading, ventilation and cooling. A top-floor dwelling with large west-facing windows and no external shading would generally be more exposed than a shaded, well-ventilated ground-floor dwelling.\n\nFor a location-specific first check, look up the address in the [Klimaateffectatlas](https://www.klimaateffectatlas.nl/) and inspect its heat maps. To assess the actual indoor risk, an overheating calculation or indoor temperature measurements during a warm period would be needed.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 35659,
+  "cached_input_tokens": 34048,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 282,
+  "reasoning_output_tokens": 22
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "N",
+ "value": "3.59",
+ "question": "direct",
+ "i": 10,
+ "seconds": 12.0
+}

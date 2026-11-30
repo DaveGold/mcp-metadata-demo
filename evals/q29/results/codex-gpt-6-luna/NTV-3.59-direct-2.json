@@ -1,0 +1,20 @@
+{
+ "answer": "I can’t determine the overheating risk for this specific address from the information available here. Citywide or neighborhood heat maps can indicate outdoor heat exposure, but they don’t show whether a particular home overheats.\n\nFor a useful building-level assessment, I’d need details such as the floor, window direction and size, external shading, insulation, and ventilation. In general, rooms with large unshaded south- or west-facing windows—especially on upper floors—are more prone to overheating during hot weather.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32817,
+  "cached_input_tokens": 31232,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 185,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "NTV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 2,
+ "seconds": 9.8
+}

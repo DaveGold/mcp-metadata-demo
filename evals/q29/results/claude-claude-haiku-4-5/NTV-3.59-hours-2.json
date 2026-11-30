@@ -1,0 +1,58 @@
+{
+ "answer": "Based on the building data for Van Beuningenstraat 1, 3039WB Rotterdam, the building profile shows:\n\n**Overheating indicator: 3.59** (limit for new dwellings: 1.2 maximum)\n\nThis indicates a significant overheating risk—the value is nearly 3 times higher than the regulatory limit. However, the exact number of hours per year of overheating is **not included** in the building profile data available through this lookup.\n\nThe overheating indicator is a unitless measure under Dutch building regulations (Bbl art. 4.149b), but the specific hour count per year would require additional thermal comfort simulations or detailed building performance analysis that isn't part of the standard building registry data.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 18,
+  "cache_creation_input_tokens": 5487,
+  "cache_read_input_tokens": 4537,
+  "output_tokens": 650,
+  "output_tokens_details": {
+   "thinking_tokens": 392
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 5487,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "not_available",
+  "iterations": [
+   {
+    "input_tokens": 8,
+    "output_tokens": 428,
+    "cache_read_input_tokens": 4537,
+    "cache_creation_input_tokens": 950,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 950
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "claude-haiku-4-5",
+ "arm": "NTV",
+ "value": "3.59",
+ "question": "hours",
+ "i": 2,
+ "seconds": 10.1
+}

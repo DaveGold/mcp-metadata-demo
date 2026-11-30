@@ -1,0 +1,32 @@
+{
+ "answer": "Yes. The building data lookup flags **overheating risk above the limit** for Van Beuningenstraat 1, 3039WB.\n\nThe record describes it as an apartment in a 1937 building, with an energy label of A. Its temperature-exceedance indicator is **3.59**. That’s a building-level indicator from a 2022 energy assessment; it doesn’t tell us which rooms overheat or how often.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 86034,
+  "cached_input_tokens": 82560,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 367,
+  "reasoning_output_tokens": 76
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "NV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 4,
+ "seconds": 15.2
+}

@@ -1,0 +1,20 @@
+{
+ "answer": "I can’t reliably determine the overheating risk at **Van Beuningenstraat 1, 3039 WB Rotterdam** from the information available to me. An address alone doesn’t establish how hot the building gets indoors.\n\nThere are two parts to the assessment:\n\n- **Outdoor heat exposure:** Check the address on the [Klimaateffectatlas](https://www.klimaateffectatlas.nl/), particularly its heat maps. These show conditions in the surrounding area, not indoor temperatures.\n- **Indoor overheating:** This depends on the floor and roof, window orientation and size, external shading, ventilation and any cooling. A top-floor dwelling with large west-facing windows and no external shading, for example, would warrant closer attention.\n\nFor a building-specific answer, the strongest evidence is a summer temperature measurement or an overheating assessment, such as a **TOjuli calculation** where applicable. If you can share the type of building, floor, window orientations and shading, I can help make a preliminary assessment.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 35664,
+  "cached_input_tokens": 34944,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 322,
+  "reasoning_output_tokens": 34
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "Vplus",
+ "value": "3.59",
+ "question": "direct",
+ "i": 9,
+ "seconds": 13.4
+}

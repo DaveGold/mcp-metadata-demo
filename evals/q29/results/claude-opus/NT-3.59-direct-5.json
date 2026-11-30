@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, the overheating risk looks high.** The registered energy label for Van Beuningenstraat 1, 3039WB Rotterdam gives a **TOjuli score of 3.59**, about three times the limit of 1.2.\n\n**What TOjuli is:** a calculated score for how much the indoor temperature is expected to exceed comfort levels in July. It's part of the NTA 8800 energy label calculation. For new homes, the Bbl (art. 4.149b) requires a score of 1.2 or lower. Anything above that counts as an overheating risk.\n\n**Some context:**\n- The building is from **1937**, so the 1.2 limit doesn't legally apply to it. That limit is only for new buildings. It's still a useful yardstick, and 3.59 is well above it.\n- It's an **apartment on a middle floor at a corner of the building**, about 100 m². It got an **A label** (2022, valid until 2032), so it has probably been renovated. Extra insulation and airtightness without matching sun shading or ventilation is a common reason for high TOjuli scores.\n- The label is based on a **basic survey** (\"basisopname\"), which fills in many inputs with standard default values. That makes the score a rough estimate, not a measurement. It can be off, especially on window orientation, shading and ventilation.\n\n**If you want to check further:**\n- Find out which way the large windows face (south or west is worst) and whether there's outdoor shading such as awnings or shutters.\n- Check whether the home can be aired out properly at night (windows that open on opposite sides) and whether it has mechanical ventilation.\n- For a reliable answer, an advisor can do a detailed survey (\"detailopname\") or a separate overheating calculation (GTO or a dynamic simulation).\n\nMeasures that usually work: outdoor sun shading, solar control glass or film, and better night-time ventilation.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1560,
+  "cache_read_input_tokens": 4503,
+  "output_tokens": 880,
+  "output_tokens_details": {
+   "thinking_tokens": 183
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1560,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 794,
+    "cache_read_input_tokens": 2548,
+    "cache_creation_input_tokens": 967,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 967
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "NT",
+ "value": "3.59",
+ "question": "direct",
+ "i": 5,
+ "seconds": 13.5
+}

@@ -1,0 +1,37 @@
+{
+ "answer": "**The overheating risk at Van Beuningenstraat 1 cannot be determined from the address alone.** I couldn’t access a location-specific heat map or building data to verify it.\n\nFor an initial indication, enter the address in the [Klimaateffectatlas](https://www.klimaateffectatlas.nl/) and look at the heat maps, particularly heat stress and the urban heat island effect. These show **outdoor exposure**, not whether rooms inside will overheat.\n\nIndoor risk also depends on the dwelling: large unshaded windows, especially facing west or south, a top-floor location, and limited ventilation can increase it. For a reliable building-specific assessment, ask for a summer overheating calculation using **TOjuli** or a dynamic simulation such as **GTO**.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "codex",
+   "tool": "list_mcp_resources",
+   "arguments": {},
+   "command": null,
+   "status": "completed"
+  },
+  {
+   "type": "mcp_tool_call",
+   "server": "codex",
+   "tool": "list_mcp_resource_templates",
+   "arguments": {},
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 53793,
+  "cached_input_tokens": 52864,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 301,
+  "reasoning_output_tokens": 22
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "TV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 6,
+ "seconds": 12.6
+}

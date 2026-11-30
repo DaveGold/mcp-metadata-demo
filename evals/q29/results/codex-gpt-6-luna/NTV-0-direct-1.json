@@ -1,0 +1,20 @@
+{
+ "answer": "**There may be a heat risk, but I can’t confirm overheating risk for this specific building from the address alone.** Rotterdam can experience urban heat, and indoor temperatures depend heavily on the home’s floor, window orientation, shading, insulation, ventilation and whether it has a green or cool outlook.\n\nFor a useful first check, look up the address in the **Klimaateffectatlas** or Rotterdam’s heat-stress maps. Those show outdoor heat exposure; they don’t predict the temperature inside a particular home. If you share details such as the floor, which way the main windows face, and whether there’s external shading, I can help assess the indoor risk more specifically.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 30464,
+  "cached_input_tokens": 28928,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 390,
+  "reasoning_output_tokens": 169
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "NTV",
+ "value": "0",
+ "question": "direct",
+ "i": 1,
+ "seconds": 12.8
+}

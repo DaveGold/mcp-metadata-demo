@@ -1,0 +1,37 @@
+{
+ "answer": "**Overheating is possible, but I can’t confirm the risk for Van Beuningenstraat 1, 3039 WB Rotterdam from the address alone.** I couldn’t access property details or local heat maps in this session.\n\nIndoor overheating risk is higher if the home has:\n\n- A top-floor position or rooms directly under the roof.\n- Large south- or west-facing windows without external shading.\n- Limited opportunities for ventilation at night.\n- Little surrounding shade or greenery.\n\nFor an initial location check, search the address on the [Klimaateffectatlas](https://www.klimaateffectatlas.nl/) and inspect the heat maps. These indicate outdoor heat exposure; they don’t establish how hot the home gets indoors.\n\n**Which floor is the home on, and which direction do its main windows face?** With those details—and whether there is external shading or cooling—I can give a more useful preliminary assessment.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "codex",
+   "tool": "list_mcp_resources",
+   "arguments": {},
+   "command": null,
+   "status": "completed"
+  },
+  {
+   "type": "mcp_tool_call",
+   "server": "codex",
+   "tool": "list_mcp_resource_templates",
+   "arguments": {},
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 47797,
+  "cached_input_tokens": 31360,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 306,
+  "reasoning_output_tokens": 16
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-astra",
+ "arm": "T",
+ "value": "3.59",
+ "question": "direct",
+ "i": 2,
+ "seconds": 17.4
+}

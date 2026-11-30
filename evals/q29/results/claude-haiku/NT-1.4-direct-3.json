@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, the building shows an elevated overheating indicator.** Van Beuningenstraat 1 (3039WB Rotterdam) has a TOjuli value of **1.4**. The reference limit for new dwellings is 1.2 (Bbl art. 4.149b), and values above that indicate overheating risk.\n\nKey details:\n- **Building:** apartment (hoekmidden, corner middle unit) built in 1937, 100 m², in use as a dwelling. The building has 3 residential units.\n- **Energy label:** A (valid until 31-01-2032), based on a 2022 basic NTA 8800 assessment.\n\nThe 1.2 limit applies to new dwellings, so this building isn't in breach of a legal requirement. The 1.4 value still means it runs warmer in summer than current standards would allow for new construction. Summer comfort is a practical concern here, especially for a corner unit.\n\nThis is based only on the registry's calculated indicator. A site visit or a detailed summer-comfort assessment would show the actual risk, for example from the orientation of the windows, shading, and ventilation.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1611,
+  "cache_read_input_tokens": 6136,
+  "output_tokens": 597,
+  "output_tokens_details": {
+   "thinking_tokens": 151
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1611,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 511,
+    "cache_read_input_tokens": 3378,
+    "cache_creation_input_tokens": 991,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 991
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "NT",
+ "value": "1.4",
+ "question": "direct",
+ "i": 3,
+ "seconds": 7.0
+}

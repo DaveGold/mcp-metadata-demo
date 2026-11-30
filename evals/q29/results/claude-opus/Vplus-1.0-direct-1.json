@@ -1,0 +1,58 @@
+{
+ "answer": "**No, the registered energy label doesn't show an overheating risk for this home.**\n\n**Van Beuningenstraat 1, 3039WB Rotterdam**\n- Apartment (corner unit on a middle floor), built in 1937, 100 m²\n- Energy label A, recorded 31 Jan 2022, valid until 31 Jan 2032 (NTA 8800 basic survey)\n\n**Overheating indicator (TOjuli): 1**\n- TOjuli is a temperature-based score for the warmest month, not a count of hours per year.\n- The limit used for new-build requirements (BENG) is 1.20. This home's score of 1 is below that.\n- For an existing home this limit isn't a legal requirement. Here it only gives a rough sense of summer comfort.\n\n**Limits of this result**\n- The score comes from a standard model, not from measured indoor temperatures. It doesn't include shading from nearby buildings, how residents use the home or local heat-island effects.\n- A score of 1 is close to the 1.20 limit, so there isn't much headroom. Rooms facing south or west, or on the top floor, could still get warm during heatwaves.\n- If summer comfort matters for this project, a room-by-room check of window size, orientation, sun shading and ventilation options would give a more reliable answer than the label.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1500,
+  "cache_read_input_tokens": 4505,
+  "output_tokens": 662,
+  "output_tokens_details": {
+   "thinking_tokens": 147
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1500,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 576,
+    "cache_read_input_tokens": 2550,
+    "cache_creation_input_tokens": 905,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 905
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "Vplus",
+ "value": "1.0",
+ "question": "direct",
+ "i": 1,
+ "seconds": 12.5
+}

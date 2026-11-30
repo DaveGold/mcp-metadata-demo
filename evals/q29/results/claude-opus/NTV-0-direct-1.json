@@ -1,0 +1,58 @@
+{
+ "answer": "**I can't say from this data whether there's an overheating risk.** The lookup tool reports \"no risk\", but I don't think the data supports that conclusion.\n\n**What the record shows**\n- **Building:** an apartment built in 1937. It's a middle-corner unit (\"hoekmidden\"), about 100 m², in a building with 3 units.\n- **Energy label:** A, recorded on 31-01-2022 and valid until 31-01-2032. It was a basic assessment (\"basisopname\") under the NTA 8800 method.\n- **Overheating indicator (TOjuli):** 0.\n\n**Why the \"no risk\" result isn't reliable**\n1. **A TOjuli of exactly 0 most likely means it was never calculated.** A real calculation almost never gives exactly 0, especially for a corner unit with some exposure to the sun. Basic assessments of existing homes usually leave this value at 0 by default. So 0 is a placeholder, not a measurement.\n2. **The 1.2 limit only applies to new homes** (Bbl art. 4.149b). Comparing a 1937 building against it doesn't tell you much.\n\n**What would give a real answer**\n- Which way the glazed walls face, how much glass there is, and whether there's any shading.\n- Whether it's a top-floor unit. It's listed as a middle unit, which suggests it isn't.\n- How well the roof and walls are insulated. The heat demand of about 99 kWh/m² per year suggests only moderate insulation.\n- Whether there's effective ventilation for cooling, especially cross-ventilation or night ventilation.\n- For a proper figure, an NTA 8800 detailed assessment or a dynamic temperature simulation (e.g. GTO).\n\nIf you're looking at this for a renovation, keep in mind that adding insulation and making the building more airtight can make summer overheating worse unless shading and ventilation are dealt with too.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1582,
+  "cache_read_input_tokens": 4511,
+  "output_tokens": 962,
+  "output_tokens_details": {
+   "thinking_tokens": 254
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1582,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 876,
+    "cache_read_input_tokens": 2556,
+    "cache_creation_input_tokens": 981,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 981
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "NTV",
+ "value": "0",
+ "question": "direct",
+ "i": 1,
+ "seconds": 14.1
+}

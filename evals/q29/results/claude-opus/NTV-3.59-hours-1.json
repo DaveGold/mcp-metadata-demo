@@ -1,0 +1,58 @@
+{
+ "answer": "I can't give you a number of hours. The data for this address doesn't contain an hours-per-year figure. What it has is a **TOjuli overheating indicator of 3.59**, and that number has no unit. It isn't a count of hours.\n\n**What the indicator means**\n- TOjuli comes from the NTA 8800 energy label calculation. It estimates how much the indoor temperature goes above the comfort limit in July, based on a standard model of the building.\n- The legal limit for new homes (Bbl art. 4.149b) is **1.2**. At **3.59**, this home is about three times over that limit, so it **has an overheating risk**.\n- The 1.2 limit only formally applies to new homes. This building is from 1937, so the score points to a comfort risk rather than a rule being broken.\n\n**Building details**\n- Corner apartment in the middle of the building (\"hoekmidden\"), about 100 m², built in 1937\n- Energy label A, recorded 31 January 2022 as a basic survey (\"basisopname\") by Man Bouw en Advies B.V. It's valid until 2032.\n\nTo get actual hours above a set temperature (for example, hours over 25 °C), you'd need a dynamic building simulation such as a GTO calculation (a standard method that counts weighted hours above a comfort limit) or a TO2-type assessment. You could also measure indoor temperatures over a summer. The energy label data can't give you that number.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1584,
+  "cache_read_input_tokens": 4515,
+  "output_tokens": 587,
+  "output_tokens_details": {
+   "thinking_tokens": 39
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1584,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 501,
+    "cache_read_input_tokens": 2558,
+    "cache_creation_input_tokens": 983,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 983
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "NTV",
+ "value": "3.59",
+ "question": "hours",
+ "i": 1,
+ "seconds": 12.5
+}

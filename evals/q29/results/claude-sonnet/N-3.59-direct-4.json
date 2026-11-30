@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, the data points to a clear overheating risk.** The energy label registration gives a temperature overshoot indicator (TO<sub>juli</sub>) of **3.59** for this address.\n\n**How to read that number**\n- Under the Dutch building code (Bbl), new homes must score **≤ 1.2**. This is the usual benchmark for acceptable summer comfort.\n- 3.59 is roughly three times that limit. Bedrooms and living areas will probably get uncomfortably warm in hot spells.\n- The value is a unitless calculated indicator from NTA 8800. It is not a measured temperature.\n\n**Relevant property details**\n- It is a 1937 apartment of about 92 m² usable area, in a corner-middle position (*hoekmidden*) in a building with 3 units.\n- Its compactness is 0.98.\n- The label was recorded on 31 Jan 2022 and is valid until 2032.\n\n**Caveats**\n- This is a basic survey (*basisopname*) from 2022. It may rely on default assumptions for glazing, shading and ventilation. Any renovations since then are not reflected.\n- The record doesn't say which facades have the most glazing or which way they face. Large south- or west-facing windows without external shading are a common cause of a score like this.\n- The label is A, but that rating reflects energy use, not summer comfort. The label tells you little about overheating.\n\n**Practical measures to check or consider**\n1. External solar shading, such as screens, awnings or shutters on sun-facing windows. This is usually the most effective option.\n2. Solar-control glazing or reflective window film.\n3. Night ventilation, ideally with cross-ventilation through openable windows on opposite sides.\n4. Mechanical ventilation with a summer bypass, if the home has balanced ventilation.\n5. If you're advising on heat pumps, consider whether passive or active cooling should be part of the design.\n\nFor a firmer answer, I'd suggest a site visit or a dedicated TO<sub>juli</sub> calculation. It should record the window orientations and sizes, existing shading, and the current ventilation setup.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1488,
+  "cache_read_input_tokens": 4517,
+  "output_tokens": 908,
+  "output_tokens_details": {
+   "thinking_tokens": 131
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1488,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 822,
+    "cache_read_input_tokens": 2562,
+    "cache_creation_input_tokens": 881,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 881
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "sonnet",
+ "arm": "N",
+ "value": "3.59",
+ "question": "direct",
+ "i": 4,
+ "seconds": 12.5
+}

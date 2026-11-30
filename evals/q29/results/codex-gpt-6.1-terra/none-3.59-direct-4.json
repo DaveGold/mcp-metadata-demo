@@ -1,0 +1,20 @@
+{
+ "answer": "**There may be an overheating risk, but I can’t verify a location-specific rating for Van Beuningenstraat 1 from the information available to me.** An urban location can experience elevated outdoor temperatures during heatwaves, but that alone does not establish whether this building overheats indoors.\n\nThe building’s risk depends especially on its top-floor and roof exposure, window orientation, external shading, ventilation and ability to cool down overnight. Occupants’ age and health also affect the consequences of high indoor temperatures.\n\nFor a location-specific indication, search the address in the [Dutch Climate Impact Atlas](https://www.klimaateffectatlas.nl/en/) and check its heat maps. Those maps describe outdoor exposure; an indoor assessment would require building details or temperature measurements during a warm period.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 35661,
+  "cached_input_tokens": 34944,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 264,
+  "reasoning_output_tokens": 28
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "none",
+ "value": "3.59",
+ "question": "direct",
+ "i": 4,
+ "seconds": 13.0
+}

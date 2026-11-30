@@ -1,0 +1,20 @@
+{
+ "answer": "I can’t determine the overheating risk for Van Beuningenstraat 1 reliably from the address alone. I don’t have access to a current heat-risk map or building information to check it.\n\nRotterdam’s urban setting can increase heat exposure, particularly during warm nights, but the indoor risk also depends on factors such as the floor level, sun-facing windows, external shading and ventilation.\n\nFor an initial location check, look up the address in the [Klimaateffectatlas](https://www.klimaateffectatlas.nl/) and examine its heat and warm-night maps. To assess the building itself, the most useful next step is an overheating assessment using its orientation, glazing, shading and ventilation details.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 31690,
+  "cached_input_tokens": 25088,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 245,
+  "reasoning_output_tokens": 23
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "TV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 8,
+ "seconds": 11.9
+}

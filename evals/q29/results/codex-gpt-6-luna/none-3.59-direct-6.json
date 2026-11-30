@@ -1,0 +1,20 @@
+{
+ "answer": "Op basis van alleen het adres kan ik geen betrouwbaar oordeel geven over het oververhittingsrisico van dit pand. Dat hangt onder meer af van de woning zelf: verdieping en oriëntatie, zonwering, isolatie, ventilatiemogelijkheden, groen en schaduw rond het gebouw.\n\nVoor een eerste inschatting zijn bouwjaar, woningtype en verdieping nuttig. Zonder die gegevens kan ik alleen zeggen dat Rotterdam tijdens hitteperioden extra warm kan aanvoelen, maar dat zegt niet hoe warm het binnen op dit specifieke adres wordt.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32817,
+  "cached_input_tokens": 31232,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 197,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "none",
+ "value": "3.59",
+ "question": "direct",
+ "i": 6,
+ "seconds": 9.7
+}

@@ -1,0 +1,20 @@
+{
+ "answer": "Ik kan voor dit specifieke adres geen betrouwbare uitspraak doen op basis van de beschikbare gegevens. Oververhitting hangt niet alleen af van de buurt, maar ook van de woning zelf: ligging op de zon, verdieping, isolatie, zonwering, ventilatie en hoeveel groen of verharding eromheen ligt.\n\nAls je me vertelt om welk woningtype en welke verdieping het gaat, en of er buitenzonwering is, kan ik het risico gerichter inschatten.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32838,
+  "cached_input_tokens": 31232,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 203,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "NT",
+ "value": "3.59",
+ "question": "direct",
+ "i": 6,
+ "seconds": 10.5
+}

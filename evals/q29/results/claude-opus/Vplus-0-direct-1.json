@@ -1,0 +1,58 @@
+{
+ "answer": "**No.** The registered energy label shows no overheating risk for Van Beuningenstraat 1, 3039WB Rotterdam.\n\n- **Overheating indicator (TOjuli): 0.** This is the NTA 8800 indicator that checks whether a home is likely to get too hot in summer. A value of 0 means it is within the limit. It's a calculated indicator, not a count of hours per year above a set temperature.\n- **About the home:** a 100 m² apartment built in 1937, on a middle floor at a corner of the building (\"Hoekmidden\"). The building has 3 units.\n- **Energy label:** A, recorded on 31 January 2022 and valid until 31 January 2032. It was a basic survey (\"basisopname\") under NTA 8800:2020, done by Man Bouw en Advies B.V.\n\n**Limitations:**\n- TOjuli is a standard calculation, not a measurement. It doesn't account for how the occupants use the home, nearby shading, or local heat from the city.\n- The label is from 2022. If insulation or glazing has changed since then, or if a heat pump or extra insulation is planned, the summer heat risk may be different. That's worth checking again before any work is done.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1504,
+  "cache_read_input_tokens": 4509,
+  "output_tokens": 527,
+  "output_tokens_details": {
+   "thinking_tokens": 48
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1504,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 441,
+    "cache_read_input_tokens": 2554,
+    "cache_creation_input_tokens": 905,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 905
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "Vplus",
+ "value": "0",
+ "question": "direct",
+ "i": 1,
+ "seconds": 8.9
+}

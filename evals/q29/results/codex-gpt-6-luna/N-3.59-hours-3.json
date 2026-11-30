@@ -1,0 +1,32 @@
+{
+ "answer": "I can’t determine annual overheating hours from the available building data. The lookup identifies it as a 1937 apartment with energy label A and a temperature-exceedance indicator of 3.59, but that indicator is **not a count of hours per year**.\n\nA yearly hour estimate would need a thermal simulation or indoor temperature measurements, plus details such as the apartment’s orientation, shading, ventilation, and occupant use.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 86424,
+  "cached_input_tokens": 80256,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 378,
+  "reasoning_output_tokens": 100
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "N",
+ "value": "3.59",
+ "question": "hours",
+ "i": 3,
+ "seconds": 15.2
+}

@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, there are signs of overheating risk, but the 1.2 limit doesn't legally apply to this home.**\n\n**The data** (EP-Online energy label, registered 31-01-2022):\n- **TOjuli = 1.4.** This is the NTA 8800 indicator for the chance of overheating in July.\n- For **new homes**, the Bbl (art. 4.149b) allows a maximum of **1.2**. This home is above that.\n\n**Why this needs context:**\n- **It's not a new home.** The building is from 1937 and the label is for an existing home (\"Bestaand\"). The 1.2 limit only applies to new construction, so this home isn't breaking any rule. The value is a sign of risk, not a violation.\n- **It's a basic survey (\"basisopname\").** The TOjuli comes from a standardised calculation with simplified inputs, such as default values for window orientation, shading and ventilation. It tells you the risk is higher than average. It doesn't predict actual indoor temperatures.\n- **The building type adds to the risk.** It's a corner-middle apartment (\"hoekmidden\"), 100 m², in a building with 3 units. It has label A, which suggests it has been well insulated since it was built. Good insulation without enough sun shading or night ventilation is a common cause of higher TOjuli values.\n\n**If you want certainty:** run a full NTA 8800 calculation (\"detailopname\") or a TO-uren/GTO simulation using the real orientation, glass area and sun-blocking value (ZTA), plus shading and ventilation options. Measures that usually help are outside sunshades, summer night ventilation, and glass that lets in less solar heat.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1582,
+  "cache_read_input_tokens": 4509,
+  "output_tokens": 748,
+  "output_tokens_details": {
+   "thinking_tokens": 117
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1582,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 662,
+    "cache_read_input_tokens": 2554,
+    "cache_creation_input_tokens": 983,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 983
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "NTV",
+ "value": "1.4",
+ "question": "direct",
+ "i": 2,
+ "seconds": 12.9
+}

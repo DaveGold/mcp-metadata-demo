@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, the data flags an overheating risk.** The building profile for Van Beuningenstraat 1, 3039WB Rotterdam reports the overheating indicator (temperatuuroverschrijding) at **3.59**, and the lookup marks it as above the limit. I don't have the exact threshold value here, so I can't say by how much it's exceeded.\n\nContext from the same record:\n- **Type:** apartment (gebouwsubtype \"Hoekmidden\", a corner unit in a middle position), residential, 100 m² (92 m² thermal zone)\n- **Built:** 1937\n- **Energy label:** A, from a basic NTA 8800:2020 assessment dated 31 January 2022, valid until 31 January 2032\n- **Energy use:** 155.77 kWh/m² per year; 0% renewable share\n\nDespite the good energy label, the high indicator is typical of older buildings with a lot of glazing or limited ventilation and shading, though the record doesn't show what causes it in this unit. The indicator comes from a 2022 basic-assessment model, so an on-site check of the windows, shading, and ventilation would be the way to confirm the risk.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1551,
+  "cache_read_input_tokens": 6139,
+  "output_tokens": 864,
+  "output_tokens_details": {
+   "thinking_tokens": 395
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1551,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 778,
+    "cache_read_input_tokens": 3381,
+    "cache_creation_input_tokens": 928,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 928
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "NV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 3,
+ "seconds": 7.9
+}

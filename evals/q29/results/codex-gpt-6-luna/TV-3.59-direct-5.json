@@ -1,0 +1,32 @@
+{
+ "answer": "Ja. De gebouwdata wijzen op een risico op oververhitting: de **TOjuli-score is 3,59**, ruim boven de grens van **1,2** die in de tool als referentie voor nieuwe woningen wordt gehanteerd.\n\nHet gaat om een appartement uit 1937 met energielabel A. De berekening is gebaseerd op een energieopname uit januari 2022. De score is een modelindicator; hij zegt niet hoeveel warmer het in de woning daadwerkelijk wordt.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 72300,
+  "cached_input_tokens": 51200,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 281,
+  "reasoning_output_tokens": 20
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "TV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 5,
+ "seconds": 13.3
+}

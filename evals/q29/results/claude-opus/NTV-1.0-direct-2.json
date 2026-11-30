@@ -1,0 +1,58 @@
+{
+ "answer": "**Probably not, but the evidence is weak.** The registered TOjuli value is **1.00**, which is below the 1.2 limit. That limit only legally applies to new homes, though, and the value itself may not be meaningful.\n\n**Building details**\n- Corner apartment (\"hoekmidden\"), 100 m², built in 1937, one of 3 units in the building\n- Energy label A, recorded on 31 Jan 2022 by Man Bouw en Advies B.V. and valid until 31 Jan 2032\n- Calculated with NTA 8800:2020 using the standard assessment for homes (\"basisopname woningbouw\")\n\n**Caveats**\n1. **The limit isn't a legal requirement here.** The 1.2 limit (Bbl art. 4.149b) is for new homes. For a 1937 building, the value is only a guide.\n2. **The value may be a default.** A result of exactly 1.00 from a standard assessment often comes from default inputs rather than a full summer calculation. It doesn't tell you much about the actual orientation, glass area, shading or ventilation.\n3. **The label data looks a bit inconsistent.** It shows label A, but also a fairly high heat demand (99 kWh/m²), 0% renewable energy and 156 kWh/m² of fossil primary energy. That's unusual for an A. It could reflect a heat pump or district heating setup, but it's worth checking the label report itself.\n\nFor a reliable answer, for example before adding insulation, which can make summer heat worse, check the actual situation on site. The main things to look at are south- or west-facing glass, outdoor sun shading, whether the home can be cross-ventilated, and whether there's a top-floor or roof exposure. As a middle-floor flat, it's less exposed than a top-floor one.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1582,
+  "cache_read_input_tokens": 4511,
+  "output_tokens": 852,
+  "output_tokens_details": {
+   "thinking_tokens": 182
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1582,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 766,
+    "cache_read_input_tokens": 2556,
+    "cache_creation_input_tokens": 981,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 981
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "NTV",
+ "value": "1.0",
+ "question": "direct",
+ "i": 2,
+ "seconds": 13.1
+}

@@ -1,0 +1,14 @@
+{
+ "family": "live",
+ "model": "thin-haiku",
+ "arm": "live-thin",
+ "value": "3.59",
+ "question": "direct",
+ "i": 5,
+ "answer": "I couldn't check local weather data because the weather lookup was not permitted in this session. The answer below rests only on the building record.\n\n**Van Beuningenstraat 1-01, 3039WB Rotterdam** (apartment, woonfunctie, built 1937, 100 m², corner middle unit, energy label A, valid until 2032)\n\nThe record has one overheating-related field: **temperatuuroverschrijding = 3.59**. This is the NTA 8800 overheating indicator from the energy calculation. The record doesn't give its unit, and I can't confirm the legal limit from here, so I can't say for certain whether 3.59 passes or fails.\n\nWhat the record suggests:\n\n- **Overheating is a plausible concern.** Old, well-insulated apartments with large glazing can overheat in summer, and the record doesn't show an obvious mitigating feature such as shading or ventilation.\n- **The energy label is A, but that is not evidence against overheating.** The label covers heating and energy demand, not summer comfort.\n- **The figure is worth checking against the requirement.** Look at the full NTA 8800 or EPC report for the unit and the threshold. The building also has three verblijfsobjecten, and this profile was matched to one of them (VBO 0599010000241388), so the report may differ for other units.\n\nTo make this firmer, I'd need the weather data for Rotterdam summers (cooling degree days and recent heatwaves such as 2018 and 2025). I can run that check if you grant the weather tool permission.",
+ "calls": [
+  {
+   "name": "get_building_profile"
+  }
+ ]
+}

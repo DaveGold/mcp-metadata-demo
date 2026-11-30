@@ -1,0 +1,58 @@
+{
+ "answer": "**I can't give you that number from this data. The data for this address doesn't include hours of overheating.** What it does have is the overheating indicator from the energy label, the **TOjuli** (temperatuuroverschrijding), which is **3.59**. It has no unit, so it isn't a count of hours.\n\n**What 3.59 means:**\n- The NTA 8800 energy-label method calculates TOjuli. It estimates how far indoor temperatures go above a comfort limit during a typical July. It does not cover a whole year or count hours.\n- New-build homes must stay at or below **1.20** under BENG. This flat scores about three times that, so it has a **high risk of overheating** in summer. That's common for a 1937 building with better insulation but no cooling or external shading.\n- An assessor visited for the label on 2022-01-31, but they used the simplified method (basisopname). Read the number as a rough risk signal, not a measurement.\n\n**Other details for Van Beuningenstraat 1, Rotterdam:** a 100 m² corner-middle flat (\"hoekmidden\"), built in 1937, energy label A (valid until 2032), with a heat demand of 99 kWh/m²·yr.\n\n**To get actual hours per year,** you'd need a dynamic thermal simulation, such as a TO2 or GTO calculation. These count the hours above 25 °C or 28 °C, or the weighted overheating hours (GTO, with a usual limit of 450 h). That requires modelling the building's orientation, glazing, shading and ventilation.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1482,
+  "cache_read_input_tokens": 4515,
+  "output_tokens": 734,
+  "output_tokens_details": {
+   "thinking_tokens": 147
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1482,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 648,
+    "cache_read_input_tokens": 2558,
+    "cache_creation_input_tokens": 881,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 881
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "N",
+ "value": "3.59",
+ "question": "hours",
+ "i": 2,
+ "seconds": 13.1
+}

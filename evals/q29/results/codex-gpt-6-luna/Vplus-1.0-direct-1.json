@@ -1,0 +1,32 @@
+{
+ "answer": "Volgens de beschikbare energielabelgegevens is er **geen berekend risico op oververhitting** voor Van Beuningenstraat 1, 3039WB in Rotterdam; de indicator valt binnen de grens.\n\nDit is gebaseerd op de energieopname uit 2022 (energielabel A) en is geen garantie dat de woning tijdens een hittegolf koel blijft. De werkelijke binnentemperatuur hangt ook af van bijvoorbeeld zoninval, ventilatie en schaduw.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 50886,
+  "cached_input_tokens": 48512,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 230,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "Vplus",
+ "value": "1.0",
+ "question": "direct",
+ "i": 1,
+ "seconds": 11.0
+}

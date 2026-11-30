@@ -1,0 +1,58 @@
+{
+ "answer": "**No, the energy label shows no overheating risk for Van Beuningenstraat 1.**\n\nThe EP-Online energy label lists **temperatuuroverschrijding (TOjuli) = 0**. TOjuli is the NTA 8800 overheating indicator. It's a calculated number with no unit, not a count of hours above a temperature. The limit for homes is 1.20, so a score of 0 is well within it.\n\n**About the property:**\n- Apartment (hoekmidden, a middle-floor corner unit), 100 m², built in 1937, in a building with 3 units\n- Energy label **A**, recorded 31 Jan 2022 and valid until 31 Jan 2032\n- Heat demand: 99 kWh/m²·yr\n- No renewable energy share\n\n**Limits of this result:**\n- It's a *basisopname*, a standard assessment that uses default values. TOjuli is calculated from the building's design, so it doesn't reflect how hot the rooms actually get, how they face the sun, or how the occupants behave.\n- A TOjuli of exactly 0 often means the calculation counted some cooling or a low-risk setup, but the record doesn't show which.\n- If overheating matters for a decision like adding insulation or a heat pump, look at the actual conditions: top-floor exposure, large south- or west-facing windows, and whether there's sun shading or the home can be ventilated through.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1506,
+  "cache_read_input_tokens": 4511,
+  "output_tokens": 646,
+  "output_tokens_details": {
+   "thinking_tokens": 103
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1506,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 560,
+    "cache_read_input_tokens": 2556,
+    "cache_creation_input_tokens": 905,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 905
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "Vplus",
+ "value": "0",
+ "question": "direct",
+ "i": 3,
+ "seconds": 10.3
+}

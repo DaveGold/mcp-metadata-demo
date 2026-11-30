@@ -1,0 +1,58 @@
+{
+ "answer": "**The data can't tell you.** The record lists the overheating indicator (TOjuli) as **0**, but that almost certainly means it was never calculated, not that there's no risk.\n\n**Why the 0 isn't reliable:**\n- **It's a basic survey of an existing home.** The label is a *Basisopname* under NTA 8800 (existing building, recorded 31 Jan 2022). As far as I know, TOjuli is only required for new dwellings, and a basic survey of an older home usually doesn't produce one. When it's missing, it tends to be stored as 0.\n- **A real result is almost never exactly 0.** It would mean no expected heat build-up in July at all. That's very unlikely for a 1937 apartment whose energy profile is A-label but not outstanding.\n- **The limit doesn't apply here anyway.** The 1.2 maximum (Bbl art. 4.149b) is for new homes only. This one was built in 1937.\n\n**Building details that matter for overheating:**\n- 1937 apartment, mid-floor corner unit, 100 m² (92 m² in the energy calculation), 3 units in the building\n- Energy label A (valid until 2032-01-31), heat demand 99 kWh/m² per year, no renewable energy\n- The record has nothing on which way the windows face, sun shading, ventilation or cooling. Those are what mostly decide overheating.\n\n**What I'd consider:**\n- **Things that raise the risk:** a corner unit with windows on two sides, any south- or west-facing glass, and possibly the retrofit that got a 1937 building to label A. Extra insulation and airtightness keep heat in during summer too.\n- **Things that lower it:** heavy pre-war brick and concrete hold heat and smooth out temperature swings. Being on a middle floor means it isn't directly under a hot roof.\n\n**To get a real answer:** you'd need a TOjuli calculation from a detailed survey (*detailopname*) or an NTA 8800 run with actual window orientations and shading. A dynamic temperature simulation would be even better. You could also ask the certifier (Man Bouw en Advies B.V.) whether TOjuli was actually worked out for the 2022 label.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1563,
+  "cache_read_input_tokens": 4508,
+  "output_tokens": 994,
+  "output_tokens_details": {
+   "thinking_tokens": 185
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1563,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 908,
+    "cache_read_input_tokens": 2553,
+    "cache_creation_input_tokens": 965,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 965
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "NT",
+ "value": "0",
+ "question": "direct",
+ "i": 1,
+ "seconds": 15.3
+}

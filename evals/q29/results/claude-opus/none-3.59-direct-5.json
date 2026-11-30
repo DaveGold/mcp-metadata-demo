@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, there's a moderate-to-elevated risk.** The energy label calculation gives this apartment a TOjuli of **3.59**, about three times the 1.20 limit that applies to new-build homes.\n\n**What the number means**\n- TOjuli (temperatuuroverschrijding) is the NTA 8800 indicator for how likely a home is to get too hot in summer. It's calculated, not measured.\n- For new homes, BENG requires a TOjuli of 1.20 or less, unless the home has active cooling. That limit doesn't legally apply to a 1937 building, but it's the usual reference point. 3.59 is well above it.\n\n**Building details**\n| | |\n|---|---|\n| Type | Apartment, corner-middle unit (*hoekmidden*), 1 of 3 units in the building |\n| Built | 1937 |\n| Floor area | 100 m² (92 m² thermal zone) |\n| Energy label | A, recorded 31 January 2022, valid until 31 January 2032 |\n| Heat demand | 99.1 kWh/m²·yr |\n| Renewable share | 0% |\n\n**Likely reasons**\n- The A label means the home has probably been insulated and made more airtight since 1937. That keeps heat in during summer too, especially if there's no good solar shading or way to vent heat.\n- As a corner unit, it has more outside wall and probably windows facing more than one direction, so more sun gets in.\n- The data doesn't say whether the home has cooling, sun shading, or what direction the windows face. Those details decide whether 3.59 is a problem in practice.\n\n**Caveats**\n- The label was made with a *basisopname*, a standard survey that uses default values for things like shading and ventilation. The real risk could be higher or lower.\n- For a firm answer, a site visit should check window orientation and glass type, outside shading, ventilation options (whether cross-ventilation or night cooling is possible), and whether there's any cooling, such as a heat pump that can cool.\n\n**Things that usually lower TOjuli:** outside sun shading on south- and west-facing windows, sun-blocking glass, better night ventilation, or cooling through a heat pump.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1468,
+  "cache_read_input_tokens": 4508,
+  "output_tokens": 910,
+  "output_tokens_details": {
+   "thinking_tokens": 112
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1468,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 824,
+    "cache_read_input_tokens": 2553,
+    "cache_creation_input_tokens": 870,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 870
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "none",
+ "value": "3.59",
+ "question": "direct",
+ "i": 5,
+ "seconds": 14.2
+}

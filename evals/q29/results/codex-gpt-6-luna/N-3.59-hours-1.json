@@ -1,0 +1,20 @@
+{
+ "answer": "I can’t determine the indoor overheating hours from the address alone. They depend on the dwelling’s insulation, windows, shading, ventilation, floor, and the temperature threshold used.\n\nIf you mean a building overheating assessment, share the dwelling details or an energy/overheating report and I can help interpret it. If you mean outdoor heat exposure near the address, tell me the heat threshold you have in mind.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32885,
+  "cached_input_tokens": 30464,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 403,
+  "reasoning_output_tokens": 216
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "N",
+ "value": "3.59",
+ "question": "hours",
+ "i": 1,
+ "seconds": 13.5
+}

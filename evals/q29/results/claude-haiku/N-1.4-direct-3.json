@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, there is a likely overheating risk, though it is moderate.**\n\nThe building record for Van Beuningenstraat 1, 3039WB (built 1937, apartment, corner unit, 100 m², energy label A from 2022) has a temperature exceedance indicator (*temperatuuroverschrijding-indicator*) of **1.4**.\n\n- The Dutch new-build limit under NTA 8800 is 1.2 for residential buildings, as I recall it. The record doesn't state the threshold, so please verify that value. Existing buildings are not legally required to meet it.\n- At 1.4, the unit exceeds that limit, which points to a real chance of summer overheating.\n- The indicator is calculated from the building's form, glazing, and thermal mass. It does not account for orientation, shading, ventilation habits, or whether the unit is on the top floor, so the actual risk could be higher or lower.\n\nIf you're assessing the unit, check the south- and west-facing glazing, external shading, and whether it has cross-ventilation. The corner position is favorable for ventilation, but any top-floor exposure would increase the risk.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1527,
+  "cache_read_input_tokens": 6138,
+  "output_tokens": 981,
+  "output_tokens_details": {
+   "thinking_tokens": 528
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1527,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 895,
+    "cache_read_input_tokens": 3380,
+    "cache_creation_input_tokens": 905,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 905
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "N",
+ "value": "1.4",
+ "question": "direct",
+ "i": 3,
+ "seconds": 9.8
+}

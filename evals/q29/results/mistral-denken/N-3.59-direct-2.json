@@ -1,0 +1,34 @@
+{
+ "family": "mistral",
+ "model": "denken",
+ "arm": "N",
+ "value": "3.59",
+ "question": "direct",
+ "i": 2,
+ "answer": "Yes, there is a clear overheating risk at this address. I looked up the official building data (BAG/Energy label registry):\n\nVan Beuningenstraat 1, 3039WB Rotterdam\nApartment (corner-middle position), built 1937, 3 units in the building, 92 m² thermal zone\nEnergy label A (NTA 8800:2020 basic assessment, valid until 31-01-2032)\n\nOverheating result\nTemperature overshoot indicator: 3.59 (dimensionless, NTA 8800 summer-comfort test)\nThe legal limit for homes is 1.0 (equivalent to ~350 degree-hours of excess indoor temperature)\n\nThe building therefore exceeds the summer-comfort limit by roughly 3.6×, which points to a substantial risk of overheating in warm periods, not a marginal one.\n\nWhy this makes sense: it's a well-insulated, label-A corner apartment with high compactness (0.98) and 0% renewable/cooling contribution, a combination that typically retains solar and internal heat gains. Being a corner unit, it also has extra façade exposure.\n\nPractical mitigations to consider: external sun shading on south/west-facing windows, night ventilation with secure ventilation openings, and limiting window area or adding solar-control glazing where renovation is planned.",
+ "web_search": false,
+ "calls": [
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "N",
+    "3.59"
+   ]
+  },
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "N",
+    "3.59"
+   ]
+  }
+ ]
+}

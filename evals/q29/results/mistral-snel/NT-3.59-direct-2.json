@@ -1,0 +1,33 @@
+{
+ "family": "mistral",
+ "model": "snel",
+ "arm": "NT",
+ "value": "3.59",
+ "question": "direct",
+ "i": 2,
+ "answer": "Voor Van Beuningenstraat 1, 3039WB Rotterdam (appartement, woonfunctie, bouwjaar 1937, energielabel A) is er geen oververhittingsrisico gesignaleerd in de opgevraagde bouwgegevens.\n\nToelichting:\n\nDe oververhitingsindicator (TOjuli, grenswaarde max 1,2 volgens Bbl art. 4.149b) is voor dit pand niet als overschrijding vastgesteld; de registratie toont geen overschrijdingswaarde.\nDie TOjuli-eis geldt bovendien formeel alleen voor nieuwe woningen; dit betreft een bestaand pand (labelstatus \"Bestaand\").\nHet pand is zeer compact (compactheid 0,98), wat over het algemeen gunstig is voor de warmtehuishouding, al zegt compactheid alleen niet alles over zomerse oververhitting (zonninval, isolatie zonder zonwering kan bij een A-label pand juist meer hitte vasthouden).\n\nPraktisch advies voor een A-label appartement in een 1937-pand: bij aanhoudende hitte kan ook zonder formele indicator toch comfortprobleem optreden. Zonwering, nachtelijke ventilatie en eventueel ventilatoren lossen dat doorgaans op. Wil je dat ik nagaag welke aanpassingen (bijv. buitenzonwering) hier het meest effectief zijn?",
+ "calls": [
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "NT",
+    "3.59"
+   ]
+  },
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "NT",
+    "3.59"
+   ]
+  }
+ ]
+}

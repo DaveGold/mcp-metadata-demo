@@ -1,0 +1,40 @@
+{
+ "answer": "**Yes—the registered building data indicates an overheating risk** at Van Beuningenstraat 1, 3039 WB Rotterdam.\n\nThe calculated temperature-exceedance indicator (TOjuli) is **3.59**, above the commonly used benchmark of **1.20**. This is a risk indicator, **not a number of overheating hours per year**.\n\nThe assessment comes from the energy-label inspection dated **31 January 2022**. Although the apartment has **energy label A**, that does not guarantee summer comfort. Actual temperatures depend on shading, ventilation and any changes made since the inspection.\n\nExternal sun shading and effective night-time ventilation are sensible measures to investigate.\n\n*Source: address-specific building profile and registered energy-label data.*",
+ "calls": [
+  {
+   "type": "command_execution",
+   "server": null,
+   "tool": null,
+   "arguments": null,
+   "command": "/bin/zsh -lc 'cat ~/.codex/plugins/cache/openai-curated-remote/plugin-management/0.1.0/skills/plugin-management/SKILL.md'",
+   "status": "completed"
+  },
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 89810,
+  "cached_input_tokens": 79872,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 455,
+  "reasoning_output_tokens": 35
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-astra",
+ "arm": "Vplus",
+ "value": "3.59",
+ "question": "direct",
+ "i": 2,
+ "seconds": 29.1
+}

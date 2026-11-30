@@ -223,7 +223,7 @@ describe('best — field names (the always-delivered layer)', () => {
     const numeric = Object.entries(bestBuildingOutputSchema.shape)
       .filter(([, t]) => JSON.stringify((t as { _zod?: { def?: unknown } })._zod?.def ?? '').includes('number'))
       .map(([k]) => k);
-    const UNIT = /(_m2|_kwh_m2|_kg_m2|_pct|_kg_jaar|_mj|_eenheidloos)$/;
+    const UNIT = /(_m2|_kwh_m2|_kg_m2|_pct|_kg_jaar|_mj|_k|_eenheidloos)$/;
     const COUNTS = [
       'candidateCount',
       'labelCount',
@@ -322,7 +322,7 @@ describe('best — per record', () => {
     expect(r.interpretation.alerts.join(' ')).toMatch(/ONE verblijfsobject of 106/);
   });
 
-  it('Van Beuningenstraat 1: CO₂ 2630, 0.88 below 100, overheating significant', () => {
+  it('Van Beuningenstraat 1: CO₂ 2630, 0.88 below 100, overheating above the 1.2 limit', () => {
     const r = buildBestBuildingResponse(fixture('vanbeuningen'));
     expect(r.derived).toMatchObject({
       totalCo2KgPerYear: { value: 2630 },
@@ -332,7 +332,7 @@ describe('best — per record', () => {
         distanceToBoundaryKwhM2: 0.88,
         side: 'below',
       },
-      overheatingRisk: { level: 'significant', indicator: 3.59 },
+      overheatingRisk: { level: 'above_limit', indicator: 3.59, limitNewDwellings: 1.2 },
     });
   });
 

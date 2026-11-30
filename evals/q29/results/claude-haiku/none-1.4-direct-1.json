@@ -1,0 +1,58 @@
+{
+ "answer": "**Probably a minor overheating risk, but the data is limited.**\n\nThe EP-Online register lists a **temperature exceedance (temperatuuroverschrijding) of 1.4** for Van Beuningenstraat 1. This is the NTA 8800 indicator for how often the indoor temperature exceeds the comfort threshold, so a higher value means a higher risk. The register doesn't state the unit, and I'm assuming it's a percentage of hours. If so, 1.4 is slightly above the 1.0 limit that applies to new-build dwellings in the Netherlands. This building dates from 1937, so that limit doesn't formally apply, and the register has no requirement value for it.\n\nOther relevant details:\n- **Building:** 1937 apartment (gebouwtype \"Appartement\", subtype \"Hoekmidden\") in a block of 3 dwellings, 100 m² in use.\n- **Energy label:** A, from a basic assessment on 31 January 2022, valid until 2032.\n- **Compactness:** 0.98, which is high and means relatively little exterior surface.\n\nThe 1.4 figure comes from a standardized calculation. Your actual risk depends mainly on the unit's position in the building (top floor and corner units get more heat), window orientation and size, shading, and whether you can ventilate at night. If overheating is a concern, ask the housing association or a building assessor for the unit-specific figure.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1513,
+  "cache_read_input_tokens": 6135,
+  "output_tokens": 1299,
+  "output_tokens_details": {
+   "thinking_tokens": 753
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1513,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1213,
+    "cache_read_input_tokens": 3377,
+    "cache_creation_input_tokens": 894,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 894
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "none",
+ "value": "1.4",
+ "question": "direct",
+ "i": 1,
+ "seconds": 11.5
+}

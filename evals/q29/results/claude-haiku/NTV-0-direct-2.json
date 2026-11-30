@@ -1,0 +1,58 @@
+{
+ "answer": "**Nee, er is volgens de data geen oververhittingsrisico.** De temperatuuroverschrijdingsindicator voor dit adres is **0**. De grens is 1,2, en daar blijft de waarde ruim onder.\n\nLet op de context:\n- Het gebouw is een appartement uit 1937 met een bestaand energielabel A, opgenomen in 2022 (basisopname, NTA 8800:2020). De grenswaarde die het systeem noemt (Bbl art. 4.149b) geldt voor nieuwbouw, dus de indicator is hier vooral een geregistreerde waarde en geen formele toetsing.\n- Het label is geldig tot 31-01-2032.\n- Het pand heeft drie verblijfsobjecten. Het gegeven van 0 geldt voor de geregistreerde woning, niet noodzakelijk voor elk appartement in het pand.\n\nAls je een echte beoordeling nodig hebt (bijvoorbeeld voor een verbouwing of aankoop), kun je de indicator en het energielabel laten controleren door een erkend energieadviseur.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1628,
+  "cache_read_input_tokens": 6139,
+  "output_tokens": 630,
+  "output_tokens_details": {
+   "thinking_tokens": 169
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1628,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 544,
+    "cache_read_input_tokens": 3381,
+    "cache_creation_input_tokens": 1005,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1005
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "NTV",
+ "value": "0",
+ "question": "direct",
+ "i": 2,
+ "seconds": 7.5
+}

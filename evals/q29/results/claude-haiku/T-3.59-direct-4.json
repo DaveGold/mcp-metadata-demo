@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, the calculated overheating indicator is well above the threshold.** Van Beuningenstraat 1 has a temperatuuroverschrijding (TOjuli) of **3.59**. The limit for new dwellings under Bbl art. 4.149b is **1.2**, so this is roughly three times the limit.\n\nSome context:\n\n- **The building:** a 1937 apartment (appartement, hoekmidden) of about 100 m² in Rotterdam, with 3 verblijfsobjecten. The energy label is A (opnamedatum 31-01-2022, valid until 31-01-2032).\n- **Legal status:** the 1.2 limit applies to new construction. This is an existing dwelling, so it isn't legally required to meet it. The figure still indicates that the home is likely to get too warm in summer.\n- **What the number means:** TOjuli is a calculated indicator based on the building's geometry, glazing, shading, and ventilation. It doesn't measure actual indoor temperatures. A corner apartment with a high glazing share and limited cross-ventilation would be consistent with this result, but I can't confirm the specific causes from this data.\n\nIf you're assessing this for a renovation or a purchase, a detailed overheating check (NTA 8800 or a thermal simulation) and a look at the actual orientation, glazing, and shading would give a clearer picture. Measures such as external shading, night ventilation, or reduced glazing are the usual fixes.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1590,
+  "cache_read_input_tokens": 6137,
+  "output_tokens": 751,
+  "output_tokens_details": {
+   "thinking_tokens": 187
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1590,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 665,
+    "cache_read_input_tokens": 3379,
+    "cache_creation_input_tokens": 969,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 969
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "T",
+ "value": "3.59",
+ "question": "direct",
+ "i": 4,
+ "seconds": 7.0
+}

@@ -1,0 +1,32 @@
+{
+ "answer": "The available building record does **not flag calculated temperature exceedance** for Van Beuningenstraat 1: its “temperatuuroverschrijding” value is 0. The record describes an apartment built in 1937, with energy label A, based on a basic energy assessment from January 2022.\n\nThat’s a reassuring signal, but it doesn’t guarantee the home won’t overheat. The record doesn’t tell us which floor or orientation the apartment has, how much sun its windows get, or whether it has external shading or effective ventilation. So I can’t rule out overheating in hot weather from this data alone.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 79582,
+  "cached_input_tokens": 61696,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 527,
+  "reasoning_output_tokens": 199
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "none",
+ "value": "0",
+ "question": "direct",
+ "i": 1,
+ "seconds": 19.3
+}

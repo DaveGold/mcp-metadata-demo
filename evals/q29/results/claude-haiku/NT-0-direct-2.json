@@ -1,0 +1,58 @@
+{
+ "answer": "**Nee, volgens de beschikbare gegevens is er geen oververhittingsrisico.** De temperatuuroverschrijdingsindicator (TOjuli) voor Van Beuningenstraat 1 in Rotterdam staat op **0**. De grenswaarde voor nieuwbouw is 1,2, en een waarde boven die grens geldt als oververhittingsrisico.\n\nHet gebouw is uit 1937 en is een bestaande woning (appartement, hoekmidden, 100 m² vloeroppervlak). De grenswaarde van 1,2 geldt wettelijk voor nieuwbouw, dus voor dit bestaande pand is de waarde vooral een indicatie.\n\nDe indicator komt uit het energielabel van 31 januari 2022, dat geldig is tot 31 januari 2032. Als er sindsdien aan het gebouw is verbouwd, bijvoorbeeld met grotere ramen of een dakopbouw, kan de waarde veranderen.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1610,
+  "cache_read_input_tokens": 6137,
+  "output_tokens": 559,
+  "output_tokens_details": {
+   "thinking_tokens": 134
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1610,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 473,
+    "cache_read_input_tokens": 3379,
+    "cache_creation_input_tokens": 989,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 989
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "NT",
+ "value": "0",
+ "question": "direct",
+ "i": 2,
+ "seconds": 7.2
+}

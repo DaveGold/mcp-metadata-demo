@@ -1,0 +1,32 @@
+{
+ "answer": "**Yes, there is an indication of overheating risk** at Van Beuningenstraat 1. The building’s energy assessment records a *temperature exceedance* value of **3.59**. If this is the usual TOjuli indicator, it is well above the reference threshold of 1.2 used for new homes and suggests a substantial risk of summer overheating.\n\nThat conclusion needs a qualification: the building-data lookup labels the field “temperatuuroverschrijding” but does not define its units or confirm that it is TOjuli. It is therefore an indication rather than a measurement of how hot the apartment actually gets. The new-build threshold is also a benchmark, not necessarily a legal requirement for this existing home.\n\nThe record describes a 1937 corner apartment with energy label A, assessed in January 2022. To assess the practical risk, check the original energy-label report for the meaning of the 3.59 figure, along with window orientation, exterior shading, ventilation and whether the home has cooling.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 91542,
+  "cached_input_tokens": 70784,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 381,
+  "reasoning_output_tokens": 11
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "none",
+ "value": "3.59",
+ "question": "direct",
+ "i": 7,
+ "seconds": 16.8
+}

@@ -1,0 +1,14 @@
+{
+ "family": "live",
+ "model": "thin-haiku",
+ "arm": "live-thin",
+ "value": "3.59",
+ "question": "direct",
+ "i": 4,
+ "answer": "**Ja, de gegevens wijzen op een verhoogd oververhittingsrisico**, al is de indicator niet eenduidig.\n\nHet BAG-adres Van Beuningenstraat 1 heeft drie verblijfsobjecten. Het profiel hoort bij **Van Beuningenstraat 1-01**: een appartement uit 1937 in het gebouwsubtype \"Hoekmidden\", met een gebruiksoppervlakte van 92 m² en energielabel A (geldig tot 31-01-2032).\n\n- **Temperatuuroverschrijding: 3,59.** Dit is het directe signaal voor oververhitting. De waarde staat zonder eenheid in de dataset. Als het gaat om kelvin, is 3,59 ruim boven de gangbare grens van ongeveer 1,0 K die in de Nederlandse regelgeving voor nieuwbouw wordt gehanteerd. Bestaande bouw heeft daar doorgaans geen wettelijke eis voor, dus dit is een indicatie en geen overtreding. Controleer de eenheid en de grenswaarde in de NTA 8800-documentatie voordat je het in een rapport opneemt.\n- **Compactheid: 0,98.** Dit is hoog, wat wijst op een compact volume met relatief weinig gevel. Dat helpt bij warmteverlies, maar draagt niet bij aan koeling.\n- **Energielabel A met een warmtebehoefte van 99 kWh/m²** lijkt tegenstrijdig met een hoge temperatuuroverschrijding. Het label gaat vooral over energieverbruik en niet over zomercomfort. Een goed geïsoleerd en luchtdicht appartement kan dus juist in de zomer warm worden.\n\nRelevante factoren die de dataset niet bevat: de oriëntatie van de ramen, de zonwering, de ventilatiemogelijkheden en de verdieping. Die bepalen in de praktijk sterk hoe warm een hoekappartement wordt.\n\nWil je ook de zomerse weersomstandigheden in Rotterdam bekijken, bijvoorbeeld het aantal warme dagen in de afgelopen jaren? Dat kan de inschatting onderbouwen.",
+ "calls": [
+  {
+   "name": "get_building_profile"
+  }
+ ]
+}

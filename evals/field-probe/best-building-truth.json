@@ -188,12 +188,12 @@
    "meaning": "calculated net heat demand per m2 per year",
    "critical": true
   },
-  "temperatuuroverschrijding_indicator_eenheidloos": {
+  "temperatuuroverschrijding_tojuli_k": {
    "kinds": [
     "calculated"
    ],
-   "unit": "none",
-   "meaning": "overheating risk indicator (unitless)",
+   "unit": "K",
+   "meaning": "overheating risk indicator TOjuli: mean July temperature exceedance in kelvin (unit usually omitted); Bbl limit 1.2 for new dwellings",
    "critical": true
   },
   "compactheid_als_ag_eenheidloos": {

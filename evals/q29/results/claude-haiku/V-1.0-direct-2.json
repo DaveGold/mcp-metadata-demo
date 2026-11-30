@@ -1,0 +1,58 @@
+{
+ "answer": "Volgens de gebouwgegevens is er **geen verhoogd oververhittingsrisico** bij Van Beuningenstraat 1, 3039WB Rotterdam. Het gebouw voldoet aan de grens.\n\nRelevante gegevens:\n- **Type:** appartement (hoekwoning-midden) in een woongebouw uit 1937, met 3 verblijfsobjecten. Dit verblijfsobject is 100 m² en wordt als woonfunctie gebruikt.\n- **Temperatuuroverschrijding:** de waarde is 1. Het systeem rapporteert dit als \"binnen de limiet\", maar het veld is niet toegelicht, dus ik kan de exacte eenheid en grens niet verifiëren.\n- **Energielabel:** A, geregistreerd op 31-01-2022, geldig tot 31-01-2032. Berekend met NTA 8800:2020 als basisopname.\n\nDit is een afgeleide uitkomst uit de energieregistratie, geen individuele berekening of inspectie. Voor een definitieve beoordeling, bijvoorbeeld bij een aankoop of verbouwing, kun je een gedetailleerde oververhittingsberekening laten maken door een erkend adviseur. Ook de actuele situatie (zoals zonwering, orientatie en ventilatie) bepaalt het werkelijke risico.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1534,
+  "cache_read_input_tokens": 6135,
+  "output_tokens": 713,
+  "output_tokens_details": {
+   "thinking_tokens": 156
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1534,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 627,
+    "cache_read_input_tokens": 3377,
+    "cache_creation_input_tokens": 915,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 915
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "V",
+ "value": "1.0",
+ "question": "direct",
+ "i": 2,
+ "seconds": 7.4
+}

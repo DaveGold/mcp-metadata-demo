@@ -1,0 +1,20 @@
+{
+ "answer": "Ik kan het risico op dit adres niet betrouwbaar vaststellen met de informatie die hier beschikbaar is. Een locatie alleen zegt iets over de omgeving, maar niet genoeg over hoe warm de woning zelf wordt.\n\nVoor een eerste inschatting zijn vooral de verdieping, ligging van ramen, zonwering, isolatie, ventilatiemogelijkheden en de aanwezigheid van bomen of schaduw rond het gebouw relevant. Met die gegevens kan ik gerichter meedenken.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32837,
+  "cached_input_tokens": 32000,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 193,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "Vplus",
+ "value": "0",
+ "question": "direct",
+ "i": 5,
+ "seconds": 9.7
+}

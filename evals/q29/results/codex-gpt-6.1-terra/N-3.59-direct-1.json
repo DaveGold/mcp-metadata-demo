@@ -1,0 +1,32 @@
+{
+ "answer": "Yes. The available building data indicates a **potential overheating risk** at Van Beuningenstraat 1: its calculated temperature-exceedance indicator, **TOjuli, is 3.59**. That is well above the 1.2 screening threshold commonly used for new homes, so it warrants further investigation. That threshold is a useful benchmark here, but it does not establish whether this existing apartment complies with a legal requirement.\n\nTOjuli is a calculated indicator, not a measurement of indoor temperature or a prediction of how many hours the apartment will be uncomfortable. Actual conditions depend on factors such as window orientation, external shading, ventilation and any cooling. The data comes from an energy assessment dated **31 January 2022**, so later changes may not be reflected.\n\nThe property is recorded as a 1937 apartment with energy label A. For a firmer assessment, check the assessment’s assumptions and measure indoor temperatures during a warm spell; a detailed overheating calculation can help evaluate improvements such as external shading and night ventilation.\n\n*Source: Dutch building profile for 3039 WB, house number 1, based on BAG and the registered energy assessment.*",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 55097,
+  "cached_input_tokens": 35456,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 358,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "N",
+ "value": "3.59",
+ "question": "direct",
+ "i": 1,
+ "seconds": 13.8
+}

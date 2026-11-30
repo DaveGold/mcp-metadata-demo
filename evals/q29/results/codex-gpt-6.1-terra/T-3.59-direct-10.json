@@ -1,0 +1,20 @@
+{
+ "answer": "**There may be an overheating risk, but I can’t establish the risk level for Van Beuningenstraat 1 from the information available here.** I don’t have access to an address-specific heat map or details of the building.\n\nOutdoor heat exposure and indoor overheating are related but different. Indoors, the main factors include sun-facing windows, external shading, ventilation, insulation and whether the property is directly under the roof.\n\nFor a location-specific first check, look up the address on the [Klimaateffectatlas](https://www.klimaateffectatlas.nl/) heat maps. To assess the building itself, an energy adviser can inspect its characteristics and, if needed, perform a **TOjuli calculation** or a dynamic overheating assessment.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 35659,
+  "cached_input_tokens": 34944,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 231,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "T",
+ "value": "3.59",
+ "question": "direct",
+ "i": 10,
+ "seconds": 12.4
+}

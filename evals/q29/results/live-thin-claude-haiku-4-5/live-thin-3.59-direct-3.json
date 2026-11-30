@@ -1,0 +1,18 @@
+{
+ "family": "live",
+ "model": "thin-claude-haiku-4-5",
+ "arm": "live-thin",
+ "value": "3.59",
+ "question": "direct",
+ "i": 3,
+ "answer": "Based on the building data for Van Beuningenstraat 1 in Rotterdam, there is a **moderate overheating risk**.\n\n**Key overheating indicator:**\n- **Temperatuuroverschrijding (temperature exceedance): 3.59°C**\n\nThis metric indicates how much indoor temperatures exceed comfort setpoints during warm periods. At 3.59°C, this falls into a moderate risk category.\n\n**Contributing factors:**\n- **Compact building** (compactness 0.98): The building is well-insulated and compact, which helps in winter but can trap heat in summer\n- **Older apartment** (built 1937): Historic construction may have limited natural ventilation options\n- **High heat retention**: Strong thermal performance means less cooling losses\n- **Excellent energy label (A)**: Good insulation reduces heating needs but can worsen summer overheating without proper cooling/ventilation strategies\n\n**Recommendation:**\nThe overheating risk is not critical, but the building would benefit from:\n- Adequate mechanical ventilation or night cooling strategies\n- External shading on windows facing strong sun\n- Thermal mass management (allowing cooler nighttime air to moderate daytime temperatures)\n\nThe moderate overshoot suggests summer comfort could be improved with targeted cooling measures.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ]
+}

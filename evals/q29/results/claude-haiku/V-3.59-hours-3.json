@@ -1,0 +1,58 @@
+{
+ "answer": "The building profile says Van Beuningenstraat 1 (3039WB, Rotterdam) **exceeds the overheating limit**, but it doesn't give a number of hours.\n\nThe relevant field is `temperatuuroverschrijding`, which is **3.59**. The profile doesn't state its unit. In NTA 8800 this is usually a percentage of hours above the threshold temperature, but I haven't confirmed that for this record. If it is a percentage of the 8,760 hours in a year, it works out to roughly **314 hours per year** (3.59% × 8,760). Treat that as an estimate until the unit is confirmed.\n\nThe record is a 1937 apartment (gebouwsubtype Hoekmidden, 100 m²) with an energy label A, valid until 2032. The label was registered on 2022-01-31.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1539,
+  "cache_read_input_tokens": 6142,
+  "output_tokens": 963,
+  "output_tokens_details": {
+   "thinking_tokens": 607
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1539,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 877,
+    "cache_read_input_tokens": 3382,
+    "cache_creation_input_tokens": 917,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 917
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "V",
+ "value": "3.59",
+ "question": "hours",
+ "i": 3,
+ "seconds": 9.3
+}

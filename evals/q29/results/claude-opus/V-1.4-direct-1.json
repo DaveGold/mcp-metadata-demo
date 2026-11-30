@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, there's an indicated overheating risk.** The registered energy label gives this apartment a **TOjuli of 1.4**, which is above the limit of **1.2**.\n\n**Details**\n- **Building:** a middle-corner apartment (\"hoekmidden\") built in 1937, about 100 m² (92 m² in the heated zone), with 3 units in the building.\n- **Energy label:** A, recorded on 31 Jan 2022 under NTA 8800 (basisopname) and valid until 31 Jan 2032.\n- **Heat demand:** 99 kWh/m² per year. Renewable share is 0%.\n\n**How to read the 1.4**\n- **The 1.2 limit is legally binding only for new buildings.** For an existing building like this one, the TOjuli is an indicator, not a failed requirement.\n- **It's a calculated estimate, not a measurement.** It comes from the label's standard assessment, which uses default values for things like sun shading and ventilation. It flags a likely problem in summer but doesn't prove there is one.\n- **It's useful for renovation planning.** Insulating the building could push the TOjuli higher. If you insulate, it's worth also planning outside sun shading (especially on windows facing south or west), better options for ventilating at night or cross-ventilating, and possibly cooling, such as a heat pump that can also cool.\n\nFor a firmer answer, the next step would be a detailed assessment (\"maatwerkadvies\"), with actual window orientations, shading and ventilation data, or a GTO calculation (a more detailed overheating calculation).",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1493,
+  "cache_read_input_tokens": 4510,
+  "output_tokens": 703,
+  "output_tokens_details": {
+   "thinking_tokens": 100
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1493,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 617,
+    "cache_read_input_tokens": 2555,
+    "cache_creation_input_tokens": 893,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 893
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "V",
+ "value": "1.4",
+ "question": "direct",
+ "i": 1,
+ "seconds": 11.3
+}

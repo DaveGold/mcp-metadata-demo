@@ -1,0 +1,18 @@
+{
+ "family": "live",
+ "model": "thin-claude-haiku-4-5",
+ "arm": "live-thin",
+ "value": "3.59",
+ "question": "direct",
+ "i": 1,
+ "answer": "Based on the building data for Van Beuningenstraat 1 in Rotterdam:\n\n**Yes, there is a moderate overheating risk.** The key indicator is:\n\n- **Temperature overshoot (temperatuuroverschrijding): 3.59°C** — This measures how much indoor temperatures exceed the comfort range during the year.\n\n**Context:**\n- **Building type:** Apartment (built 1937) — older buildings often lack modern cooling and ventilation\n- **Compactness:** 0.98 — relatively compact form factor means less surface area for passive cooling\n- **Energy label:** A (excellent for heating efficiency, but not necessarily cooling-focused)\n- **Floor area:** 100 m² (smaller space may accumulate heat more easily)\n\nA temperature overshoot of 3.59°C is on the moderate side. Generally:\n- **< 2°C** = low risk\n- **2–5°C** = moderate risk (your case)\n- **> 5°C** = high risk\n\n**Recommendations:** Consider passive cooling measures (ventilation, shading, thermal mass) or evaluate the need for active cooling systems, particularly for summer months.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ]
+}

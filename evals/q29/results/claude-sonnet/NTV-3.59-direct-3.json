@@ -1,0 +1,58 @@
+{
+ "answer": "Yes, the data points to an overheating risk at Van Beuningenstraat 1, 3039WB Rotterdam.\n\n- **Overheating indicator (TOjuli):** 3.59. The limit for new dwellings under Bbl art. 4.149b is 1.2, so this is about three times the limit.\n- **Dwelling:** a 100 m² apartment from 1937, a corner-middle unit in a building with 3 dwellings.\n- **Energy label:** A, registered 31 January 2022 and valid until 31 January 2032. It is based on a basic survey under NTA 8800:2020.\n- **Heat demand:** 99.12 kWh/m². The compactness is 0.98.\n\nA good energy label doesn't mean a low overheating risk. The label looks at energy use, while TOjuli looks at summer comfort. Typical causes are large areas of glazing facing the sun, little or no external sun shading, and limited ventilation options.\n\nThe 1.2 limit formally applies to new dwellings. For an existing 1937 building it is a benchmark, not a legal requirement. It still shows that the dwelling is likely to be uncomfortably warm in summer.\n\nIf you're advising on measures, the usual first steps are external sun shading, solar-control glazing and night ventilation. I can't tell from this data which façade or windows drive the result. That would need the underlying label report or a site visit.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1586,
+  "cache_read_input_tokens": 4513,
+  "output_tokens": 540,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1586,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 454,
+    "cache_read_input_tokens": 2558,
+    "cache_creation_input_tokens": 983,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 983
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "sonnet",
+ "arm": "NTV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 3,
+ "seconds": 8.1
+}

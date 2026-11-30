@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, the data indicates an overheating risk**, but with a caveat about which rule applies.\n\n- **Temperatuuroverschrijding (TOjuli): 3.59**\n- The lookup tool compares this to a limit of 1.2 from Bbl art. 4.149b, which applies to **new** dwellings. Anything above 1.2 is flagged.\n- This building is an existing apartment from 1937 (Hoekmidden, 100 m², woonfunctie), so that legal limit doesn't formally apply to it. The value of 3.59 is still about three times the threshold, which suggests the dwelling gets too warm in summer.\n\nThe figure comes from the energy label registration (basisopname, NTA 8800:2020, registered 31 January 2022), so it's a calculated estimate, not a measurement. If you're assessing comfort or renovation options, a summer temperature measurement or a detailed thermal calculation would confirm it. Solar shading, ventilation, and insulation of the roof or top floor are the usual measures to look at.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1610,
+  "cache_read_input_tokens": 6141,
+  "output_tokens": 771,
+  "output_tokens_details": {
+   "thinking_tokens": 345
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1610,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 685,
+    "cache_read_input_tokens": 3383,
+    "cache_creation_input_tokens": 985,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 985
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "TV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 3,
+ "seconds": 9.1
+}

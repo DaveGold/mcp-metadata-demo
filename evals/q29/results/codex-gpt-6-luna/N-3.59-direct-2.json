@@ -1,0 +1,32 @@
+{
+ "answer": "**The available building data suggests an overheating risk.** The recorded temperature-overrun indicator is **3.59**. That’s a model-based signal, not a measurement of indoor temperatures, so it can’t confirm how hot this home gets in practice.\n\nThe address is listed as a **1937 apartment** with energy label **A**. A good energy label does not by itself rule out summer overheating; the actual risk depends on factors such as floor level, window orientation, shading, ventilation and whether the apartment has been renovated. The building record covers three residential units, so the indicator may not capture differences between apartments.\n\nFor a firmer assessment, check the apartment’s orientation and shading, or ask an energy adviser to assess summer comfort.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 50886,
+  "cached_input_tokens": 16000,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 472,
+  "reasoning_output_tokens": 187
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "N",
+ "value": "3.59",
+ "question": "direct",
+ "i": 2,
+ "seconds": 15.2
+}

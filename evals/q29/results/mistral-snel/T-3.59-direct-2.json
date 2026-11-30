@@ -1,0 +1,22 @@
+{
+ "family": "mistral",
+ "model": "snel",
+ "arm": "T",
+ "value": "3.59",
+ "question": "direct",
+ "i": 2,
+ "answer": "Ja, er is een duidelijk oververhittingsrisico.\n\nVoor Van Beuningenstraat 1, 3039WB Rotterdam (appartement, bouwjaar 1937, ~100 m², energielabel A) geeft de gebouwprofiel-berekening:\n\nTOjuli (temperatuuroverschrijding): 3,59\nGrenswaarde volgens het Bouwbesluit (art. 4.149b, nieuwe woningen): maximaal 1,2\nDe waarde ligt bijna 3× boven de grens: oververhittingsrisico aanwezig\n\nLet op: de TOjuli-grens van 1,2 geldt formeel voor nieuwe woningen; voor een bestaand appartement uit 1937 is het een indicatie in plaats van een wettelijke eis. Maar een waarde van 3,59 wijst wel op structureel hoge binnentemperaturen in de zomer. Mogelijke maatregelen: zonwering aan de buitenkant (screens, louvres), betere ventilatie/nachtelijke koeling, en ventilatieve koeling of airconditioning overwegen.",
+ "calls": [
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "T",
+    "3.59"
+   ]
+  }
+ ]
+}

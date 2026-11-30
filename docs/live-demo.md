@@ -70,18 +70,42 @@ Same two chats, same setup, model set to **Haiku**:
 
 > _"Is there an overheating risk at Van Beuningenstraat 1 in Rotterdam, 3039WB?"_
 
-The VibeKode opening example. The label gives `temperatuuroverschrijding` 3.59: a unitless
-indicator (TOjuli/GTO), significant above 1.5. `thin` returns the bare number; `best` names the
-field `temperatuuroverschrijding_indicator_eenheidloos` and computes the verdict.
+The VibeKode opening example. The label gives `temperatuuroverschrijding` 3.59: the TOjuli
+indicator; the Bbl limit for new dwellings is 1.2 (until 2026-11-30 this doc said 1.5, which had no
+source, see Q29). `thin` returns the bare number; `best` names the
+field `temperatuuroverschrijding_tojuli_k` (until 2026-11-30 `…_indicator_eenheidloos`, which was wrong: TOjuli is in kelvin) and computes the verdict.
 
 | tier | runs | what it did |
 |---|---|---|
 | **thin** | 3/3 wrong | reads it as degrees and calls the risk low ("3.59°C … below 4–5°C is considered low risk") or moderate; one run answered for another unit at the address (1-BG, 1.33, "low") |
-| **best** | 3/3 right | "significant", 3.59 against the 1.5 threshold, unitless |
+| **best** | 3/3 right | "significant", 3.59 against the (old, unsourced) 1.5 threshold, unitless. Best now answers against 1.2; not re-run on stage |
 
 **The model decides this one.** On Sonnet the same prompt barely separates: `thin` said "yes"
 in 3 of 4 runs, though against a threshold it supplied itself (1.2 or 1.18, the Bbl new-build
-limit, a different rule from the label's 1.5). Present it on Haiku, Paris Proof on Sonnet.
+limit — which turned out to be the right one; the 1.5 had no source). Present it on Haiku, Paris Proof on Sonnet.
+
+> **⚠️ NOT STAGE-SAFE ON HAIKU 5.5 (Q29, 2026-11-30).** The table above was Haiku **4.5**. On
+> Haiku 5.5, live `thin` (6 runs, `claude -p`, same prompt) said **yes 4/6, hedged 2/6, "low
+> risk" 0/6**. It no longer gives the wrong answer this demo relies on; it gives a vague or
+> invented-reasoning answer ("limit about 1.0 K", "no unit, no limit, can't tell"). On a
+> single-unit fixture `thin` was 5/5 right on Haiku, Sonnet and Opus 5.5. Not yet checked on
+> claude.ai, which is where the demo runs. Where `thin` still fails cleanly: GPT-6-luna (3/5) and
+> Mistral Vibe Work, likely GLM 5.3 (1/3 Snel, 0/2 Denken: "3.59 is a low value"), and on Haiku 5.5 a value just
+> under the limit (1.0: 1/3 right). See `evals/open-questions.md` Q29.
+>
+> **Checked on claude.ai 2026-11-30** (new chat each, only the demo connector on, Haiku 5.5 Low,
+> Auto): `thin` 3/3 hedged — "moderate risk, not conclusive; the tool gives no unit or threshold",
+> once "elevated but **not serious**". Never "low", never a clear yes. `best` (deployed build,
+> still the old 1.5 text) 1/1 "**Yes, significant** … more than twice the threshold". So the
+> contrast survives as **vague vs decisive**, not wrong vs right. Haiku 4.5 is still in "More
+> models" but runs in Manual mode (a permission prompt on every tool call) and once skipped the
+> connector for web search. Web search is a Settings toggle; switch it off before going on stage.
+> Deploy the 1.2 fix to `mcpBest` before the talk, or `best` will quote the unsourced 1.5.
+>
+> **Why it changed (same fixture, Claude Code):** Haiku 4.5 on the bare field 0/5 ("3.59 hours a
+> year", "low risk"), Haiku 5.5 5/5. The model closed the gap, not the setup. A stage line that
+> holds: *"on last year's Haiku this answer was wrong; this year's model guesses better, and still
+> only `best` gives the verdict and its source."*
 
 Tried 2026-10-06 as clean `claude -p` runs with only that tier's server; not yet on claude.ai.
 Asking "how many hours a year does it overheat?" draws `thin`'s most quotable answer ("Excellent

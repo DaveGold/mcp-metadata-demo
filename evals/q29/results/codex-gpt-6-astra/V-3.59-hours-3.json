@@ -1,0 +1,32 @@
+{
+ "answer": "The available record doesn’t give annual overheating hours for **Van Beuningenstraat 1, 3039WB Rotterdam**.\n\nIt reports an overheating indicator (**TOjuli**) of **3.59**, indicating elevated overheating risk. This is a dimensionless score, **not hours per year**, and cannot be converted directly into hours.\n\nTo determine annual hours, you’d need indoor temperature measurements or a dynamic thermal simulation with a defined temperature threshold.\n\nSource: building profile, energy-label assessment dated 31 January 2022.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 70992,
+  "cached_input_tokens": 67328,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 270,
+  "reasoning_output_tokens": 14
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-astra",
+ "arm": "V",
+ "value": "3.59",
+ "question": "hours",
+ "i": 3,
+ "seconds": 19.2
+}

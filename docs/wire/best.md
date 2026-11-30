@@ -53,7 +53,7 @@ ALERTS: interpretation.alerts — computed verdicts and this record's branch (no
 
 ### Output schema (not delivered on Claude hosts)
 
-5,337 chars, 49 top-level fields. Claude Code, claude.ai and Mistral Code do not pass it to the model (Q11, HD2); ChatGPT, Codex and Mistral Work do. Nothing only in it can carry meaning.
+5,311 chars, 49 top-level fields. Claude Code, claude.ai and Mistral Code do not pass it to the model (Q11, HD2); ChatGPT, Codex and Mistral Work do. Nothing only in it can carry meaning.
 
 ## `get_weather_context`
 

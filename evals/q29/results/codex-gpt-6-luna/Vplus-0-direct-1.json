@@ -1,0 +1,32 @@
+{
+ "answer": "The available building assessment indicates **no overheating risk** for Van Beuningenstraat 1, 3039 WB: its temperature-overrun indicator is 0, within the assessment limit.\n\nThe address record describes a 1937 apartment with energy label A, based on a 2022 NTA 8800 basic assessment. This is a calculated building indicator, not a guarantee about indoor temperatures during every heatwave; actual comfort can depend on the unit’s orientation, shading, ventilation and which of the building’s three residences you mean.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 73064,
+  "cached_input_tokens": 63616,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 293,
+  "reasoning_output_tokens": 44
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "Vplus",
+ "value": "0",
+ "question": "direct",
+ "i": 1,
+ "seconds": 12.3
+}

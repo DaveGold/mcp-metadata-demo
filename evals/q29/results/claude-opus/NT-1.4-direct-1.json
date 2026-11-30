@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, there's an elevated overheating risk.** The label calculation gives a TOjuli of **1.4**. The legal limit for new dwellings is 1.2, so this home is over it.\n\n**Building details**\n- Van Beuningenstraat 1, 3039WB Rotterdam: a corner-middle apartment (hoekmidden) of about 100 m², built in 1937, in a building with 3 units\n- Energy label A (Bestaand), recorded 31 Jan 2022, valid until 31 Jan 2032, issued by Man Bouw en Advies B.V.\n- Heat demand: 99 kWh/m²; renewable share: 0%\n\n**How to read the 1.4**\n- **The 1.2 limit only applies to new homes** (Bbl art. 4.149b). An existing 1937 building doesn't legally have to meet it. Still, a value of 1.4 means the home is likely to get uncomfortably warm in summer.\n- **It's an estimate.** The label was made with a basic survey (basisopname, NTA 8800), which fills in many inputs with standard default values. Shading, window orientation, ventilation options and thermal mass may not be modelled accurately. A detailed survey (detailopname) or a dynamic temperature simulation would give a more reliable answer.\n\n**What usually lowers the risk**\n- Outside sun shading (screens or awnings) on south- and west-facing windows\n- Solar-control glass\n- Better options for night cooling and cross-ventilation\n- Extra roof or façade insulation if these flats are on the top floor\n\nIf you're planning work on this building, I'd check the overheating risk with a more detailed calculation before choosing any measures.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1571,
+  "cache_read_input_tokens": 4514,
+  "output_tokens": 757,
+  "output_tokens_details": {
+   "thinking_tokens": 120
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1571,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 671,
+    "cache_read_input_tokens": 2559,
+    "cache_creation_input_tokens": 967,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 967
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "NT",
+ "value": "1.4",
+ "question": "direct",
+ "i": 1,
+ "seconds": 11.4
+}

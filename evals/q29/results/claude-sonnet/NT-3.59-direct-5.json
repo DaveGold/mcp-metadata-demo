@@ -1,0 +1,58 @@
+{
+ "answer": "Yes, the data points to an overheating risk at Van Beuningenstraat 1, 3039WB Rotterdam.\n\n- **TOjuli indicator:** 3.59. The limit for new dwellings under Bbl art. 4.149b is 1.2, so this is about three times the limit.\n- **Why the limit applies loosely:** The limit is formally for new builds. This is a 1937 apartment, so it isn't legally bound by it. It's still a useful benchmark for comfort.\n\n**Property details**\n- It's an apartment (corner-middle unit) of about 100 m², with 92 m² of thermal zone. It's one of 3 units in the building.\n- It has energy label A, registered 31 January 2022 and valid until 2032. The calculation is a basic survey under NTA 8800:2020.\n- The heat demand is 99.1 kWh/m². Renewable share is 0%.\n\n**Caveats**\n- The label is from 2022, so any later changes aren't reflected, such as new glazing, solar shading or a heat pump.\n- The TOjuli figure is a calculated indicator from the label survey, not a measurement. A site-specific check would need the window orientation, glazing area, shading and ventilation.\n\nIf you're assessing measures, solar shading (external screens), solar-control glass and night ventilation are the usual first steps. If you want, I can go through which are likely to matter most for this unit.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1569,
+  "cache_read_input_tokens": 4512,
+  "output_tokens": 543,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1569,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 457,
+    "cache_read_input_tokens": 2557,
+    "cache_creation_input_tokens": 967,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 967
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "sonnet",
+ "arm": "NT",
+ "value": "3.59",
+ "question": "direct",
+ "i": 5,
+ "seconds": 9.0
+}

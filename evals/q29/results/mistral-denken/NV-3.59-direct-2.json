@@ -1,0 +1,23 @@
+{
+ "family": "mistral",
+ "model": "denken",
+ "arm": "NV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 2,
+ "answer": "Yes, there is an overheating risk at Van Beuningenstraat 1, 3039WB Rotterdam.\n\nKey figures from the building profile (NTA 8800 basisopname):\n\nOverheating indicator (temperatuuroverschrijding): 3.59, which is above the limit, so the building does not pass the overheating requirement\nBuilding: apartment (hoekmidden), built 1937, ~100 m², energy label A (valid until 31 Jan 2032)\nCompactheid: 0.98, thermische zone 92 m²\nWarmtebehoefte: 99.12 kWh/m², EP2 fossiel: 156.01 kWh/m²\n\nIn short: the label is good (A), but the summer thermal comfort score fails, which is common in renovated pre-war apartments with high glass share and limited shading. If you want, I can suggest typical mitigation measures (external shading, ventilation strategy, glass type) or look up another address for comparison.",
+ "web_search": false,
+ "calls": [
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "NV",
+    "3.59"
+   ]
+  }
+ ]
+}

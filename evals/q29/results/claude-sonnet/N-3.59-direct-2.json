@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, the data points to a high overheating risk.**\n\nThe energy label record for Van Beuningenstraat 1 (3039WB Rotterdam) gives a temperature overshoot indicator (TOjuli) of **3.59**. Under NTA 8800, new-build homes must score **1.2 or lower**, so this is about three times that limit. The limit doesn't legally apply to an existing 1937 home, but I'm using it as a benchmark.\n\n- **Home:** an apartment of about 100 m² (92 m² thermal zone), built in 1937, as a corner/middle unit in a building with 3 dwellings.\n- **Heat demand:** the heating demand is 99 kWh/m², which is fairly high. The home isn't well insulated, though insulation mainly affects winter heating.\n- **Compactness:** the compactness is 0.98, which is not especially unfavourable.\n- **Label:** the label is A, registered on 2022-01-31 and valid until 2032-01-31. A good label doesn't rule out summer overheating, because the label mostly reflects energy use rather than summer comfort.\n\n**Limits of this data**\n- The indicator is a calculated figure from a standard assessment. It doesn't account for how the home is actually used, such as ventilation habits or sunscreens added since 2022.\n- The record doesn't say which factors drive the score. Typically these are large south or west-facing glazing, no external sun shading, and limited night ventilation.\n- I'm not sure the label data is fully consistent. An A label together with 0% renewable energy and a fossil primary energy figure of 156 kWh/m² looks unusual. It may be worth checking the registration on EP-Online.\n\n**Next steps**\n- Check which sides the windows face, and whether there is external sun shading.\n- Consider external screens or awnings, solar-control glazing, and a night ventilation strategy.\n- If you need more certainty, for example for a heat-pump or renovation advice, ask for a dedicated TOjuli calculation or on-site inspection.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1482,
+  "cache_read_input_tokens": 4511,
+  "output_tokens": 903,
+  "output_tokens_details": {
+   "thinking_tokens": 153
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1482,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 817,
+    "cache_read_input_tokens": 2556,
+    "cache_creation_input_tokens": 881,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 881
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "sonnet",
+ "arm": "N",
+ "value": "3.59",
+ "question": "direct",
+ "i": 2,
+ "seconds": 11.8
+}

@@ -1,0 +1,58 @@
+{
+ "answer": "The lookup doesn't give an hours figure for Van Beuningenstraat 1, so I can't answer the question directly.\n\nThe record includes a **temperatuuroverschrijding indicator of 3.59**, but it's a unitless index from the NTA 8800:2020 energy calculation, not a count of hours above a threshold. I won't convert it to hours because I don't know the formula or the reference temperature it's based on.\n\nTo get the hours, you could:\n- **Ask the certificate holder**, Man Bouw en Advies B.V., for the full NTA 8800 calculation report. It should show the overheating assessment in the form the calculation uses.\n- **Check the EP-online register** for this address's certificate (label A, registered 31 Jan 2022, valid until 31 Jan 2032). The full record may include more detail than this lookup returns.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1523,
+  "cache_read_input_tokens": 6138,
+  "output_tokens": 845,
+  "output_tokens_details": {
+   "thinking_tokens": 486
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1523,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 759,
+    "cache_read_input_tokens": 3378,
+    "cache_creation_input_tokens": 905,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 905
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "N",
+ "value": "3.59",
+ "question": "hours",
+ "i": 3,
+ "seconds": 8.8
+}

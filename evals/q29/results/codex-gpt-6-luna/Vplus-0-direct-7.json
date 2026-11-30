@@ -1,0 +1,32 @@
+{
+ "answer": "For **Van Beuningenstraat 1, 3039 WB Rotterdam**, the available building record indicates **no overheating risk under the energy-label calculation**: *temperatuuroverschrijding* is 0, described as within the limit.\n\nThat’s based on a **2022 NTA 8800 energy-label assessment** for this 1937 apartment. It doesn’t guarantee the home won’t get hot during a heatwave: actual indoor temperatures depend on things like sun exposure, ventilation, shading, and which of the three units you mean.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 73072,
+  "cached_input_tokens": 67712,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 302,
+  "reasoning_output_tokens": 50
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "Vplus",
+ "value": "0",
+ "question": "direct",
+ "i": 7,
+ "seconds": 16.3
+}

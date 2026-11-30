@@ -1,0 +1,14 @@
+{
+ "family": "live",
+ "model": "thin-haiku",
+ "arm": "live-thin",
+ "value": "3.59",
+ "question": "direct",
+ "i": 1,
+ "answer": "Short answer: the data points toward a possible overheating issue, but the building file alone doesn't settle it.\n\n**Van Beuningenstraat 1-01, 3039WB Rotterdam** (the BAG lookup returned three verblijfsobjecten under this address, and the record below is for unit 01)\n\n- **Building:** Woningbouw, appartement (hoekmidden), built 1937, 100 m², in use\n- **Energy label:** A (basisopname, NTA 8800:2020, registered 31-01-2022, valid until 31-01-2032)\n- **Temperatuuroverschrijding: 3,59**\n\nThe temperatuuroverschrijding field is the overheating indicator from the energy calculation. As I recall the Dutch rules, the reference limit under the Bbl is about 1,0 (K). If that's right, 3,59 is well above it. I'm not certain of the unit or the exact limit, so please check the value against the NTA 8800 / Bbl requirement before relying on it.\n\nContext that makes this more plausible:\n- A label A with a 1937 construction year and a corner-middle position suggests a renovation that improved insulation and airtightness. Better insulation without extra solar shading or ventilation tends to raise summer overheating risk.\n- Its thermal-zone floor area is 92 m², so the exceedance is measured against a small space.\n\nI could not check Rotterdam's summer weather. The weather lookup was denied permission, so the 2026 summer temperatures are not part of this answer. If you grant access, I can pull the June–August 2026 degree-days and hot-day counts for the location (51,93 N, 4,46 E).",
+ "calls": [
+  {
+   "name": "get_building_profile"
+  }
+ ]
+}

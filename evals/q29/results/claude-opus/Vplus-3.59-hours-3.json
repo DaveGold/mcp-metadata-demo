@@ -1,0 +1,58 @@
+{
+ "answer": "The energy label doesn't give this as a number of hours, so I can't tell you how many hours a year this home overheats. What it does show is that the home is at risk of overheating, and by a wide margin.\n\n**What the label says (Van Beuningenstraat 1, 3039WB Rotterdam):**\n- **Overheating indicator (TOjuli): 3.59.** This is the standard overheating score used in Dutch energy labels (NTA 8800). It estimates how much the indoor temperature goes over a comfort limit in a typical July. It is a temperature amount, not a count of hours.\n- **Limit: 1.20.** This home scores about three times that, so it counts as at risk of overheating.\n\n**About the home:** an apartment built in 1937, with neighbours on both sides and above and below (a \"hoek-midden\" unit). It has about 100 m² of floor space and energy label A (recorded 31 January 2022, valid until 2032). The score comes from a standard calculation, not from measurements taken in the home.\n\nTo get an actual number of hours per year, you would need a dynamic indoor-climate simulation, for example one that checks against GTO hours, or real temperature readings from inside the home. Shading, ventilation and night cooling are the usual measures to look at for bringing the TOjuli score down.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1508,
+  "cache_read_input_tokens": 4515,
+  "output_tokens": 608,
+  "output_tokens_details": {
+   "thinking_tokens": 103
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1508,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 522,
+    "cache_read_input_tokens": 2558,
+    "cache_creation_input_tokens": 907,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 907
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "Vplus",
+ "value": "3.59",
+ "question": "hours",
+ "i": 3,
+ "seconds": 10.4
+}

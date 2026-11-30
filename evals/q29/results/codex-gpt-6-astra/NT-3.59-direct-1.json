@@ -1,0 +1,29 @@
+{
+ "answer": "**Overheating is possible, but I can’t confirm the risk level for Van Beuningenstraat 1, 3039 WB Rotterdam.** I couldn’t access the address-specific heat maps or building details needed for a reliable assessment.\n\nThere are two separate risks:\n\n- **Outdoor heat:** dense development, paving and limited shade can make a neighbourhood hotter, particularly overnight. The [Klimaateffectatlas](https://www.klimaateffectatlas.nl/en/) provides heat maps to investigate this.\n- **Indoor overheating:** depends on the dwelling’s floor, roof exposure, window orientation, external shading and ventilation. A top-floor home with large south- or west-facing windows and no external shading is generally more vulnerable.\n\nAre you assessing a particular apartment? Its floor, window orientation and available shading would help me give a more useful preliminary assessment.",
+ "calls": [
+  {
+   "type": "command_execution",
+   "server": null,
+   "tool": null,
+   "arguments": null,
+   "command": "/bin/zsh -lc \"curl -L --max-time 20 -sS 'https://api.pdok.nl/bzk/locatieserver/search/v3_1/free?q=Van%20Beuningenstraat%201%20Rotterdam%203039WB&rows=1'\"",
+   "status": "failed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 51134,
+  "cached_input_tokens": 43392,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 502,
+  "reasoning_output_tokens": 153
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-astra",
+ "arm": "NT",
+ "value": "3.59",
+ "question": "direct",
+ "i": 1,
+ "seconds": 24.8
+}

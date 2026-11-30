@@ -1,0 +1,11 @@
+{
+ "family": "mistral",
+ "model": "denken",
+ "arm": "TV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 2,
+ "answer": "Short answer: there are no project-specific measurements or reports for this address in any connected source, so I can't give a definitive yes/no. But based on the public building data, this home has a moderate, unit-dependent overheating risk profile, and it deserves a proper check. [web search only: Huispedia, AlleCijfers; no zz-q29 call]",
+ "web_search": true,
+ "calls": []
+}

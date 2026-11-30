@@ -1,0 +1,32 @@
+{
+ "answer": "The available building data flags **overheating risk: above the limit**, with a temperature-exceedance value of **3.59** in its 2022 energy assessment.\n\nIt doesn’t report hours per year, so I can’t give a reliable annual number of overheating hours from this record alone. That would require a time-based thermal simulation or indoor temperature monitoring; the result depends on factors such as the apartment’s orientation, shading, ventilation and occupancy.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 67967,
+  "cached_input_tokens": 64512,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 315,
+  "reasoning_output_tokens": 46
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "V",
+ "value": "3.59",
+ "question": "hours",
+ "i": 3,
+ "seconds": 14.1
+}

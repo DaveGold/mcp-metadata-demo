@@ -1,0 +1,20 @@
+{
+ "answer": "There may be an overheating risk at Van Beuningenstraat 1, but **I can’t establish its severity for that address** from the information available here. I couldn’t access a local heat map or building-specific data to verify it.\n\nRotterdam’s built-up areas can retain heat during hot weather. The risk inside this building will also depend on factors such as sun exposure, shading, glazing, ventilation and whether rooms are directly under the roof.\n\nFor a more reliable assessment, check the address on the [Klimaateffectatlas](https://www.klimaateffectatlas.nl/) for local heat exposure, then consider a building assessment or summer temperature calculation. An area-wide heat map alone cannot tell you whether rooms inside will overheat.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 35660,
+  "cached_input_tokens": 34816,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 231,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "N",
+ "value": "3.59",
+ "question": "direct",
+ "i": 9,
+ "seconds": 10.0
+}

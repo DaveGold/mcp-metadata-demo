@@ -1,0 +1,20 @@
+{
+ "answer": "I can’t determine the overheating risk for that specific building from the address alone. Risk depends on details such as floor, window orientation and size, shading, ventilation, insulation, and whether it has cooling.\n\nRotterdam can experience hot spells, and upper-floor homes with large, unshaded south- or west-facing windows are generally more vulnerable. To assess this address, you’d need building-specific information or indoor temperature measurements during warm weather. In the meantime, external shading, night-time ventilation when it’s cooler outside, and keeping windows closed during the hottest hours can help.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32815,
+  "cached_input_tokens": 16000,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 198,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "TV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 3,
+ "seconds": 8.6
+}

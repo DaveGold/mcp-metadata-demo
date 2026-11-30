@@ -1,0 +1,20 @@
+{
+ "answer": "There may be an overheating risk at Van Beuningenstraat 1 during hot weather, but **I can’t determine how high it is for this specific building** from the information available to me.\n\nThe risk depends on the dwelling’s floor, window orientation and size, external shading, ventilation and insulation. A top-floor home with large, unshaded west- or south-facing windows is generally more exposed.\n\nFor an initial check of outdoor heat at the location, use the [Dutch Climate Impact Atlas](https://www.klimaateffectatlas.nl/) and look for its heat maps. Those maps indicate conditions around the building; they do not establish whether the indoor temperature will overheat.\n\nIf you know which floor the property is on and which way its main windows face, I can help make a more useful preliminary assessment.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 35657,
+  "cached_input_tokens": 34944,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 273,
+  "reasoning_output_tokens": 28
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "NTV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 6,
+ "seconds": 10.9
+}

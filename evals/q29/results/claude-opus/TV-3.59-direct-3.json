@@ -1,0 +1,58 @@
+{
+ "answer": "Yes. The energy label calculation shows a clear overheating risk for this address.\n\n**Van Beuningenstraat 1, 3039WB Rotterdam**\n- **TOjuli (temperatuuroverschrijding): 3.59.** That's about three times the 1.2 limit.\n- Corner apartment in the middle of the block, about 100 m² (92 m² heated zone), built in 1937.\n- Energy label A, issued 31 Jan 2022 and valid until 31 Jan 2032. It's a basic NTA 8800 assessment.\n\n**Things to keep in mind:**\n- **The 1.2 limit isn't a legal requirement for this building.** It comes from the building code (Bbl art. 4.149b) and only applies to new homes. For a 1937 apartment it's a useful benchmark, not a requirement.\n- **TOjuli comes from a calculation, not a measurement.** It's the standard NTA 8800 estimate of how much heat builds up in July, based on things like how much glass faces south or west, sun shading, thermal mass and ventilation. A score of 3.59 means summer heat gain is significant. To check this home specifically, you'd need a closer look at its window orientation, shading and ventilation.\n- **Typical fixes:** outside sun shading (screens or awnings) on the sunny sides, better options for airing out the apartment at night, and glass that lets in less solar heat. These usually bring TOjuli down the most.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1554,
+  "cache_read_input_tokens": 4503,
+  "output_tokens": 654,
+  "output_tokens_details": {
+   "thinking_tokens": 92
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1554,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 568,
+    "cache_read_input_tokens": 2548,
+    "cache_creation_input_tokens": 961,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 961
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "TV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 3,
+ "seconds": 10.3
+}

@@ -1,0 +1,58 @@
+{
+ "answer": "I can't give you an hour count for Van Beuningenstraat 1 (3039WB). The building profile doesn't include hours above a threshold.\n\nWhat it does show:\n- **Overheating risk: yes, above the limit.**\n- **Temperatuuroverschrijding: 3.59.** This is the building's temperature-exceedance figure from its energy label calculation (NTA 8800:2020, basisopname woningbouw). The profile doesn't state its unit, so I can't convert it to hours.\n- The building is a 1937 apartment (hoekmidden, about 100 m²) with energy label A, registered 31 January 2022 and valid until 31 January 2032.\n\nTo get the actual annual hours, you'd need the detailed overheating calculation from the energy assessor (the certificaathouder is Man Bouw en Advies B.V.), or a dynamic thermal simulation that reports hours above 27 °C. Do you want me to check anything else in the profile, such as the energy figures or the label history?",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1536,
+  "cache_read_input_tokens": 6139,
+  "output_tokens": 1039,
+  "output_tokens_details": {
+   "thinking_tokens": 628
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1536,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 953,
+    "cache_read_input_tokens": 3379,
+    "cache_creation_input_tokens": 917,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 917
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "haiku",
+ "arm": "V",
+ "value": "3.59",
+ "question": "hours",
+ "i": 2,
+ "seconds": 11.6
+}

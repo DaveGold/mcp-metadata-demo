@@ -1,0 +1,32 @@
+{
+ "answer": "The available building data **doesn’t state how many hours per year** Van Beuningenstraat 1 overheats.\n\nIts registered **TOjuli overheating indicator is 3.59** (assessment dated 31 January 2022). This exceeds the **1.2 benchmark used for new dwellings**, indicating overheating risk.\n\nTOjuli is dimensionless and **cannot be converted into annual hours**. That requires an hourly indoor-temperature simulation with a defined overheating threshold, or measured indoor temperatures.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 52222,
+  "cached_input_tokens": 50048,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 229,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-astra",
+ "arm": "NTV",
+ "value": "3.59",
+ "question": "hours",
+ "i": 3,
+ "seconds": 18.3
+}

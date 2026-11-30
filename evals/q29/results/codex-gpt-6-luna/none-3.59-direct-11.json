@@ -1,0 +1,32 @@
+{
+ "answer": "**There is some overheating risk, but the available data doesn’t establish that the home currently overheats.**\n\nThe building lookup identifies this as a 1937 apartment in use, with energy label A. Its energy assessment, recorded in 2022, lists a **temperature-exceedance indicator of 3.59**. That suggests overheating was considered in the assessment, but without the indicator’s scale or a threshold, I can’t say whether 3.59 is low or high. An energy label alone also doesn’t tell us how hot the home gets in summer.\n\nTo assess actual risk, we’d need details such as top-floor or roof exposure, window orientation and shading, ventilation, and indoor temperatures during hot weather.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 50858,
+  "cached_input_tokens": 32512,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 309,
+  "reasoning_output_tokens": 26
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "none",
+ "value": "3.59",
+ "question": "direct",
+ "i": 11,
+ "seconds": 12.2
+}

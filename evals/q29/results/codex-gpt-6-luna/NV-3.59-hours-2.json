@@ -1,0 +1,32 @@
+{
+ "answer": "The available building data flags **overheating risk as above the limit**, but it does **not** give a number of hours per year. It reports a temperature-exceedance indicator of **3.59**; that is not an hourly count.\n\nThe lookup identifies this as a 1937 apartment with an A energy label. To estimate annual overheating hours, we’d need a time-based indoor temperature simulation or monitoring data.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 67973,
+  "cached_input_tokens": 63616,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 288,
+  "reasoning_output_tokens": 42
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "NV",
+ "value": "3.59",
+ "question": "hours",
+ "i": 2,
+ "seconds": 12.8
+}

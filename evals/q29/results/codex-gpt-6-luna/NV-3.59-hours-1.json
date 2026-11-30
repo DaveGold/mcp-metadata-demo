@@ -1,0 +1,32 @@
+{
+ "answer": "The available building record flags **overheating risk: above the limit**, but it doesn’t report a number of overheating hours per year.\n\nIt lists a temperature-exceedance indicator of **3.59** from the home’s 2022 NTA 8800 energy assessment. That indicator isn’t an annual hours figure, so I can’t reliably convert it into one from this record alone. A yearly hours estimate would need a building-specific thermal simulation or measured indoor temperature data.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 50994,
+  "cached_input_tokens": 46976,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 285,
+  "reasoning_output_tokens": 59
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "NV",
+ "value": "3.59",
+ "question": "hours",
+ "i": 1,
+ "seconds": 13.1
+}

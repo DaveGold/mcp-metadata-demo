@@ -1,0 +1,58 @@
+{
+ "answer": "I can't give you a number of hours. The energy label data doesn't include hours of overheating. It does show that **this home is at risk of overheating.**\n\n**What the data shows for Van Beuningenstraat 1, 3039WB Rotterdam:**\n- **Overheating indicator (TOjuli): 3.59.** The limit is **1.20**, so this home is about three times over it.\n- TOjuli is a Dutch energy-label score (from the NTA 8800 calculation method) for how far indoor temperatures are expected to go above comfortable levels in July. It's measured in degrees, not in hours. You can use it to see whether there's a risk and compare it to the limit, but you can't turn it into hours per year.\n\n**Background:** The home is a 100 m² corner apartment in a middle position, built in 1937. It has energy label A, recorded on 31 January 2022 and valid until 31 January 2032.\n\nTo get actual hours above a set temperature, such as 25 °C or 28 °C, you'd need a separate simulation of how the building heats up over a year (for example, one done to the Dutch GTO comfort standard). That uses the home's real details: orientation, glazing, sun shading and ventilation.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1507,
+  "cache_read_input_tokens": 4514,
+  "output_tokens": 620,
+  "output_tokens_details": {
+   "thinking_tokens": 144
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1507,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 534,
+    "cache_read_input_tokens": 2557,
+    "cache_creation_input_tokens": 907,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 907
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "Vplus",
+ "value": "3.59",
+ "question": "hours",
+ "i": 2,
+ "seconds": 11.4
+}

@@ -1,0 +1,25 @@
+{
+ "_comment": "Deliberate re-baseline of the frozen `best` arm: one output field renamed. Proof that nothing else moved.",
+ "date": "2026-11-30",
+ "arm": "best",
+ "change": {
+  "from": "temperatuuroverschrijding_indicator_eenheidloos",
+  "to": "temperatuuroverschrijding_tojuli_k"
+ },
+ "why": "TOjuli is not unitless. NTA 8800 §5.7.2 defines TOjuli = Qc[kWh]·1000 / (Hc[W/K]·744 h), which leaves kelvin: a mean July temperature exceedance; the Lente-akkoord notes the unit is formally K and omitted in practice. The old suffix told the model the opposite. See evals/open-questions.md Q29.",
+ "wire_surface": {
+  "instructions_hash": "unchanged (5c3de892…)",
+  "tools_hash": {
+   "before": "36b1de74c4831571a6b8eec7df9acee973166099dbcffad77202fd322c151b8e",
+   "after": "a5ddfdffee77886b5e079aa5a5ccb41ed5f32951aa0e9b8ae2ffb8ab3d69b722"
+  },
+  "what_moved": "get_building_profile outputSchema only: one property key (5,337 → 5,311 chars, docs/wire/best.md). Description and input schema byte-identical. Every other frozen arm's hashes unchanged."
+ },
+ "response_changes_same_day": "bp.overheating verdict now judges against the Bbl 1.2 limit (above_limit/within_limit) and states kelvin; not on the hashed surface.",
+ "not_changed": "the measured arms rich/words/inline/... and generateAlerts keep the old 1.5 bands and 'unitless' wording, as measured.",
+ "consumers_to_update": "Warmtebouw Duurzaam server (wb-mcp-server) still emits temperatuuroverschrijding_indicator_eenheidloos and the 1.5 threshold.",
+ "results_measured_on_the_old_name": [
+  "evals/results/2026-09-24-q19-best-arm.json and later best-arm results",
+  "evals/results/2026-09-24-field-probe-best.json"
+ ]
+}

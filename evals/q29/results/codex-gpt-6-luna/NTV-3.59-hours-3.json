@@ -1,0 +1,32 @@
+{
+ "answer": "The available building record does **not** give overheating hours per year. It gives a **TOjuli indicator of 3.59**, which is above the 1.2 limit used for new dwellings and signals overheating risk.\n\nSo I can’t reliably translate this result into a number of hours per year. The record describes an apartment built in 1937, with an energy label of A; its energy assessment was recorded in 2022.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 51061,
+  "cached_input_tokens": 47744,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 254,
+  "reasoning_output_tokens": 33
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "NTV",
+ "value": "3.59",
+ "question": "hours",
+ "i": 3,
+ "seconds": 12.0
+}

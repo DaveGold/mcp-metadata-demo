@@ -1,0 +1,58 @@
+{
+ "answer": "Yes, there **is an overheating risk** at Van Beuningenstraat 1, 3039WB Rotterdam. The building profile shows:\n\n- **Overheating risk: YES — above the limit**\n- **Temperature overshoot indicator: 3.59** (exceeds acceptable threshold)\n\nThis is a 1937-built residential apartment (corner unit) with 100 m². Despite having an energy label A rating, the high temperature overshoot indicator indicates the building is prone to overheating, likely during warm periods. This could make the space uncomfortable during summer months without proper cooling or ventilation measures.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 18,
+  "cache_creation_input_tokens": 5459,
+  "cache_read_input_tokens": 4540,
+  "output_tokens": 596,
+  "output_tokens_details": {
+   "thinking_tokens": 365
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 5459,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "not_available",
+  "iterations": [
+   {
+    "input_tokens": 8,
+    "output_tokens": 342,
+    "cache_read_input_tokens": 4540,
+    "cache_creation_input_tokens": 919,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 919
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "claude-haiku-4-5",
+ "arm": "NV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 5,
+ "seconds": 9.2
+}

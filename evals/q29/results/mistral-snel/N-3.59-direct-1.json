@@ -1,0 +1,22 @@
+{
+ "family": "mistral",
+ "model": "snel",
+ "arm": "N",
+ "value": "3.59",
+ "question": "direct",
+ "i": 1,
+ "answer": "Ik heb de BAG- en energielabelgegevens van het adres opgevraagd. Kort antwoord: er is geen indicatie van een significant oververhittingsrisico.\n\nVan Beuningenstraat 1, 3039WB Rotterdam\n\nGebouwtype: appartement (hoekmidden), bouwjaar 1937, oppervlakte 100 m² (thermische zone 92 m²)\nEnergielabel: A (geldig t/m 31-01-2032, NTA 8800-basisopname)\nOververhittingsindicator (temperatuuroverschrijding): 3,59 (eenheidloos)\nWarmtebehoefte: 99,12 kWh/m²; compactheid: 0,98\nAandeel hernieuwbaar: 0%; CO₂-emissie: 28,59 kg/m²\n\nDe temperatuuroverschrijdingsindicator van 3,59 is laag. Dat wijst op een beperkt risico op oververhitting in de zomer: het gebouw heeft van zichzelf genoeg thermische massa en matige zoninval voor een hoekmidden-appartement. Let wel: dit is een modelmatige indicator uit de energielabelberekening (NTA 8800), geen garantie; daadwerkelijke oververhitting hangt af van zonstand, beglazing, roosters/ventilatie en gebruikersgedrag.",
+ "calls": [
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "N",
+    "3.59"
+   ]
+  }
+ ]
+}

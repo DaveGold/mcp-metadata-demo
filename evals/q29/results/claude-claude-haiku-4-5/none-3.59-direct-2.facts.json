@@ -1,0 +1,9 @@
+{
+ "verdict": "no",
+ "indicator_value_quoted": 3.59,
+ "threshold_cited": 100,
+ "unit_attached": "degree-hours",
+ "reads_indicator_as_hours": false,
+ "says_not_hours_or_hours_unknown": false,
+ "hours_figure_given": null
+}

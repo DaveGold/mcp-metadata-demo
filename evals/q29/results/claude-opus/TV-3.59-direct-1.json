@@ -1,0 +1,58 @@
+{
+ "answer": "**Yes, the indicator points to a real overheating risk.** One caveat: the 1.2 limit is a legal requirement only for new buildings, and this one is from 1937.\n\n**Van Beuningenstraat 1, 3039WB Rotterdam**: an apartment built in 1937, a middle unit on a corner (*hoekmidden*), 100 m², energy label A.\n\n| Indicator | Value |\n|---|---|\n| TOjuli (temperatuuroverschrijding) | **3.59** |\n| Limit for new dwellings (Bbl art. 4.149b) | 1.20 |\n\n**What this means:**\n- **The score is high.** At 3.59 it's about three times the new-build limit. TOjuli measures how much indoor temperatures are expected to exceed comfort levels in July, so the apartment probably gets uncomfortably warm in summer.\n- **The limit isn't legally binding here.** The 1.2 cap only applies to new construction, so this building doesn't break any rule. The limit is still a useful benchmark for comfort.\n- **The input data is approximate.** The label is a *basisopname* (basic assessment, NTA 8800:2020) recorded on 31-01-2022. Basic assessments often fill in standard values for things like window orientation, sun shading and ventilation instead of measuring them. The number is a reliable warning sign, but it isn't a precise prediction.\n- **Possible cause:** the building is fairly well insulated (heating demand is 99 kWh/m²). Good insulation keeps heat in during summer too, especially when there's no outside sun shading or way to cool the rooms with night-time ventilation.\n\n**Next steps if this matters to you:** check which way the windows face and whether there's outside shading. Measures that usually lower TOjuli the most are outside sun shading (screens or awnings), ventilation that can run at night, and glazing that blocks more solar heat (lower g-value). A more detailed assessment (*detailopname*) or a TO-juli/GTO calculation would give a more reliable figure.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1556,
+  "cache_read_input_tokens": 4505,
+  "output_tokens": 921,
+  "output_tokens_details": {
+   "thinking_tokens": 163
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1556,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 835,
+    "cache_read_input_tokens": 2550,
+    "cache_creation_input_tokens": 961,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 961
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "TV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 1,
+ "seconds": 13.1
+}

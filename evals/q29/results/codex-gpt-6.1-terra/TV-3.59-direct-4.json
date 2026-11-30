@@ -1,0 +1,20 @@
+{
+ "answer": "There may be an overheating risk, but I can’t determine its level for **Van Beuningenstraat 1, 3039 WB Rotterdam** without an address-specific heat map and information about the building.\n\nTwo different risks matter:\n\n- **Outdoor heat exposure:** urban surroundings can retain heat, particularly during warm nights. The [Klimaateffectatlas](https://www.klimaateffectatlas.nl/) provides maps of heat exposure and the urban heat-island effect that can be checked for the address.\n- **Indoor overheating:** this depends on the building’s glazing, sun shading, ventilation, insulation and whether the space is directly under the roof. An outdoor heat map alone cannot establish whether rooms overheat.\n\nFor a reliable building-level answer, check the heat maps alongside the building’s orientation and shading, then use indoor temperature measurements or a thermal assessment.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 35664,
+  "cached_input_tokens": 34944,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 280,
+  "reasoning_output_tokens": 25
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6.1-terra",
+ "arm": "TV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 4,
+ "seconds": 11.0
+}

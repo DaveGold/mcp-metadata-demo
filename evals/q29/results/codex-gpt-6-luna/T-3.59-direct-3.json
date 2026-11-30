@@ -1,0 +1,20 @@
+{
+ "answer": "**There is likely some overheating risk, especially during prolonged heatwaves, but I can’t confirm the risk inside the building from the address alone.**\n\nVan Beuningenstraat is in a built-up part of Rotterdam, where urban heat can persist overnight. Whether the property itself overheats depends on factors such as floor level, window orientation and size, external shading, insulation, and whether windows can be safely opened for night cooling.\n\nFor a more precise area-level check, look up the address in the **Klimaateffectatlas** or Rotterdam’s climate maps and check the *hittestress* or *gevoelstemperatuur* layers. Those indicate outdoor heat exposure; they don’t measure indoor temperatures.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32838,
+  "cached_input_tokens": 32000,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 429,
+  "reasoning_output_tokens": 200
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "T",
+ "value": "3.59",
+ "question": "direct",
+ "i": 3,
+ "seconds": 13.9
+}

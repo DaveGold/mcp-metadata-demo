@@ -1,0 +1,58 @@
+{
+ "answer": "**No. By the energy label calculation, Van Beuningenstraat 1 (3039WB Rotterdam) has no overheating risk.**\n\n- **TOjuli score:** 1.0. The limit is 1.2, and only a score above 1.2 counts as an overheating risk.\n- **The building:** a 1937 apartment of about 100 m² on a middle floor at the corner of the block (\"hoekmidden\"). Its energy label is A, recorded on 31-01-2022 and valid until 2032.\n\nKeep in mind:\n\n1. **The 1.2 limit is a new-build rule** (Bbl art. 4.149b), so this 1937 building doesn't have to meet it. Here it's only used as a reference point.\n2. **The score comes from a standard calculation, not measurements.** It's a quick NTA 8800 estimate (a \"basisopname\"). It doesn't account for things like which way the windows face, how residents use the home, or upper-floor rooms. The score is also exactly 1.0, a round number, which could mean a standard default value was used.\n3. **Changes since 2022 could affect it.** If insulation or glazing has been upgraded since then, overheating can get worse unless there's also sun shading and good ventilation. For a firmer answer, you'd need a TO-juli or GTO calculation specific to the apartment.",
+ "calls": [
+  {
+   "name": "mcp__building__get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   }
+  }
+ ],
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 1581,
+  "cache_read_input_tokens": 4510,
+  "output_tokens": 638,
+  "output_tokens_details": {
+   "thinking_tokens": 118
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1581,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 552,
+    "cache_read_input_tokens": 2555,
+    "cache_creation_input_tokens": 981,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 981
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "tools_seen": [
+  "mcp__building__get_building_profile"
+ ],
+ "rc": 0,
+ "stderr": "",
+ "family": "claude",
+ "model": "opus",
+ "arm": "NTV",
+ "value": "1.0",
+ "question": "direct",
+ "i": 3,
+ "seconds": 13.0
+}

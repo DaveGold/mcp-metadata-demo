@@ -1,0 +1,20 @@
+{
+ "answer": "I can’t determine the overheating risk from the address alone. It depends on details such as the building’s orientation, glazing, shading, insulation, ventilation and cooling, as well as the weather and whether you mean indoor overheating or outdoor heat exposure.\n\nIf you share the building type and any available details—or tell me which kind of risk you mean—I can help assess it.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 16215,
+  "cached_input_tokens": 16000,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 78,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "Vplus",
+ "value": "0",
+ "question": "direct",
+ "i": 4,
+ "seconds": 5.7
+}

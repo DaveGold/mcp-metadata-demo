@@ -1,0 +1,32 @@
+{
+ "answer": "The building data gives an **overheating indicator of 3.59**, but that indicator is **not a number of hours per year**. It describes a 100 m² apartment built in 1937; it doesn’t tell us how many hours it actually overheats.\n\nTo estimate annual overheating hours, we’d need a thermal simulation or indoor temperature measurements, plus details such as the apartment’s floor, window orientation, shading, ventilation and occupancy.",
+ "calls": [
+  {
+   "type": "mcp_tool_call",
+   "server": "building",
+   "tool": "get_building_profile",
+   "arguments": {
+    "huisnummer": 1,
+    "postcode": "3039WB"
+   },
+   "command": null,
+   "status": "completed"
+  }
+ ],
+ "usage": {
+  "input_tokens": 50902,
+  "cached_input_tokens": 48512,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 245,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "N",
+ "value": "3.59",
+ "question": "hours",
+ "i": 2,
+ "seconds": 11.8
+}

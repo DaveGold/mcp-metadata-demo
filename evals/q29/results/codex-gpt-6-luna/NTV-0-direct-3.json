@@ -1,0 +1,20 @@
+{
+ "answer": "Op basis van alleen dit adres kan ik niet betrouwbaar vaststellen of de woning aan Van Beuningenstraat 1 risico loopt op oververhitting. Daarvoor zijn vooral gegevens over het gebouw nodig: ligging en zoninval, verdieping, glas en zonwering, ventilatiemogelijkheden en eventuele koeling.\n\nIn Rotterdam kunnen warme zomerdagen wel tot hittestress leiden, vooral in stedelijke gebieden. Voor een adresgerichte inschatting zijn bijvoorbeeld een bouwkundige opname, een hitte- of klimaatkaart en informatie over de woning nodig. Met het woningtype, de verdieping en gegevens over ramen en zonwering kan ik de inschatting verder aanscherpen.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32820,
+  "cached_input_tokens": 31232,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 226,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "NTV",
+ "value": "0",
+ "question": "direct",
+ "i": 3,
+ "seconds": 9.9
+}

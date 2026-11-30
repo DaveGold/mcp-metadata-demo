@@ -1,0 +1,20 @@
+{
+ "answer": "Ik kan voor dit adres geen actuele kaart- of gebouwgegevens ophalen. Op basis van alleen het adres kan ik dus geen betrouwbaar oordeel geven over het specifieke gebouw.\n\nRotterdam heeft wel een algemeen risico op hittestress, vooral bij weinig schaduw, veel verharding, slecht geïsoleerde woningen en slaapkamers op een zonnige bovenverdieping. Voor een inschatting van Van Beuningenstraat 1 zijn lokale hittekaarten en gebouwkenmerken nodig. De gemeente Rotterdam biedt klimaatkaarten; ook de Klimaateffectatlas toont hittegevoeligheid per buurt.",
+ "calls": [],
+ "usage": {
+  "input_tokens": 32808,
+  "cached_input_tokens": 32000,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 195,
+  "reasoning_output_tokens": 0
+ },
+ "rc": 0,
+ "stderr": "Reading additional input from stdin...\n",
+ "family": "codex",
+ "model": "gpt-6-luna",
+ "arm": "NTV",
+ "value": "3.59",
+ "question": "direct",
+ "i": 3,
+ "seconds": 12.2
+}
