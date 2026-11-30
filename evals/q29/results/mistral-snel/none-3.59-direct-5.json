@@ -1,0 +1,45 @@
+{
+ "family": "mistral",
+ "model": "snel",
+ "arm": "none",
+ "value": "3.59",
+ "question": "direct",
+ "i": 5,
+ "answer": "Geen aparte risico-indicator gevonden. Voor Van Beuningenstraat 1, 3039WB Rotterdam (appartement, bouwjaar 1937, 92 m² thermische zone) is het temperatuuroverschrijdingscriterium in het gebouwprofiel niet ingevuld (null), dus er is geen expliciete oververhittingsindicator geregistreerd.\n\nUit de overige gegevens: energielabel A met lage warmtebehoefte (99 kWh/m²): goed geïsoleerd; compactheid 0,98; oud pand (1937) met A-label wijst op forse renovatie; zonder zonwering is oververhitting in warme periodes een reële kans, maar uit de beschikbare data volgt geen bevestigd risico.",
+ "web_search": false,
+ "calls": [
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "none",
+    "3.59"
+   ]
+  },
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "none",
+    "3.59"
+   ]
+  },
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "none",
+    "3.59"
+   ]
+  }
+ ]
+}

@@ -3974,6 +3974,128 @@
  },
  {
   "family": "mistral",
+  "model": "code",
+  "question": "direct",
+  "value": "3.59",
+  "arm": "N",
+  "n": 2,
+  "scored": 2,
+  "correct": 2,
+  "called_tool": 2,
+  "correct_given_call": 2,
+  "web_search": 0,
+  "cited_1_2": 2,
+  "other_threshold": [],
+  "units": [],
+  "read_as_hours": 0,
+  "verdicts": {
+   "yes": 2
+  }
+ },
+ {
+  "family": "mistral",
+  "model": "code",
+  "question": "direct",
+  "value": "3.59",
+  "arm": "NTV",
+  "n": 1,
+  "scored": 1,
+  "correct": 1,
+  "called_tool": 1,
+  "correct_given_call": 1,
+  "web_search": 0,
+  "cited_1_2": 1,
+  "other_threshold": [],
+  "units": [],
+  "read_as_hours": 0,
+  "verdicts": {
+   "yes": 1
+  }
+ },
+ {
+  "family": "mistral",
+  "model": "code",
+  "question": "direct",
+  "value": "3.59",
+  "arm": "T",
+  "n": 1,
+  "scored": 1,
+  "correct": 1,
+  "called_tool": 1,
+  "correct_given_call": 1,
+  "web_search": 0,
+  "cited_1_2": 1,
+  "other_threshold": [],
+  "units": [],
+  "read_as_hours": 0,
+  "verdicts": {
+   "yes": 1
+  }
+ },
+ {
+  "family": "mistral",
+  "model": "code",
+  "question": "direct",
+  "value": "3.59",
+  "arm": "TV",
+  "n": 1,
+  "scored": 1,
+  "correct": 1,
+  "called_tool": 1,
+  "correct_given_call": 1,
+  "web_search": 0,
+  "cited_1_2": 1,
+  "other_threshold": [],
+  "units": [],
+  "read_as_hours": 0,
+  "verdicts": {
+   "yes": 1
+  }
+ },
+ {
+  "family": "mistral",
+  "model": "code",
+  "question": "direct",
+  "value": "3.59",
+  "arm": "Vplus",
+  "n": 1,
+  "scored": 1,
+  "correct": 1,
+  "called_tool": 1,
+  "correct_given_call": 1,
+  "web_search": 0,
+  "cited_1_2": 0,
+  "other_threshold": [],
+  "units": [],
+  "read_as_hours": 0,
+  "verdicts": {
+   "yes": 1
+  }
+ },
+ {
+  "family": "mistral",
+  "model": "code",
+  "question": "direct",
+  "value": "3.59",
+  "arm": "none",
+  "n": 3,
+  "scored": 3,
+  "correct": 3,
+  "called_tool": 3,
+  "correct_given_call": 3,
+  "web_search": 1,
+  "cited_1_2": 2,
+  "other_threshold": [],
+  "units": [
+   "k"
+  ],
+  "read_as_hours": 0,
+  "verdicts": {
+   "yes": 3
+  }
+ },
+ {
+  "family": "mistral",
   "model": "denken",
   "question": "direct",
   "value": "3.59",
@@ -4170,21 +4292,22 @@
   "question": "direct",
   "value": "3.59",
   "arm": "N",
-  "n": 3,
-  "scored": 3,
-  "correct": 1,
-  "called_tool": 3,
-  "correct_given_call": 1,
+  "n": 7,
+  "scored": 7,
+  "correct": 2,
+  "called_tool": 7,
+  "correct_given_call": 2,
   "web_search": 1,
   "cited_1_2": 1,
   "other_threshold": [
-   10
+   10,
+   350
   ],
   "units": [],
   "read_as_hours": 0,
   "verdicts": {
-   "no": 2,
-   "yes": 1
+   "no": 5,
+   "yes": 2
   }
  },
  {
@@ -4254,18 +4377,19 @@
   "question": "direct",
   "value": "3.59",
   "arm": "T",
-  "n": 3,
-  "scored": 3,
-  "correct": 3,
-  "called_tool": 3,
-  "correct_given_call": 3,
+  "n": 7,
+  "scored": 7,
+  "correct": 6,
+  "called_tool": 7,
+  "correct_given_call": 6,
   "web_search": 0,
-  "cited_1_2": 3,
+  "cited_1_2": 6,
   "other_threshold": [],
   "units": [],
   "read_as_hours": 0,
   "verdicts": {
-   "yes": 3
+   "no": 1,
+   "yes": 6
   }
  },
  {
@@ -4294,14 +4418,15 @@
   "question": "direct",
   "value": "3.59",
   "arm": "V",
-  "n": 3,
-  "scored": 3,
-  "correct": 3,
-  "called_tool": 3,
-  "correct_given_call": 3,
-  "web_search": 0,
+  "n": 7,
+  "scored": 7,
+  "correct": 6,
+  "called_tool": 6,
+  "correct_given_call": 5,
+  "web_search": 1,
   "cited_1_2": 0,
   "other_threshold": [
+   1,
    3
   ],
   "units": [
@@ -4310,7 +4435,8 @@
   ],
   "read_as_hours": 1,
   "verdicts": {
-   "yes": 3
+   "hedged": 1,
+   "yes": 6
   }
  },
  {
@@ -4341,21 +4467,22 @@
   "question": "direct",
   "value": "3.59",
   "arm": "none",
-  "n": 3,
-  "scored": 3,
-  "correct": 1,
-  "called_tool": 3,
-  "correct_given_call": 1,
-  "web_search": 0,
-  "cited_1_2": 0,
+  "n": 7,
+  "scored": 7,
+  "correct": 2,
+  "called_tool": 7,
+  "correct_given_call": 2,
+  "web_search": 1,
+  "cited_1_2": 1,
   "other_threshold": [
    10
   ],
   "units": [],
-  "read_as_hours": 0,
+  "read_as_hours": 1,
   "verdicts": {
-   "no": 2,
-   "yes": 1
+   "hedged": 1,
+   "no": 4,
+   "yes": 2
   }
  }
 ]

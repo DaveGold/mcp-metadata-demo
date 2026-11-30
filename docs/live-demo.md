@@ -90,7 +90,8 @@ limit — which turned out to be the right one; the 1.5 had no source). Present 
 > invented-reasoning answer ("limit about 1.0 K", "no unit, no limit, can't tell"). On a
 > single-unit fixture `thin` was 5/5 right on Haiku, Sonnet and Opus 5.5. Not yet checked on
 > claude.ai, which is where the demo runs. Where `thin` still fails cleanly: GPT-6-luna (3/5) and
-> Mistral Vibe Work, likely GLM 5.3 (1/3 Snel, 0/2 Denken: "3.59 is a low value"), and on Haiku 5.5 a value just
+> Mistral Vibe Work, GLM 5.3 (1/6 Snel, 0/2 Denken: "3.59 – very low, under roughly 350"; Mistral
+> Large 4 in the Code tab gets it right), and on Haiku 5.5 a value just
 > under the limit (1.0: 1/3 right). See `evals/open-questions.md` Q29.
 >
 > **Checked on claude.ai 2026-11-30** (new chat each, only the demo connector on, Haiku 5.5 Low,

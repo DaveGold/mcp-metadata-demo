@@ -6,7 +6,7 @@
  "harness": {
   "claude": "claude -p 2.1.296 --restricted --tools '' --strict-mcp-config, only the fixture server; models haiku/sonnet/opus = Claude 5.5 family",
   "gpt": "codex exec 0.165 --ignore-user-config, features.apps=false, web_search disabled, read-only sandbox; models gpt-6-luna (fast/affordable), gpt-6.1-terra (efficient, current default), gpt-6-astra (complex/professional)",
-  "mistral": "chat.mistral.ai Work tab, modes 'Snel' and 'Denken' (underlying model not shown), temporary custom connector zz-q29 via a cloudflared tunnel to /mcp/live, removed afterwards. Web search cannot be switched off per chat; runs that searched are flagged web_search and excluded from the clean tables ONLY the Work tab: HD2 (2026-11-17) found Work self-reports GLM 5.3 and Code self-reports Mistral Large 4, so the mistral-* rows are most likely GLM 5.3. Mistral Large 4 not measured.",
+  "mistral": "chat.mistral.ai Work tab, modes 'Snel' and 'Denken' (underlying model not shown), temporary custom connector zz-q29 via a cloudflared tunnel to /mcp/live, removed afterwards. Web search cannot be switched off per chat; runs that searched are flagged web_search and excluded from the clean tables ONLY the Work tab: HD2 (2026-11-17) found Work self-reports GLM 5.3 and Code self-reports Mistral Large 4, so the mistral-* rows are most likely GLM 5.3. Code tab (Mistral Large 4, shown in the composer) added 2026-11-30.",
   "scoring": "blind extraction by sonnet of verdict/threshold/unit/hours facts per answer (judge never sees arm or value), scored in code: direct = verdict yes iff value > 1.2; hours = says the indicator is not hours / data has no hours and gives no hours figure"
  },
  "tool_call_rate_direct": {
@@ -388,5 +388,42 @@
    "thin": "3/3 hedged ('moderate, not conclusive', once 'not serious')",
    "best_deployed_1.5_text": "1/1 'Yes, significant'"
   }
+ },
+ "mistral_extended_2026_11_30": {
+  "glm_5_3_work_snel_clean": {
+   "none": "1/6",
+   "N": "1/6",
+   "T": "6/7",
+   "V": "5/6",
+   "NT": "2/3",
+   "NV": "3/3",
+   "TV": "3/3",
+   "NTV": "3/3",
+   "Vplus": "3/3",
+   "web_search_runs": {
+    "none": 1,
+    "N": 1,
+    "V": 1
+   }
+  },
+  "glm_5_3_work_denken_clean": {
+   "none": "0/2",
+   "N": "1/1 (+4 web)",
+   "T": "2/2",
+   "V": "2/2"
+  },
+  "mistral_large_4_code_clean": {
+   "none": "2/2 (+1 web, also right)",
+   "N": "2/2",
+   "T": "1/1",
+   "TV": "1/1",
+   "NTV": "1/1",
+   "Vplus": "1/1"
+  },
+  "glm_failure_modes": [
+   "'3.59 – very low, under roughly 350'",
+   "'low risk'",
+   "claims the field is null/absent while it is in the payload (none, T and V arms)"
+  ]
  }
 }

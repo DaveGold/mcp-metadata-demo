@@ -591,7 +591,8 @@ on 1.2.
 | Claude Haiku **4.5** | ❌ **0/5** ("3.59 hours", "low risk") | T 5/5, V 5/5 | **5/5** |
 | GPT-6-astra | ✅ 4/5 | — | — |
 | GPT-6-luna | ❌ 3/5 | T 5/5, V 5/5 | **1/5** |
-| Mistral Vibe **Work** (GLM 5.3, self-reported in HD2) | ❌ 1/3 Snel, 0/2 Denken | T 3/3, V 3/3 | 0/2, or it searches the web |
+| Mistral Vibe **Work** (GLM 5.3, self-reported in HD2) | ❌ **1/6** Snel, 0/2 Denken | T 6/7, V 5/6 | 1/6, or it searches the web |
+| Mistral Vibe **Code** (Mistral Large 4) | ✅ 2/2 from the bare field | — | — |
 
 - T and V are **substitutes**: either alone reaches the ceiling, and adding the other buys nothing.
 - **The 4.5 → 5.5 step is the model, not the setup:** same fixture, bare field 0/5 → 5/5.

@@ -1,0 +1,23 @@
+{
+ "family": "mistral",
+ "model": "snel",
+ "arm": "V",
+ "value": "3.59",
+ "question": "direct",
+ "i": 7,
+ "answer": "I checked the building profile for Van Beuningenstraat 1, 3039WB Rotterdam:\n\nNo overheating risk indicator is on record for this address. The building's registration does not include a temperature-exceedance (oververhitting) indicator, so no measured or calculated overheating risk value is available.\n\nInterpretation: without a registered temperature-exceedance value, no formal overheating risk can be confirmed or ruled out from this data.",
+ "web_search": false,
+ "calls": [
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "V",
+    "3.59"
+   ]
+  }
+ ]
+}

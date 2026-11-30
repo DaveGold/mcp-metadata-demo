@@ -4493,12 +4493,18 @@ A render tool then needs its `interpretation` inside `structuredContent`, next t
 > | GPT-6-astra | 4/5 | 5/5 | 4/5 | 4/5 | 5/5 | 5/5 |
 > | GPT-6.1-terra | 2/5 | 2/4 | 4/5 | 2/5 | 4/5 | 4/5 |
 > | GPT-6-luna | 3/5 | **1/5** | 5/5 | 5/5 | 5/5 | 4/4 |
-> | Mistral Vibe Work "Snel"¹ | 1/3 | 0/2 | 3/3 | 3/3 | 2/3 | 3/3 |
+> | Mistral Vibe Work "Snel"¹ (GLM 5.3) | **1/6** | **1/6** | 6/7 | 5/6 | 2/3 | 3/3 |
 > | Mistral Vibe Work "Denken"¹ | 0/2 | 1/1 + **4 web** | 2/2 | 2/2 | 3/3 | 3/3 |
+> | Mistral Vibe **Code** (Mistral Large 4) | 2/2 (+1 web, also right) | 2/2 | 1/1 | – | – | 1/1 |
 >
-> ¹ Only the **Work** tab was run. HD2 found Work self-reports **GLM 5.3** and the Code tab
-> **Mistral Large 4**; the UI shows neither. These rows are most likely GLM 5.3, not a Mistral
-> model. Mistral Large 4 (Code tab) is NOT measured.
+> ¹ The Work tab self-reports **GLM 5.3** (HD2); its UI shows no model. The Code tab shows
+> **Mistral Large 4** in the composer. Snel rows extended to n=6–7 on 2026-11-30.
+>
+> **GLM 5.3 vs Claude Haiku 5.5, bare field:** 1/6 against 5/5. GLM 5.3 calls 3.59 "very low,
+> under roughly 350", "low risk", or claims the field is absent (null) while it is in the payload;
+> with the threshold or the verdict it is right (6/7, 5/6). **Mistral Large 4** (Code) behaves like
+> Claude 5.5: it brings the 1.2 itself (bare 2/2, once after a web search) and once named the unit
+> K unprompted. Small n on Code (1–3 per arm).
 >
 > - **What is needed depends on the model.** All three Claude 5.5 models and GPT-6-astra get 3.59
 >   right from the bare `thin` field: they bring the Bbl 1.2 themselves (opus cited it 5/5 with

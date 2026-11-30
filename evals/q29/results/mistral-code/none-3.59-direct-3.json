@@ -1,0 +1,23 @@
+{
+ "family": "mistral",
+ "model": "code",
+ "arm": "none",
+ "value": "3.59",
+ "question": "direct",
+ "i": 3,
+ "answer": "Yes — based on the building profile for Van Beuningenstraat 1, 3039WB Rotterdam, there are clear indicators of overheating risk:\n\nKey indicator: temperatuuroverschrijding (temperature exceedance) = 3.59 K\nThis is the overheating metric from the Dutch NTA 8800 energy-label calculation. A value of 3.59 K indicates that indoor temperatures are expected to exceed the comfort threshold for a significant number of hours during warm periods — i.e., a real overheating risk in summer.\n\nContributing factors: Hoekmidden (two exposed facades), built 1937, compactheid 0.98, warmtebehoefte 99.12 kWh/m². Residents should expect warm indoor temperatures during heatwaves; mitigations include external solar shading and night ventilation.",
+ "web_search": false,
+ "calls": [
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "none",
+    "3.59"
+   ]
+  }
+ ]
+}

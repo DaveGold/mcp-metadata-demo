@@ -1,0 +1,23 @@
+{
+ "family": "mistral",
+ "model": "code",
+ "arm": "none",
+ "value": "3.59",
+ "question": "direct",
+ "i": 2,
+ "answer": "Yes — based on the building profile from the zz-q29 connector, Van Beuningenstraat 1, 3039WB Rotterdam shows a clear overheating risk.\n\nTemperatuuroverschrijding (TOjuli): 3.59 — the overheating indicator from the energy-label calculation. For comparison, the Dutch limit for new buildings is 1.2, so 3.59 is roughly 3× that threshold, indicating significant summer heat build-up. Appartement, Hoekmidden, built 1937, 100 m², compactness 0.98. [first tool call hit a 502 from the tunnel, retried successfully]",
+ "web_search": false,
+ "calls": [
+  {
+   "name": "get_building_profile",
+   "input": {
+    "postcode": "3039WB",
+    "huisnummer": 1
+   },
+   "served": [
+    "none",
+    "3.59"
+   ]
+  }
+ ]
+}

@@ -742,3 +742,34 @@
 {"t":"2026-11-30T20:06:31.960Z","arm":"NV","value":"3.59","route":"NV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
 {"t":"2026-11-30T20:06:33.480Z","arm":"NTV","value":"3.59","route":"NTV","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
 {"t":"2026-11-30T20:06:34.874Z","arm":"Vplus","value":"3.59","route":"Vplus","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"claude-code/2.1.296 (claude-desktop, agent-sdk/0.3.331)"}
+{"t":"2026-11-30T20:48:38.254Z","arm":"N","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T20:49:45.437Z","arm":"T","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T20:50:48.653Z","arm":"TV","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T20:51:55.123Z","arm":"NTV","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T20:53:25.810Z","arm":"Vplus","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T20:54:32.906Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T20:56:53.923Z","arm":"N","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T20:58:29.380Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:00:03.341Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:01:23.459Z","arm":"N","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:01:59.456Z","arm":"V","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:02:35.711Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:02:36.879Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:02:38.326Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:03:16.229Z","arm":"T","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:04:03.773Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:04:05.713Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:04:12.217Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:04:47.395Z","arm":"V","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:05:28.923Z","arm":"N","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:06:12.674Z","arm":"T","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:07:33.238Z","arm":"N","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:08:15.803Z","arm":"T","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:08:16.895Z","arm":"T","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:08:55.761Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:09:59.450Z","arm":"N","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:11:07.148Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:11:08.220Z","arm":"none","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:11:47.551Z","arm":"T","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:11:49.921Z","arm":"T","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
+{"t":"2026-11-30T21:12:31.600Z","arm":"V","value":"3.59","route":"live","tool":"get_building_profile","args":{"postcode":"3039WB","huisnummer":1},"ua":"MistralAI-MCPClient/1.0"}
