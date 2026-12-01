@@ -14,7 +14,7 @@ description: >-
   triggers on "the agent picks the wrong tool", "the agent misreads this field", "the agent
   ignores the description", user-feedback triage, and tool-call-log pattern analysis.
 metadata:
-  version: 1.5.1
+  version: 1.5.2
 ---
 
 # rich-domain-mcp-server — build, audit and measure MCP tools
@@ -61,7 +61,7 @@ eval set had already shown to be wrong.
 | field names | **always**, every response | — |
 | tool description | **the head only**, every request: 2,048 chars up to 2.1.294 [Q7]; since 2.1.296, 4,096 for a tool sent up front and 16,384 for one loaded through tool search, the default for MCP tools [CC] | ≤ 4,096, ceiling ~3,600 |
 | server instructions | first 2,048 chars up to 2.1.294 [Q7], 4,096 since 2.1.296 [CC]; other hosts deliver 4,096 only after the first call, 512, all, or none [HD2] | ≤ 512; nothing load-bearing only here |
-| input schema | yes, in full [IS] (also claude.ai, ChatGPT Chat, Mistral; Codex and ChatGPT Work drop every describe past 5,000 chars [HD] [HD2]) — re-sent every turn | ≤ 5,000 per tool where Codex matters; paid on every call |
+| input schema | yes, in full [IS] (also claude.ai, ChatGPT Chat, Mistral; Codex and ChatGPT Work drop ALL describes once the serialized schema exceeds 5,000 chars [HD] [HD2]) — re-sent every turn | ≤ 5,000 per tool where Codex matters; paid on every call |
 | output schema | **no** [Q11] (nor claude.ai or Mistral Code; ChatGPT, Codex and Mistral Work yes [HD2]) | validation/UI only |
 | response | yes, **< ~25k tokens**; larger is replaced by a file notice [Q9]. With `structuredContent`, only its JSON; `content` text is dropped (claude.ai does the opposite; ChatGPT and Codex pass both) [Q28] [HD2] | guard it; mirror it in both channels |
 | guidance tool | only if the pointer is a requirement [Q8b] | — |
@@ -75,7 +75,7 @@ never the only home of a rule. Pick the column for the clients the server must w
 |---|---|---|---|---|
 | server instructions | nothing required (claude.ai gets them only after the first call); ≤ 4,096 | nothing required (ChatGPT cuts at 512; Codex prepends them to every tool); ≤ 512 | none delivered: nothing may live there | nothing required; ≤ 512 |
 | tool description | ≤ 4,096 (Claude Code for a tool sent up front; 16,384 through tool search, also on claude.ai [CC] [HD2]) | no cut measured; the head still decides the search | no cut measured | ≤ 4,096 |
-| input schema | whole; size it for cost only | ≤ 5,000 per tool (Codex and ChatGPT Work drop every describe above it; bisected on Codex) | whole | ≤ 5,000 per tool |
+| input schema | whole; size it for cost only | ≤ 5,000 per tool (above it Codex and ChatGPT Work drop ALL describes, not only the overflow; bisected on Codex) | whole | ≤ 5,000 per tool |
 | output schema | validation only (never delivered) | may help (ChatGPT and Codex deliver it); never required | validation only (not on Code) | validation only |
 | response | the meaning of the record; < ~25k tokens on Claude Code | the meaning of the record | the meaning of the record | the meaning of the record |
 

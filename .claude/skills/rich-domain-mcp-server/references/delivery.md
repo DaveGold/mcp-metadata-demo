@@ -21,7 +21,7 @@ bottom. Bracketed tags (`[Q7]`) resolve in [`evidence.md`](evidence.md).
 | **field names** in the returned data | **always** — in every response, on every host | none | what the value IS: quantity, scope, provenance, unit | [N1]–[N6] |
 | **tool description** | **the head only**, re-sent on every request: 2,048 chars on Claude Code up to 2.1.294; 4,096 up front and 16,384 through tool search since 2.1.296; 16,384 on claude.ai; whole on ChatGPT, Codex and Mistral | 4,096 chars (keep a working ceiling ~3,600) | what the tool is and is not, when to pick it, input conventions, the few rules that must hold *before* a call | [Q7] [Q15] [Q15b] [CC] [HD2] |
 | **server instructions** | cut at 2,048 on Claude Code up to 2.1.294, 4,096 since 2.1.296 [CC]; 4,096 on claude.ai, **but only after the first call** to that server; **512** on ChatGPT Chat and Work; whole on Codex (on every tool); **not at all** on Mistral | 512 chars | cross-tool routing, "read `interpretation` first", what the server does NOT have — each repeated in a description head or the response | [Q7] [HD2] |
-| **input schema** (`.describe()`/`.meta()` per param) | **yes, in full** on Claude Code, claude.ai, ChatGPT Chat and Mistral: no cut seen up to ~21.7k chars per tool; **Codex and ChatGPT Work drop every describe past 5,000 chars** [HD] [HD2] — but re-sent every turn, for every tool, used or not | what forming the call needs; cost per turn | formats, working examples, the list of valid `select` names, misbehaving params, how to choose an enum value | [L3] [Q11] [IS] |
+| **input schema** (`.describe()`/`.meta()` per param) | **yes, in full** on Claude Code, claude.ai, ChatGPT Chat and Mistral: no cut seen up to ~21.7k chars per tool; **Codex and ChatGPT Work drop ALL parameter describes, the first included, once the serialized input schema exceeds 5,000 chars** [HD] [HD2] — but re-sent every turn, for every tool, used or not | what forming the call needs; cost per turn | formats, working examples, the list of valid `select` names, misbehaving params, how to choose an enum value | [L3] [Q11] [IS] |
 | **output schema** annotations | **no** on Claude Code, claude.ai and Mistral Code — a 7,659-char schema difference cost +181–336 tokens; **yes** on ChatGPT (Chat and Work), Codex and Mistral Work [HD2] | — | validation + UI only; keep shape-only | [Q11] [HD2] |
 | **tool response** | yes, **up to ~25k tokens**; above that the host replaces the result with a "saved to file" notice. Which channel arrives depends on the host: Claude Code and Mistral `structuredContent` only; claude.ai `content` only; ChatGPT Chat both, or `structuredContent` only with an `outputSchema`; Codex and ChatGPT Work the whole result; `_meta` never; an error's text always [Q28] [HD2]. Mirror the two | keep < ~25k tokens (this repo guards at 50k chars) | the instance, record-conditional interpretation, computed verdicts, the data a rule needs | [Q9] [Q13] [Q14] [Q16] |
 | **guidance call / meta-tool** | only if the model makes the call — and it makes it only when the pointer is an instruction | — | procedures and recipes, when they cannot go in the response | [Q8] [Q8b] |
@@ -45,15 +45,17 @@ What each client delivered from one probe server (`evals/host-probe/delivery-pro
 8,192- and 20,480-char descriptions, 8,192-char server instructions, input schemas of 2,000 and
 6,982 chars, an output schema, and the eight result-channel probes of Q28), two runs per host.
 Every surface is numbered blocks with a code only the delivered block holds, so a quote proves
-delivery. SKILL.md turns this into budgets per target client.
+delivery. SKILL.md turns this into budgets per target client. The claude.ai values were measured
+on claude.ai in the web browser only; the Claude desktop app's Chat/Cowork surface was not
+probed, so re-verify there before relying on it.
 
 | client | tool description | server instructions | input schema | output schema | result channel |
 |---|---|---|---|---|---|
 | Claude Code 2.1.325 | cut at 4,096 up front; 16,384 through tool search (the default) | cut at 4,096 | whole | not delivered | `structuredContent` only; image kept |
-| claude.ai (chat and Cowork, merged; a Claude Code harness) | 16,384, after tool search | cut at 4,096, **only after the first call** to the server | whole | not delivered | `content` only (`structuredContent` when content is empty) |
+| claude.ai web (chat and Cowork, merged; a Claude Code harness; desktop app not probed) | 16,384, after tool search | cut at 4,096, **only after the first call** to the server | whole | not delivered | `content` only (`structuredContent` when content is empty) |
 | ChatGPT Chat | whole, in context | cut at 512 | whole | delivered | both; `structuredContent` only with an `outputSchema`; error as text |
-| ChatGPT Work (the Codex runtime) | whole, after lookup | cut at 512 | describes dropped past 5,000 | delivered | the whole result, both channels, errors included |
-| Codex CLI 0.165 | whole, after lookup (0 chars in the prompt) | whole, prepended to every tool | describes dropped past 5,000 | delivered, as a TypeScript return type | the whole result, both channels, errors included |
+| ChatGPT Work (the Codex runtime) | whole, after lookup | cut at 512 | all describes dropped once the schema exceeds 5,000 | delivered | the whole result, both channels, errors included |
+| Codex CLI 0.165 | whole, after lookup (0 chars in the prompt) | whole, prepended to every tool | all describes dropped once the schema exceeds 5,000 | delivered, as a TypeScript return type | the whole result, both channels, errors included |
 | Mistral Vibe Work | whole, after search | **none** | whole | delivered | `structuredContent` only; images dropped |
 | Mistral Vibe Code | whole, after search | **none** | whole | not with the tool (only through a connector-listing tool) | `structuredContent` only; image kept as a file |
 
@@ -75,8 +77,8 @@ schema every time.
 | Cowork (web, desktop app) | cut at 4,096 | whole | whole | not delivered |
 | claude.ai chat (web, desktop app) | whole, after tool search | **none** | whole | not delivered |
 | ChatGPT Chat | whole | cut at 512 | whole | sometimes (1 in 3) |
-| ChatGPT Work | whole, read with code | **none**; the app description typed in ChatGPT instead | describes dropped past 5,000 | delivered |
-| Codex CLI 0.154 | whole, once the model looks it up (0 chars in the prompt) | prepended to every tool | describes dropped past 5,000 | delivered, as a TypeScript return type |
+| ChatGPT Work | whole, read with code | **none**; the app description typed in ChatGPT instead | all describes dropped once the schema exceeds 5,000 | delivered |
+| Codex CLI 0.154 | whole, once the model looks it up (0 chars in the prompt) | prepended to every tool | all describes dropped once the schema exceeds 5,000 | delivered, as a TypeScript return type |
 
 The 5,000 limit is on the serialized input schema: 5,000 keeps all 26 describes, 5,001 drops all 26,
 and nesting has no effect. ChatGPT Work is the Codex tool runtime (its tools are named
