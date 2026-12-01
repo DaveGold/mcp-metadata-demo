@@ -30,6 +30,19 @@ Repro: `npx tsx scripts/smoke.ts 3543AR 1` (NEN 7120), `1082PP 10` (NTA 8800 off
   on 6,356 m²). `[CONFIDENCE: LOW — one record, no thermal zone to cross-check. TODO: DOMAIN
   EXPERT — is the NEN 7120 CO₂ figure kg/m²/year or a total?]`
 - `sbi_code` is a full-text sector description, never a numeric SBI code.
+- `temperatuuroverschrijding` may carry GTO instead of TOjuli (open, 2026-12-01). The EP-Online
+  v5 contract describes the field as "TOjuli of GTO". GTO is weighted overheating HOURS a year per
+  verblijfsruimte, with its own Bbl limit (450, the alternative route when TOjuli exceeds 1.2;
+  see the Q29 source check in `evals/open-questions.md`). A GTO value in this field would be read
+  by `best` as TOjuli in kelvin (`temperatuuroverschrijding_tojuli_k`) and compared with 1.2, so
+  a compliant 300 hours would come out as "above the limit". Not observed: every live value so
+  far is TOjuli-sized (0, 0.7, 2.1, 3.59), and no v5 field names the indicator used. Raised by
+  Codex and CodeRabbit on the Warmtebouw server (wb-mcp-server PR 524, MCPSER-227); `best` has
+  the same exposure. No code change until it is settled. `[CONFIDENCE: LOW — contract text only,
+  no GTO record seen. TODO: DOMAIN EXPERT — can a registered NTA 8800 label carry a GTO value in
+  this field, and if so, how is it recognised (another field, the berekeningstype, a value
+  range)?]` What would settle it: the expert's answer, or one registered label with a GTO value
+  found in EP-Online.
 
 ## 7. Known defects (in this repo's own `rich` arm)
 

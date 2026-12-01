@@ -6,6 +6,20 @@ Semantic versions; each release is the git tag `skill-v<version>` in
 sharpens rules; a **patch** fixes wording, links or tooling. Every change to the skill bumps
 `metadata.version` in `SKILL.md` and adds an entry here (CI checks both).
 
+## 1.5.2 — 2026-12-01
+
+Wording only; no rule changes.
+
+- `evidence.md`: the Q29 row had four cells under the five-column header; its status cell is added
+  (settled for the provenance check and the verdict flip, direction for which fix each model
+  needs).
+- The Codex / ChatGPT Work input-schema limit is reworded everywhere it appears (`delivery.md`,
+  `SKILL.md`, `audit.md`, `evidence.md`): once the serialized input schema exceeds 5,000 chars,
+  ALL parameter describes are dropped, the first included, not only those past char 5,000 [HD]
+  [HD2].
+- `delivery.md` and the HD2 row: the 2026-11-17 claude.ai values were measured in the web browser
+  only; the Claude desktop app's Chat/Cowork surface was not probed.
+
 ## 1.5.1 — 2026-11-30
 
 Example corrected. The renamed overheating field in `metadata.md` was

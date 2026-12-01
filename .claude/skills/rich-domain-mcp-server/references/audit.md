@@ -31,7 +31,7 @@ For each tool, produce a table:
 Anything past char 4,096, anything only in the output schema, and anything inside a response over
 ~25k tokens is **not delivered** on Claude Code [CC] [HD2] [Q11] [Q9] (the evals ran on a
 Claude Code that cut at 2,048 [Q7]); the output schema is dropped by
-every Claude host and Mistral Code, and Codex and ChatGPT Work drop input-schema describes past 5,000 chars [HD] [HD2]. Mark it; you will move it in step 3.
+every Claude host and Mistral Code, and Codex and ChatGPT Work drop ALL input-schema describes once the serialized schema exceeds 5,000 chars [HD] [HD2]. Mark it; you will move it in step 3.
 
 ## Step 2 — Name audit
 
