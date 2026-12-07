@@ -45,7 +45,7 @@ The closing slide promised three things. Here they are:
 
 | slide | in the code |
 |---|---|
-| _Is this building at risk of overheating?_ · _Knowledge as code_ | the rule [`bp.overheating`](src/domain/best-building-rules.ts#L290), its limit [1.2](src/domain/best-building-rules.ts#L29), the field [`…_tojuli_k`](src/domain/best-field-names.ts#L107-L108) |
+| _Is this building at risk of overheating?_ · _Knowledge as code_ | the rule [`bp.overheating`](src/domain/best-building-rules.ts#L290), its limit [1.2](src/domain/best-building-rules.ts#L29), the field [`temperatuuroverschrijding_tojuli_k`](src/domain/best-field-names.ts#L107-L108) |
 | _Field selection_ · _Summaries_ | `select` and `summaryOnly` in [`get-weather-context-best.ts`](src/tools/get-weather-context-best.ts) |
 | _Compute, don't explain how to compute_ | `spaceHeatingGasM3PerYear` in [`best-building-rules.ts`](src/domain/best-building-rules.ts) |
 | _Let the schema express the real input_ | `huisletter` in [`get-building-profile-best.ts`](src/tools/get-building-profile-best.ts) |
