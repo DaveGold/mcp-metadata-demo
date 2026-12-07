@@ -246,7 +246,7 @@ delivery, which makes the ask sharper, not weaker.
 _"What is going to tell the agent what it means?" The interface has to._ The closing slide
 promised a skill that runs the loop, the practitioner paper, example code, a thin and a rich
 server on the same public API, and these slides:
-[all five, in the README](../README.md#if-you-came-from-a-talk).
+[all five, in the talks index](README.md#what-each-closing-slide-promised).
 
 ---
 
