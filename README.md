@@ -28,75 +28,43 @@ company. → [Capability architecture](docs/capability-architecture.md)
 
 ## If you came from a talk
 
-### Update Conference Prague: _Adoption is the hard part_
+### NDC AI Oslo: _Your MCP server is an agent interface. Design it as one._
+
+[Session page](https://ndc-ai.com/agenda/your-mcp-server-is-an-agent-interface-design-it-as-one) · 9 December 2026
 
 The closing slide promised three things. Here they are:
 
-1. **The slides of this talk**: [_Adoption is the hard part_, PDF](talks/adoption-is-the-hard-part-update-conference-2026.pdf)
-2. **The capability architecture**: the _How it all fits together_ slide, written out. Systems of
-   record, capabilities with their meaning, skills, activation (a prompt, a schedule, an event),
-   and a general agent on top: [Capability architecture](docs/capability-architecture.md#the-shape-in-one-view)
-3. **A reference MCP server**: one capability with the meaning built in. The 3.59 from
-   _Is this building at risk of overheating?_, in code: [`bp.overheating`](src/domain/best-building-rules.ts#L290);
-   read through in [`docs/reference-implementation.md`](docs/reference-implementation.md), and
-   [try it live](#try-it-live) next to the thin server that gets it wrong
+1. **These slides**: [PDF](talks/your-mcp-server-is-an-agent-interface-ndc-ai-oslo-2026.pdf)
+2. **A skill with best practices**: builds a new server or audits an existing one, every rule
+   linked to the run behind it: [Claude Code](.claude/skills/rich-domain-mcp-server/SKILL.md) ·
+   [Codex](.codex/skills/rich-domain-mcp-server/SKILL.md). For _Every client drops something
+   different_, check your own server: [`mcp-compat-check`](.claude/skills/mcp-compat-check/SKILL.md)
+3. **Code examples**: the `best` server, walked through in
+   [`docs/reference-implementation.md`](docs/reference-implementation.md), and
+   [live](#try-it-live) next to `thin`. The code on the slides:
 
-**From the slides to the repo.** The talk is a field report: what happened at one company
-(`PRODUCTION`), which this repo cannot reproduce. Where the repo has more:
-
-| slide | read more |
+| slide | in the code |
 |---|---|
-| _The bet: put the meaning in the capability_ | [Capabilities first, agents on top](docs/capability-architecture.md#2--capabilities-first-agents-on-top) · what goes in the tool: [Rich Domain MCP](docs/terminology.md#rich-domain-mcp) · [Design](docs/design.md), measured |
-| _We didn't wait for clean data_ | how the capability tells the agent: [alert vs refusal](docs/terminology.md#alert-vs-refusal) |
-| _One person, one problem, fixed the next day_ · _What got people started_ | [Start with one useful capability](docs/capability-architecture.md#4--start-with-one-useful-capability) · [Adoption is part of the loop](docs/capability-architecture.md#5--adoption-is-part-of-the-loop) · [Ambassador](docs/terminology.md#ambassador) |
-| _What was hard_: one server, many clients | [The cut](docs/terminology.md#the-cut--the-delivered-budget), measured per client ([HD2](evals/results/2026-11-17-host-delivery-retest.json), [HD](evals/results/2026-09-27-host-delivery.json)) · check your own server: [`mcp-compat-check`](.claude/skills/mcp-compat-check/SKILL.md) · build or audit one: [`rich-domain-mcp-server`](.claude/skills/rich-domain-mcp-server/SKILL.md) |
-| _What people build: skills_ · _personal agents_ · _How it all fits together_ | [Skills: the procedure layer](docs/capability-architecture.md#6--skills-the-procedure-layer) · [A skill is a journey](docs/capability-architecture.md#7--a-skill-is-a-journey) |
-| _The analyst's skill, IT's controlled write_ | the human at the right step: [A skill is a journey](docs/capability-architecture.md#7--a-skill-is-a-journey) · the apps in this repo (chart, table, map; the approval form is production only): [MCP Apps](docs/mcp-apps.md) |
-| _An AI-native SDLC_ · _When everybody can build_ | [The engineering multiplier](docs/capability-architecture.md#8--the-engineering-multiplier) · where it leads: [the agent-readable company](docs/capability-architecture.md#9--the-agent-readable-company) |
-| the lines worth quoting | [Quotes & principles](docs/quotes.md#what-production-taught) |
+| _Is this building at risk of overheating?_ · _Knowledge as code_ | the rule [`bp.overheating`](src/domain/best-building-rules.ts#L290), its limit [1.2](src/domain/best-building-rules.ts#L29), the field [`…_tojuli_k`](src/domain/best-field-names.ts#L107-L108) |
+| _Field selection_ · _Summaries_ | `select` and `summaryOnly` in [`get-weather-context-best.ts`](src/tools/get-weather-context-best.ts) |
+| _Compute, don't explain how to compute_ | `spaceHeatingGasM3PerYear` in [`best-building-rules.ts`](src/domain/best-building-rules.ts) |
+| _Let the schema express the real input_ | `huisletter` in [`get-building-profile-best.ts`](src/tools/get-building-profile-best.ts) |
+| _One question, the chart that fits_ | [`chart-guidance.ts`](src/tools/chart-guidance.ts) · [`render-chart-schema-best.ts`](src/tools/render-chart-schema-best.ts) |
+| _Bound is not the same as delivered_ · _Every client drops something different_ | [The cut](docs/terminology.md#the-cut--the-delivered-budget), measured per client: [HD2](evals/results/2026-11-17-host-delivery-retest.json) · [evals §14](evals/README.md#14--where-this-host-drops-what-you-ship--one-table) |
+| _Every question became an eval_ | [`evals/README.md`](evals/README.md) · [the predictions](evals/open-questions.md) |
 
-### VibeKode Utrecht: _Domain knowledge belongs in the MCP server_
+### All talks
 
-The closing slide promised six things. Here they are:
+What each closing slide promised, and where it is now: [`talks/`](talks/README.md).
 
-1. **A skill that runs the loop on your server**: builds a new one or audits an existing one,
-   every rule linked to the run behind it: [Claude Code](.claude/skills/rich-domain-mcp-server/SKILL.md)
-   · [Codex](.codex/skills/rich-domain-mcp-server/SKILL.md)
-2. **A check of what each client drops from it**: reads your server's `tools/list` and scores it
-   against the measured limits of Claude Code, claude.ai, ChatGPT, Codex and Mistral:
-   [Claude Code](.claude/skills/mcp-compat-check/SKILL.md)
-   · [Codex](.codex/skills/mcp-compat-check/SKILL.md)
-3. **The practitioner paper**: [_The Missing Layer_](https://davidgolverdingen.nl/en/the-missing-layer)
-4. **The reference implementation, and the runs behind it**: walked through by WHY / HOW / WHAT in
-   [`docs/reference-implementation.md`](docs/reference-implementation.md); every run, with its
-   registered prediction, in [`evals/`](evals/README.md). The 3.59 from the opening slide, in
-   code: [`bp.overheating`](src/domain/best-building-rules.ts#L290), and
-   [how to try it](#try-it-live)
-5. **thin, rich and best: three MCP servers on the same public API**: [try it live](#try-it-live)
-6. **These slides, as a PDF**: [_Domain knowledge belongs in the MCP server_](talks/domain-knowledge-belongs-in-the-mcp-server-vibekode-2026.pdf)
+| talk | event | slides |
+|---|---|---|
+| **Most MCP servers are empty** | [MCPCon Europe](https://agntconmcpconeu26.sched.com/event/2VmKE) · Amsterdam · 18 Sep 2026 | [PDF](talks/most-mcp-servers-are-empty-mcpcon-europe-2026.pdf) · [slide by slide](talks/most-mcp-servers-are-empty-mcpcon-europe-2026.md) |
+| **Domain knowledge belongs in the MCP server** | [VibeKode](https://vibekode.it/agentic-engineering/domain-knowledge-belongs-in-the-mcp-server/) · Utrecht · 7 Oct 2026 | [PDF](talks/domain-knowledge-belongs-in-the-mcp-server-vibekode-2026.pdf) |
+| **Adoption is the hard part** | [Update Conference](https://prague.updateconference.net/en/2026/schedule/adoption-is-the-hard-part-six-months-of-mcp-in-production-at-an-hvac-company) · Prague · 12 Nov 2026 | [PDF](talks/adoption-is-the-hard-part-update-conference-2026.pdf) |
+| **Your MCP server is an agent interface** | [NDC AI](https://ndc-ai.com/agenda/your-mcp-server-is-an-agent-interface-design-it-as-one) · Oslo · 9 Dec 2026 | [PDF](talks/your-mcp-server-is-an-agent-interface-ndc-ai-oslo-2026.pdf) |
 
-### MCPCon Europe: _Most MCP servers are empty_
-
-The talk the VibeKode one builds on. Its slides:
-[PDF](talks/most-mcp-servers-are-empty-mcpcon-europe-2026.pdf) ·
-[slide by slide](talks/most-mcp-servers-are-empty-mcpcon-europe-2026.md), with what the evals
-changed since. The skill, the paper, the reference implementation and the servers above are the
-ones its closing slide promised.
-
-**What changed since the talk.** The talk said _bound is not the same as delivered_, and marked
-the tool description as reaching the model before the call. Four days later the evals showed that
-on Claude Code only the first **2,048 characters** of a description arrived, and 74% of the rich
-tier's description never did. That line is the host's, and it moves: in September Cowork cut at
-4,096 and claude.ai chat not at all ([HD](evals/results/2026-09-27-host-delivery.json)); in October
-Claude Code moved its cut to 4,096 (16,384 through tool search) ([CC](evals/results/2026-10-26-claude-code-cut-raised.json));
-by November chat and Cowork had merged into one claude.ai at 16,384, and ChatGPT, Codex and Mistral
-deliver the whole description ([HD2](evals/results/2026-11-17-host-delivery-retest.json)). The
-thesis held; what changed is where the knowledge has to go.
-
-- **`rich` is the server from the talk.** Afterwards only its measured defects were fixed, among
-  them a wrong alert removed and one correcting sentence moved inside the cut. The rest is as
-  presented.
-- **`best` is rebuilt from what the evals found.** Use it as the reference.
+Full, up-to-date list: [davidgolverdingen.nl/en/talks](https://davidgolverdingen.nl/en/talks).
 
 ## thin → rich → best
 
@@ -105,9 +73,10 @@ the domain itself, and guesses. Level 1 of the talk's ladder, the API wrapper.
 
 **Rich** is the tier from the talk (levels 2–3): long descriptions, typed schemas, curated alerts.
 Much better, but most of the description never arrived, and one computed alert was confidently
-wrong.
+wrong. Since the talk only its measured defects were fixed (a wrong alert removed, one
+correcting sentence moved inside the cut).
 
-**Best** is what the evals left standing:
+**Best** is rebuilt from what the evals left standing, and is the reference:
 
 - a description head that fits the delivered budget
 - an input schema that can express every valid call
@@ -196,7 +165,7 @@ Then ask each the **same question**:
 
 > _"Is there an overheating risk at Van Beuningenstraat 1 in Rotterdam, 3039WB?"_
 
-The VibeKode talk's opening example. Thin returns `temperatuuroverschrijding: 3.59` and nothing
+The opening example of the VibeKode and NDC AI talks. Thin returns `temperatuuroverschrijding: 3.59` and nothing
 about what it counts, so the model picks a unit, and 3.59 hours or degrees sounds like low risk.
 It is the TOjuli indicator from the label calculation, and the Bbl limit for new dwellings is 1.2.
 Best says so in its response: _"Overheating risk: YES — TOjuli 3.59 is above the 1.2 limit for new
@@ -268,19 +237,6 @@ the measurements stop.
 - [Quotes & principles](docs/quotes.md): the short formulations, each with its evidence status
 - [Capability architecture](docs/capability-architecture.md): the thesis above the interface, with
   stacking, adoption, skills, the engineering multiplier
-
-## Talks
-
-- **Most MCP servers are empty**: [AGNTCon + MCPCon Europe 2026](https://agntconmcpconeu26.sched.com/event/2VmKE)
-  · Amsterdam · Sep 17–18 2026 ([slides, PDF](talks/most-mcp-servers-are-empty-mcpcon-europe-2026.pdf)
-  · [slide by slide](talks/most-mcp-servers-are-empty-mcpcon-europe-2026.md))
-- **Domain knowledge belongs in the MCP server**: [VibeKode Netherlands 2026](https://vibekode.it/agentic-engineering/domain-knowledge-belongs-in-the-mcp-server/)
-  · Utrecht · Oct 7 2026 ([slides, PDF](talks/domain-knowledge-belongs-in-the-mcp-server-vibekode-2026.pdf))
-- **Adoption is the hard part: 8.5 months of MCP in production at an HVAC company**:
-  [Update Conference Prague 2026](https://prague.updateconference.net/en/2026/schedule/adoption-is-the-hard-part-six-months-of-mcp-in-production-at-an-hvac-company)
-  · Prague · Nov 12 2026 ([slides, PDF](talks/adoption-is-the-hard-part-update-conference-2026.pdf))
-
-Full, up-to-date list: [davidgolverdingen.nl/en/talks](https://davidgolverdingen.nl/en/talks).
 
 ## Who built this, and why
 
