@@ -7,7 +7,7 @@ reaches the model.
 > Domain knowledge belongs with the capability that owns the data.
 > Then measure whether it arrives.
 
-Built from eight and a half months of MCP in production at a 350-person Dutch building-services contractor
+Built from nine months of MCP in production at a 350-person Dutch building-services contractor
 ([who and why](#who-built-this-and-why)).
 
 **[Try it live](#try-it-live)** · **[How it's built](docs/reference-implementation.md)** · **[The research](evals/README.md)** · **[The paper](https://davidgolverdingen.nl/en/the-missing-layer)** · **[From a talk?](#if-you-came-from-a-talk)**
@@ -243,10 +243,10 @@ the measurements stop.
 **David Golverdingen**, AI Engineering Lead at Warmtebouw, a 350-person Dutch
 mechanical building-services contractor with a small IT team and no AI department.
 
-There, eighteen custom MCP servers run in production (ERP, estimating, BIM, building automation,
-energy, tickets, product data), with 114 tools and 8 MCP Apps, used mostly by people who are not
-developers. One general-purpose model on top, no agent per domain: _we scaled capabilities, not
-agents_.
+There, 21 custom MCP servers run in production (ERP, estimating, BIM, building automation,
+energy, tickets, product data, IT, fleet, HR), with 154 agent-facing tools and 10 MCP Apps, used
+mostly by people who are not developers. One general-purpose model on top, no agent per domain:
+_we scaled capabilities, not agents_.
 
 Before this: industrial automation from 2007 (PLC, HMI, SCADA), then industrial IT (real-time
 dashboards on OSIsoft PI for energy and manufacturing), then eight years of enterprise frontend.
