@@ -21,7 +21,9 @@ What the terms mean: [Terminology](terminology.md) · what was measured:
 
 Where a line was used in public, the source says where. _MCPCon_ is
 [_Most MCP servers are empty_](../talks/most-mcp-servers-are-empty-mcpcon-europe-2026.md),
-MCPCon Europe 2026.
+MCPCon Europe 2026. _NDC AI Oslo_ is
+[_Your MCP server is an agent interface. Design it as one._](../talks/your-mcp-server-is-an-agent-interface-ndc-ai-oslo-2026.pdf),
+NDC AI Oslo, 9 December 2026.
 
 ---
 
@@ -44,13 +46,20 @@ agent in between, it has nowhere left to go but the capability.
 
 `THESIS` · MCPCon, slide 6
 
+> **Don't blame the model. Fix the server.**
+
+`PRODUCTION` · NDC AI Oslo. A week went into swapping models while the demo kept failing. The fix
+was in the server, and whoever builds the server owns it.
+
 > **"It works" may simply mean the model guessed correctly.**
 
 `MEASURED` · [L2](../.claude/skills/rich-domain-mcp-server/references/evidence.md#content--what-to-ship),
 [Q12](../.claude/skills/rich-domain-mcp-server/references/evidence.md#content--what-to-ship) ·
-MCPCon, slide 6. Opus scored 40/40 on every arm when the fact was inferable from the payload, and
-1–3/10 when it was not. Companion line: _the better the model, the easier it is to hide a bad
-interface._
+MCPCon, slide 6 · NDC AI Oslo. Opus scored 40/40 on every arm when the fact was inferable from the
+payload, and 1–3/10 when it was not. Companion line: _the better the model, the easier it is to
+hide a bad interface._ The builder knows the data and asks questions they already know the answer
+to; a user who doesn't would not notice a wrong number. Part of the
+[error chain](../talks/most-mcp-servers-are-empty-mcpcon-europe-2026.md#7--why-it-works-for-you-and-not-for-them).
 
 > **If the interface is empty, an agent on top of it is a guess with a job title.**
 
@@ -198,7 +207,14 @@ having to report it.
 > **I set out to write better descriptions. Four times out of five, the answer was not a description.**
 
 `PRODUCTION` · the five fixes on MCPCon slide 16 (selective retrieval, summaries, alerts, derived
-values, a write that reports back) mostly changed what the tool does, not what it says.
+values, a write that reports back), plus a sixth from NDC AI Oslo (a field removed), mostly
+changed what the tool does, not what it says.
+
+> **Removing a field because people misread it was not a thing I expected to be doing.**
+
+`PRODUCTION` · NDC AI Oslo. A project-level total margin field kept being read as the project's
+margin, which it is not. `queryIntent` showed it, and the field was taken out rather than
+explained.
 
 ---
 
@@ -218,6 +234,10 @@ the interface can do.
 
 `THESIS` · Companion: _you know you built a real capability when it starts getting reused by
 things you did not build it for._
+
+> **We learned to design for users. Now we design for agents.**
+
+`THESIS` · NDC AI Oslo, closing. See [agent experience (AX)](terminology.md#agent-experience-ax).
 
 > **Make the company agent-readable.**
 

@@ -56,6 +56,8 @@ Rules:
   ids, dates) rarely need anything. Confirm with the field-reading probe
   (`discovery.md`) instead of an eval per field, and record the fields you deliberately leave
   unexplained with a reason (in this repo: `UNCOVERED_BY_DESIGN`).
+- **When a field keeps being misread and no name fixes it, remove it**, as with a project-level
+  total margin field read as the project's margin [U11].
 - Keep names identical across the tools of one server (`latitude`/`longitude` in the input of
   one tool should match what another tool returns, or the RELATED TOOLS chain breaks).
 
@@ -260,7 +262,12 @@ can be **conditional on the record** [delivery.md]. Standard shape:
 - **Compute determinate verdicts** (a threshold crossed, a band, a conversion) and return them
   with `unit`, `basis` and `provenance` — the most model-uniform mechanism measured [L1], and the
   worst failure when wrong [BT]. Return `null` with a `reason` rather than a fallback that mixes
-  scopes.
+  scopes. The server-computed gas estimate scored 20/20 on value and derivation, and every arm
+  that left the arithmetic to the model 2/60 combined [L1]; dividing by the commonly quoted 31.65
+  (MJ/m³) instead of 8.79 kWh/m³ is off by exactly 3.6; and without the constant opus did no
+  better than haiku [L2].
+- **When two fields are misread together, return one derived value that says what it is**,
+  rather than explaining the pair [U9].
 - **Ship the constants the payload lacks** (a calorific value, a boiler efficiency): no model
   reasons its way to them — opus scored 1–3/10 on the gas estimate without the constant [L2].
 - **Ship the data a rule needs, not only the rule** [Q16]: a server-computed reference-period
@@ -280,6 +287,8 @@ can be **conditional on the record** [delivery.md]. Standard shape:
   it may be compared against [BT].
 - **Keep responses under the limit.** Serialize and guard; drop bulk rows with an alert naming
   `select`/`summaryOnly`.
+- **A write returns what it changed**, so the agent does not read it again to check. This applies
+  to write tools; this repo has none (L6) [U10].
 
 **Two-layer enrichment** still applies to the data itself: (1) source-side label joins
 (`CategoryName` next to `CategoryCode`) instead of code tables; (2) derived fields in `transform`
