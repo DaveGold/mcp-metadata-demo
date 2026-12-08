@@ -223,6 +223,9 @@ The ladder from the talk _Most MCP servers are empty_, by who discovers the mean
 
 `thin` is L1; `rich` sits at L2–L3; this repo's render tools are L5. L6 is not in this repo.
 
+Level 4 is less work than level 3, and better grounded: the agent inspects all of the real data,
+and the expert settles only what it could not.
+
 ---
 
 ## The larger thesis
@@ -280,3 +283,17 @@ meaning for a capable general agent to discover, interpret and safely operate th
 _make the company agent-readable._ In the fuller form it also exposes how its people work
 (procedures as skills, operational rhythm as schedules and events), not only what its systems can
 do.
+
+### Agent experience (AX)
+
+The term is Netlify's (early 2025). Here it means what UX meant for a person, applied to an agent:
+
+| | UX | AX |
+|---|---|---|
+| who | a person | an agent |
+| meets | your screens and flows | your agent interface |
+| can do | features | tailor-made tools |
+| understands | labels, help text, training | knowledge and direction, just in time |
+| when it fails | they call support | it guesses |
+
+A thesis, not a measured finding.

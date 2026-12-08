@@ -183,3 +183,6 @@ them can be traced; none is measured, so none can outweigh a result above.
 | U6 | A skill that must run before code changes needs a trigger on the state (the path being edited), in the always-loaded project guide — a trigger on request phrasing misses work handed over from a ticket plan | a production scaffold written from a ticket plan without the skill loaded; fixed by a path-based trigger | experience (one incident) |
 | U7 | What each description block prevents (the table in `metadata.md` §1) | production review of failing calls, block by block | experience |
 | U8 | A server-instructions skeleton ordered by what must survive the budget | production instructions truncated at the 2,048 cut [Q7] (4,096 since Claude Code 2.1.296 [CC]) | experience; the cut itself is measured |
+| U9 | When two fields are misread together, return one derived value that says what it is, rather than explaining the pair | production fields misread as a pair, seen in `queryIntent` | experience |
+| U10 | A write returns what it changed, so the agent does not read it again to check | production write tools (L6; this repo has none) | experience |
+| U11 | When a field keeps being misread and no name fixes it, remove it | a project-level total margin field read as the project's margin, seen in `queryIntent`, then removed | experience (one incident) |

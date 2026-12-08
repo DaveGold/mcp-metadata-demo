@@ -6,6 +6,18 @@ Semantic versions; each release is the git tag `skill-v<version>` in
 sharpens rules; a **patch** fixes wording, links or tooling. Every change to the skill bumps
 `metadata.version` in `SKILL.md` and adds an entry here (CI checks both).
 
+## 1.6.0 — 2026-12-08
+
+Four rules from production, from the NDC AI Oslo talk. None is measured; each carries a `U` tag
+in `evidence.md`.
+
+- `metadata.md` §0: when a field keeps being misread and no name fixes it, remove it [U11].
+- `metadata.md` §4: when two fields are misread together, return one derived value that says
+  what it is [U9]; a write returns what it changed, so the agent does not read it again [U10].
+- `metadata.md` §4: the _compute determinate verdicts_ rule now carries its numbers: 20/20
+  against 2/60 [L1], the 31.65 MJ/m³ divisor off by exactly 3.6, opus no better than haiku
+  without the constant [L2].
+
 ## 1.5.2 — 2026-12-01
 
 Wording only; no rule changes.
