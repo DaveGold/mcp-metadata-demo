@@ -48,7 +48,8 @@ The closing slide promised three things. Here they are:
 | _Is this building at risk of overheating?_ · _Knowledge as code_ | the rule [`bp.overheating`](src/domain/best-building-rules.ts#L290), its limit [1.2](src/domain/best-building-rules.ts#L29), the field [`temperatuuroverschrijding_tojuli_k`](src/domain/best-field-names.ts#L107-L108) |
 | _Field selection_ · _Summaries_ | `select` and `summaryOnly` in [`get-weather-context-best.ts`](src/tools/get-weather-context-best.ts) |
 | _Compute, don't explain how to compute_ | `spaceHeatingGasM3PerYear` in [`best-building-rules.ts`](src/domain/best-building-rules.ts) |
-| _Let the schema express the real input_ | `huisletter` in [`get-building-profile-best.ts`](src/tools/get-building-profile-best.ts) |
+| _Fail with a way to recover_ | the naming error in [`get-weather-context-best.ts`](src/tools/get-weather-context-best.ts#L311) |
+| _What else the evals led to_: a schema for the real input | `huisletter` in [`get-building-profile-best.ts`](src/tools/get-building-profile-best.ts) |
 | _One question, the chart that fits_ | [`chart-guidance.ts`](src/tools/chart-guidance.ts) · [`render-chart-schema-best.ts`](src/tools/render-chart-schema-best.ts) |
 | _Bound is not the same as delivered_ · _Every client drops something different_ | [The cut](docs/terminology.md#the-cut--the-delivered-budget), measured per client: [HD2](evals/results/2026-11-17-host-delivery-retest.json) · [evals §14](evals/README.md#14--where-this-host-drops-what-you-ship--one-table) |
 | _Every question became an eval_ | [`evals/README.md`](evals/README.md) · [the predictions](evals/open-questions.md) |
