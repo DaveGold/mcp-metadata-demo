@@ -47,7 +47,7 @@ The closing slide promised three things. Here they are:
 |---|---|
 | _Is this building at risk of overheating?_ · _Knowledge as code_ | the rule [`bp.overheating`](src/domain/best-building-rules.ts#L290), its limit [1.2](src/domain/best-building-rules.ts#L29), the field [`temperatuuroverschrijding_tojuli_k`](src/domain/best-field-names.ts#L107-L108) |
 | _Field selection_ · _Summaries_ | `select` and `summaryOnly` in [`get-weather-context-best.ts`](src/tools/get-weather-context-best.ts) |
-| _Compute, don't explain how to compute_ | `spaceHeatingGasM3PerYear` in [`best-building-rules.ts`](src/domain/best-building-rules.ts) |
+| _Ship what the record lacks_ | the constant: `spaceHeatingGasM3PerYear` in [`best-building-rules.ts`](src/domain/best-building-rules.ts#L141-L142) · the data: [`reference-period.ts`](src/domain/reference-period.ts#L73), used by [`get-weather-context-best.ts`](src/tools/get-weather-context-best.ts) |
 | _Fail with a way to recover_ | the naming error in [`get-weather-context-best.ts`](src/tools/get-weather-context-best.ts#L311) |
 | _What else the evals led to_: a schema for the real input | `huisletter` in [`get-building-profile-best.ts`](src/tools/get-building-profile-best.ts) |
 | _One question, the chart that fits_ | [`chart-guidance.ts`](src/tools/chart-guidance.ts) · [`render-chart-schema-best.ts`](src/tools/render-chart-schema-best.ts) |
