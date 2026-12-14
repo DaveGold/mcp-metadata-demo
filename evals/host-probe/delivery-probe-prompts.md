@@ -15,7 +15,10 @@ Prompt A first; prompt B in the same chat after A is answered. Score against
   can be tied to the protocol the host actually spoke; record that with the scores. Start it with
   `--modern-only` to refuse 2025-era clients: a host that then fails to connect cannot speak 2026-07-28.
 
-The prompts below work unchanged on both servers.
+The prompts below work unchanged on both servers. Re-measuring a host whose chat history or memory
+holds an earlier run? Start the v2 probe with a fresh `--seed <hex>` and score the answers with
+`score-delivery.mjs --seed <hex>`, which flags codes from the default seed as RECALLED. The claude.ai
+timing re-measurement (HD4) has its own prompts and conditions: `hd4-claudeai-protocol.md`.
 
 ## Prompt A: metadata
 

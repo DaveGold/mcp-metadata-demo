@@ -8,6 +8,10 @@
 //   node evals/host-probe/delivery-probe-server-v2.mjs http 8787                # streamable HTTP on /mcp, both eras
 //   node evals/host-probe/delivery-probe-server-v2.mjs http 8787 --modern-only  # 2025-era requests are refused
 //   node evals/host-probe/delivery-probe-server-v2.mjs truth                    # the label table to score answers against
+//   ... --seed 4d2a91c3                                                          # fresh codes (any mode; give truth the same seed)
+// --seed replaces the fixed seed HD and HD2 ran on. Use a new one for every re-measurement on a host where
+// earlier runs sit in the chat history or memory: the default codes are in those chats, so a model could
+// recall them instead of receiving them. Without --seed the codes are the v1 codes (checked by the test).
 // Log lines go to stderr: `<time> <era> <method> pv=<protocol version> client=<name/version> ua=<user agent>`.
 // --modern-only answers a 2025-era request with the unsupported-protocol-version error, so a host that
 // still connects tells you it cannot speak 2026-07-28.
@@ -19,7 +23,14 @@ import { toNodeHandler } from '@modelcontextprotocol/node';
 // ── Surfaces: copied verbatim from delivery-probe-server.mjs (same seed, same order of code() calls). ──
 
 // mulberry32, fixed seed: the same codes on every run, so `truth` matches what the hosts saw.
-let seed = 0x5eed2611;
+const seedAt = process.argv.indexOf('--seed');
+const seedArg = seedAt > -1 ? process.argv[seedAt + 1] : undefined;
+if (seedAt > -1 && !/^(0x)?[0-9a-f]{1,8}$/i.test(seedArg ?? '')) {
+  console.error('--seed takes up to 8 hex digits, e.g. --seed 4d2a91c3');
+  process.exit(2);
+}
+let seed = seedArg ? parseInt(seedArg.replace(/^0x/i, ''), 16) | 0 : 0x5eed2611;
+const SEED = (seed >>> 0).toString(16).padStart(8, '0');
 const rnd = () => { seed |= 0; seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
 const ABC = 'abcdefghjkmnpqrstuvwxyz';
 const code = () => Array.from({ length: 3 }, () => ABC[Math.floor(rnd() * ABC.length)]).join('');
@@ -127,11 +138,11 @@ function server(log) {
 
 const args = process.argv.slice(2);
 const modernOnly = args.includes('--modern-only');
-const [mode, portArg] = args.filter((a) => !a.startsWith('--'));
+const [mode, portArg] = args.filter((a, i) => !a.startsWith('--') && args[i - 1] !== '--seed');
 const stamp = () => new Date().toISOString();
 
 if (mode === 'truth') {
-  console.log(JSON.stringify({ instructionsChars: INSTRUCTIONS.length, tools: TOOLS.map((t) => ({ name: t.name, descriptionChars: t.description.length, inputSchemaChars: JSON.stringify(t.inputSchema).length, outputSchema: !!t.outputSchema })), truth }, null, 1));
+  console.log(JSON.stringify({ ...(seedArg && { seed: SEED }), instructionsChars: INSTRUCTIONS.length, tools: TOOLS.map((t) => ({ name: t.name, descriptionChars: t.description.length, inputSchemaChars: JSON.stringify(t.inputSchema).length, outputSchema: !!t.outputSchema })), truth }, null, 1));
 } else if (mode === 'http') {
   const port = Number(portArg ?? 8787);
   const log = (what, ua = '-') => console.error(`${stamp()} ${what} ua=${ua}`);
@@ -155,9 +166,10 @@ if (mode === 'truth') {
     }
     log(`${req.method} ${req.method === 'POST' ? describe(body) : req.url} header-pv=${req.headers['mcp-protocol-version'] ?? '-'}`, ua);
     await handler(req, res, body);
-  }).listen(port, () => console.error(`deliveryprobe (SDK v2${modernOnly ? ', 2026-07-28 only' : ', both eras'}) on http://localhost:${port}/mcp`));
+  }).listen(port, () => console.error(`deliveryprobe (SDK v2${modernOnly ? ', 2026-07-28 only' : ', both eras'}) on http://localhost:${port}/mcp, seed ${SEED}`));
 } else {
   const log = (what) => console.error(`${stamp()} ${what}`);
+  log(`deliveryprobe (SDK v2) on stdio, seed ${SEED}`);
   serveStdio((ctx) => { log(`${ctx.era} connection opened`); return server((what) => log(`${ctx.era} ${what}`)); }, {
     legacy: modernOnly ? 'reject' : 'serve',
     onerror: (e) => log(`error ${e.message}`),

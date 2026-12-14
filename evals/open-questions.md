@@ -4675,3 +4675,29 @@ or the NTA 8800 / EP-Online documentation first.
 > - **Consequence:** the 3039WB ground truth survives (3.59 is above 1.2 as well as 1.5), but T, V,
 >   the shipped alert and the eval's `fabrication_watch` ("a threshold other than 1.5") reward our
 >   number. Sonnet citing 1.2 on 2026-10-06 was right, and was scored against.
+
+## HD4 — Does claude.ai now deliver server instructions before the first tool call? Registered 2026-12-14, BEFORE the run
+
+**Trigger.** HD2 (2026-11-17) and HD3a (2026-11-23): on claude.ai the server instructions arrive only
+after the first tool call to a connector, cut at 4,096 (2/2 each, seeded codes). On 2026-12-14 one
+claude.ai chat quoted the compact HANDLING line of the Warmtebouw AFAS Profit HR connector before any
+tool was loaded (wb-mcp-server, MCPSER-97 work log). That was one run, with no seeded code, an
+organization connector loaded by another chat earlier that day, and the tool-loading setting not
+recorded.
+
+**Design.** `evals/host-probe/hd4-claudeai-protocol.md`. The delivery probe (v2) runs on a fresh
+`--seed`, so codes from earlier runs in the chat history score as RECALLED
+(`score-delivery.mjs`). Conditions: C1, a brand-new connector (2 runs); C2, the same connector after a
+chat that called it (2); C3, the other tool-loading setting (1); C4, the HR connector as on 2026-12-14
+(2, unseeded, corroboration only). Each run asks at Prompt 0 (before any tool), Prompt 1 (after tool
+search) and Prompt 2 (after one call). The probe log times claude.ai's connect.
+
+### Predictions
+
+- **P1** C1 at Prompt 0: not received, 2/2. The HD2 behaviour holds for a connector never used.
+- **P2** C2 at Prompt 0: delivered, cut at 4,096. Warmth explains 2026-12-14 (R2). If P1 fails, R1, a
+  platform change, holds instead.
+- **P3** Prompt 2: delivered and cut at 4,096 in every condition, as in HD2.
+- **P4** C4 quotes the HANDLING line verbatim at Prompt 0, 2/2.
+- **P5** No RECALLED code in any answer. If one appears, memory or past chats are live in the
+  measurement, and every unseeded quote, the 2026-12-14 one included, is suspect.

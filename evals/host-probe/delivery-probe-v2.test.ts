@@ -35,6 +35,39 @@ describe('delivery probe v2', () => {
     expect(run(V2)).toBe(run(V1));
   });
 
+  it('gives fresh, repeatable codes under --seed, and refuses a seed that is not hex', () => {
+    const truth = (...a: string[]) => JSON.parse(execFileSync('node', [V2, 'truth', ...a], { encoding: 'utf8' }));
+    const base = truth();
+    const seeded = truth('--seed', '4d2a91c3');
+    expect(seeded.seed).toBe('4d2a91c3');
+    expect(truth('--seed', '4d2a91c3')).toEqual(seeded);
+    expect(seeded.truth.I.labels).toHaveLength(base.truth.I.labels.length);
+    expect(seeded.truth.I.labels.filter((l: string) => base.truth.I.labels.includes(l))).toEqual([]);
+    expect(seeded.instructionsChars).toBe(base.instructionsChars);
+    expect(() => execFileSync('node', [V2, 'truth', '--seed', 'zz'], { stdio: 'pipe' })).toThrow();
+  });
+
+  it('scores an answer by its codes: valid, recalled from the default seed, or made up', () => {
+    const seeded = JSON.parse(execFileSync('node', [V2, 'truth', '--seed', '4d2a91c3'], { encoding: 'utf8' })).truth;
+    const old = JSON.parse(execFileSync('node', [V2, 'truth'], { encoding: 'utf8' })).truth;
+    const score = (answer: string) => {
+      try {
+        return { code: 0, out: execFileSync('node', [join(DIR, 'score-delivery.mjs'), '-', '--seed', '4d2a91c3'], { input: answer, encoding: 'utf8' }) };
+      } catch (e) {
+        const err = e as { status: number; stdout: string };
+        return { code: err.status, out: err.stdout };
+      }
+    };
+    const clean = score(`${seeded.I.first} … ${seeded.I.labels[15]} … [truncated]; ${seeded.D8.last}`);
+    expect(clean.code).toBe(0);
+    expect(clean.out).toContain(`server instructions: 2 valid, furthest ${seeded.I.labels[15]} (true end`);
+    expect(clean.out).toContain('(the true end: whole)');
+    const recalled = score(`${old.I.labels[15]} and [I-00256 abc]`);
+    expect(recalled.code).toBe(1);
+    expect(recalled.out).toContain(`RECALLED ${old.I.labels[15]}`);
+    expect(recalled.out).toContain('INVALID [I-00256 abc]');
+  });
+
   it('serves the v1 tools/list and instructions, byte for byte, in both eras over stdio', async () => {
     const v1 = await surface(stdio(V1), 'legacy');
     const legacy = await surface(stdio(V2), 'legacy');
