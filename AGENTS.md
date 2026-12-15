@@ -23,11 +23,11 @@ TypeScript, ESM, Node 24 or later ([`.nvmrc`](.nvmrc)).
 | [`docs/`](docs/) | design, findings and terminology. `docs/wire/` is generated. |
 | [`talks/`](talks/README.md) | slides from each talk, and what each closing slide promised |
 | [`scripts/`](scripts/) | UI build, live smoke test, wire-view generator, skill version check |
-| `.claude/skills/`, `.codex/skills/` | the skills for Claude Code and Codex: `rich-domain-mcp-server` and `mcp-compat-check` in both, `run-eval` in `.claude/` |
-| `.agents/skills/`, `skills/` | pointers to the skills above, for clients that read those locations (`skills/` is the Agent Plugin location) |
+| `.claude/skills/`, `.codex/skills/`, `skills/` | the skills for Claude Code, Codex and the Agent Plugin: `rich-domain-mcp-server` and `mcp-compat-check` in all three, `run-eval` in `.claude/` |
+| `.agents/skills/` | pointers to the skills above, for clients that read that location |
 | `.claude/agents/`, `.codex/agents/` | one eval subagent per arm (`eval-<arm>`) |
 | [`.skill-local/rich-domain-mcp-server/`](.skill-local/rich-domain-mcp-server/README.md) | this repo's overlays for the `rich-domain-mcp-server` skill |
-| `plugin.json`, `mcp.json` | the [Agent Plugin](https://agent-plugins.org/specification) manifest: the portable skills plus the three hosted servers |
+| `plugin.json`, `mcp.json` | the [Agent Plugin](https://agent-plugins.org/specification) manifest: the skills in `skills/` plus the three hosted servers, named as each server reports itself |
 | `.mcp.json`, `.codex/config.toml` | MCP config for working in this repo: the local stdio server and every hosted eval arm |
 
 ## Commands
@@ -69,8 +69,8 @@ Two kinds, run differently:
 - **Measured arms are byte-frozen.** `src/arms-frozen.test.ts` hashes each arm's `tools/list` and
   server instructions. A diff there means an old result became unreproducible. Re-baseline
   deliberately, with proof in `evals/results/`; never update the snapshot to make CI pass.
-- **Skill copies stay in sync.** `.claude/skills/` and `.codex/skills/` are byte-identical, and
-  the pointers in `.agents/skills/` and `skills/` carry the same frontmatter
+- **Skill copies stay in sync.** `.claude/skills/`, `.codex/skills/` and `skills/` are
+  byte-identical, and the pointers in `.agents/skills/` carry the same frontmatter
   (`src/skill-copies.test.ts`). Any change to `rich-domain-mcp-server` bumps `metadata.version`
   in its `SKILL.md` and adds a `CHANGELOG.md` entry. Links inside a skill stay relative within
   the skill or are GitHub URLs, because the skill is copied into other repos.

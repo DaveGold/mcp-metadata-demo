@@ -1,7 +1,8 @@
 /**
  * The rich-domain-mcp-server and mcp-compat-check skills ship in four places: `.claude/skills`
- * (Claude Code), `.codex/skills` (canonical for Codex), and pointers in `.agents/skills` and in
- * `skills/` (the Agent Plugin location, next to plugin.json). They are
+ * (Claude Code), `.codex/skills` (canonical for Codex), `skills/` (the Agent Plugin location, next
+ * to plugin.json; a full copy, because skill installers copy that folder alone) and a pointer in
+ * `.agents/skills`. They are
  * kept in sync by hand; this test is the drift guard, and it checks that every relative link in
  * the rich-domain skill (evidence files, reference implementation) still resolves.
  */
@@ -12,7 +13,8 @@ import { join, dirname, resolve } from 'node:path';
 const ROOT = resolve(import.meta.dirname, '..');
 const CLAUDE = join(ROOT, '.claude/skills/rich-domain-mcp-server');
 const CODEX = join(ROOT, '.codex/skills/rich-domain-mcp-server');
-const POINTERS = ['.agents/skills', 'skills'].map((d) => `${d}/rich-domain-mcp-server/SKILL.md`);
+const PLUGIN = join(ROOT, 'skills/rich-domain-mcp-server');
+const POINTERS = ['.agents/skills/rich-domain-mcp-server/SKILL.md'];
 
 function files(dir: string): string[] {
   return readdirSync(dir, { recursive: true, withFileTypes: true })
@@ -24,10 +26,13 @@ function files(dir: string): string[] {
 const frontmatter = (s: string) => s.match(/^---\n([\s\S]*?)\n---\n/)?.[1];
 
 describe('rich-domain-mcp-server skill copies', () => {
-  it('.claude and .codex are byte-identical', () => {
-    expect(files(CODEX)).toEqual(files(CLAUDE));
+  it.each([
+    ['.codex', CODEX],
+    ['skills/', PLUGIN],
+  ])('.claude and the %s copy are byte-identical', (_, copy) => {
+    expect(files(copy)).toEqual(files(CLAUDE));
     for (const f of files(CLAUDE))
-      expect(readFileSync(join(CODEX, f), 'utf8'), f).toBe(readFileSync(join(CLAUDE, f), 'utf8'));
+      expect(readFileSync(join(copy, f), 'utf8'), f).toBe(readFileSync(join(CLAUDE, f), 'utf8'));
   });
 
   it.each(POINTERS)('the pointer %s carries the same frontmatter and points at an existing file', (rel) => {
@@ -79,12 +84,16 @@ describe('rich-domain-mcp-server skill copies', () => {
 describe('mcp-compat-check skill copies', () => {
   const claude = join(ROOT, '.claude/skills/mcp-compat-check');
   const codex = join(ROOT, '.codex/skills/mcp-compat-check');
-  const pointers = ['.agents/skills', 'skills'].map((d) => `${d}/mcp-compat-check/SKILL.md`);
+  const plugin = join(ROOT, 'skills/mcp-compat-check');
+  const pointers = ['.agents/skills/mcp-compat-check/SKILL.md'];
 
-  it('.claude and .codex are byte-identical', () => {
-    expect(files(codex)).toEqual(files(claude));
+  it.each([
+    ['.codex', codex],
+    ['skills/', plugin],
+  ])('.claude and the %s copy are byte-identical', (_, copy) => {
+    expect(files(copy)).toEqual(files(claude));
     for (const f of files(claude))
-      expect(readFileSync(join(codex, f), 'utf8'), f).toBe(readFileSync(join(claude, f), 'utf8'));
+      expect(readFileSync(join(copy, f), 'utf8'), f).toBe(readFileSync(join(claude, f), 'utf8'));
   });
 
   it.each(pointers)('the pointer %s carries the same frontmatter and points at an existing file', (rel) => {

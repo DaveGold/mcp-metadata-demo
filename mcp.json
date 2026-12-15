@@ -1,11 +1,11 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
   "mcpServers": {
-    "metadata-demo-thin": {
+    "metadata-demo-minimal": {
       "type": "streamable-http",
       "url": "https://europe-west4-mcp-metadata-demo.cloudfunctions.net/mcpThin"
     },
-    "metadata-demo-rich": {
+    "metadata-demo": {
       "type": "streamable-http",
       "url": "https://europe-west4-mcp-metadata-demo.cloudfunctions.net/mcp"
     },
