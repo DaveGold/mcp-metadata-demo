@@ -9,6 +9,9 @@ skill reads at fixed points.
    if you use Codex) and record the commit or tag you took. Pin a tag (`skill-v1.1.0`, …) rather
    than `main`. `metadata.version` in `SKILL.md` says which version a copy is, and the skill's
    `CHANGELOG.md` says what changed; every change to the skill bumps it and is released as a tag.
+   The [`skills`](https://github.com/vercel-labs/skills) CLI does the copy for you
+   (`npx skills add DaveGold/mcp-metadata-demo --skill rich-domain-mcp-server`), but it takes
+   `main`, so record the `metadata.version` it installed.
 2. **Create `.skill-local/rich-domain-mcp-server/` at your repo root**, starting from the skill's
    [`local-template/`](../.claude/skills/rich-domain-mcp-server/local-template/README.md). One
    overlay per document, same file name; `README.md` overlays `SKILL.md` and is read first. Keep
