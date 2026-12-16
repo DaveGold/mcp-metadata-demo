@@ -6,6 +6,17 @@ Semantic versions; each release is the git tag `skill-v<version>` in
 sharpens rules; a **patch** fixes wording, links or tooling. Every change to the skill bumps
 `metadata.version` in `SKILL.md` and adds an entry here (CI checks both).
 
+## 1.6.1 — 2026-12-16
+
+Wording only; no rule changes.
+
+- `SKILL.md` frontmatter: the `description` is cut from 1,098 to 1,020 characters, inside the
+  1,024 the [Agent Skills specification](https://agentskills.io/specification) allows. Agent
+  Plugin clients skip a skill that breaks that limit. The opening clause is tighter, the
+  parenthesis on where guidance arrives no longer lists what does not arrive (the body covers
+  it), and "decide where discovered knowledge should be written down" is now "decide where
+  discovered knowledge belongs". Every trigger phrase is kept.
+
 ## 1.6.0 — 2026-12-08
 
 Four rules from production, from the NDC AI Oslo talk. None is measured; each carries a `U` tag
