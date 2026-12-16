@@ -104,3 +104,35 @@ describe('mcp-compat-check skill copies', () => {
     expect(target && existsSync(resolve(dirname(path), target))).toBe(true);
   });
 });
+
+describe('skill frontmatter follows the Agent Skills specification', () => {
+  // https://agentskills.io/specification: `name` 1-64 characters, lowercase letters, digits and
+  // single hyphens, equal to the folder name; `description` 1-1024 characters. Agent Plugin clients
+  // skip a skill that breaks either rule, and the folded YAML below is easy to grow past the limit.
+  const SKILLS = join(ROOT, '.claude/skills');
+
+  /** The `description` value: a plain scalar, or a `>-` folded block joined with single spaces. */
+  const description = (fm: string) => {
+    const m = fm.match(/^description:[ \t]*(.*)$/m);
+    if (!m) return undefined;
+    if (m[1] !== '>-') return /^[|>]/.test(m[1]) ? undefined : m[1].trim();
+    const lines: string[] = [];
+    for (const line of fm.slice(m.index! + m[0].length + 1).split('\n')) {
+      if (!/^\s+\S/.test(line)) break;
+      lines.push(line.trim());
+    }
+    return lines.join(' ');
+  };
+
+  it.each(readdirSync(SKILLS))('%s', (skill) => {
+    const fm = frontmatter(readFileSync(join(SKILLS, skill, 'SKILL.md'), 'utf8')) ?? '';
+    const name = fm.match(/^name:[ \t]*(\S+)[ \t]*$/m)?.[1];
+    expect(name).toBe(skill);
+    expect(name!.length).toBeLessThanOrEqual(64);
+    expect(name).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/);
+    const text = description(fm);
+    expect(text, 'description must be a plain scalar or a >- folded block').toBeDefined();
+    expect(text!.length).toBeGreaterThan(0);
+    expect(text!.length, `${skill} description length`).toBeLessThanOrEqual(1024);
+  });
+});
