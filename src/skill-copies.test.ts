@@ -105,6 +105,22 @@ describe('mcp-compat-check skill copies', () => {
   });
 });
 
+describe('run-eval skill copies', () => {
+  const claude = join(ROOT, '.claude/skills/run-eval');
+  const agents = join(ROOT, '.agents/skills/run-eval');
+
+  it('.claude and the .agents copy are byte-identical', () => {
+    expect(files(agents)).toEqual(files(claude));
+    for (const f of files(claude))
+      expect(readFileSync(join(agents, f), 'utf8'), f).toBe(readFileSync(join(claude, f), 'utf8'));
+  });
+
+  // It drives this repo's own evals, so the skills CLI must not offer it to other repos.
+  it('is marked internal', () => {
+    expect(frontmatter(readFileSync(join(claude, 'SKILL.md'), 'utf8'))).toMatch(/^metadata:\n  internal: true$/m);
+  });
+});
+
 describe('skill frontmatter follows the Agent Skills specification', () => {
   // https://agentskills.io/specification: `name` 1-64 characters, lowercase letters, digits and
   // single hyphens, equal to the folder name; `description` 1-1024 characters. Agent Plugin clients
