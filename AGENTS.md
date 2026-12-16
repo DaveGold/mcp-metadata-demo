@@ -28,6 +28,7 @@ TypeScript, ESM, Node 24 or later ([`.nvmrc`](.nvmrc)).
 | `.claude/agents/`, `.codex/agents/` | one eval subagent per arm (`eval-<arm>`) |
 | [`.skill-local/rich-domain-mcp-server/`](.skill-local/rich-domain-mcp-server/README.md) | this repo's overlays for the `rich-domain-mcp-server` skill |
 | `plugin.json`, `mcp.json` | the [Agent Plugin](https://agent-plugins.org/specification) manifest: the skills in `skills/` plus the three hosted servers, named as each server reports itself |
+| `server.json` | the [MCP Registry](https://registry.modelcontextprotocol.io) entry for the best tier, `nl.davidgolverdingen/metadata-demo-best`; its `version` follows `package.json` (`src/registry-manifest.test.ts`) |
 | `.mcp.json`, `.codex/config.toml` | MCP config for working in this repo: the local stdio server and every hosted eval arm |
 
 ## Commands
