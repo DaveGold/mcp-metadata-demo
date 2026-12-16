@@ -38,7 +38,8 @@ The closing slide promised three things. Here they are:
 2. **A skill with best practices**: builds a new server or audits an existing one, every rule
    linked to the run behind it: [Claude Code](.claude/skills/rich-domain-mcp-server/SKILL.md) ·
    [Codex](.codex/skills/rich-domain-mcp-server/SKILL.md). For _Every client drops something
-   different_, check your own server: [`mcp-compat-check`](.claude/skills/mcp-compat-check/SKILL.md)
+   different_, check your own server: [`mcp-compat-check`](.claude/skills/mcp-compat-check/SKILL.md).
+   To install them in your own repo: `npx skills add DaveGold/mcp-metadata-demo`
 3. **Code examples**: the `best` server, walked through in
    [`docs/reference-implementation.md`](docs/reference-implementation.md), and
    [live](#try-it-live) next to `thin`. The code on the slides:
@@ -211,6 +212,15 @@ comparison: [`docs/live-demo.md`](docs/live-demo.md).
 · [Codex](.codex/skills/rich-domain-mcp-server/SKILL.md)), then the
 [reference implementation](docs/reference-implementation.md). To use the skill in your own repo,
 unchanged, with your own knowledge plugged in: [`docs/using-the-skill.md`](docs/using-the-skill.md).
+To install the skills with the [`skills`](https://github.com/vercel-labs/skills) CLI, which
+lists them to pick from (`--skill rich-domain-mcp-server` installs just that one):
+
+```bash
+npx skills add DaveGold/mcp-metadata-demo
+```
+
+The CLI reports anonymous install counts to [skills.sh](https://skills.sh);
+`DISABLE_TELEMETRY=1` turns that off.
 To run or deploy this repo:
 [`docs/running.md`](docs/running.md). The three self-describing MCP Apps (chart, table, map):
 [`docs/mcp-apps.md`](docs/mcp-apps.md).
