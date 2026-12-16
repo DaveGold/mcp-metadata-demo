@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "nl.davidgolverdingen/metadata-demo-best",
+  "title": "MCP metadata demo: best tier",
+  "description": "Dutch building data (BAG, EP-Online) with eval-backed tool metadata. Free, no API key.",
+  "version": "2.1.0",
+  "websiteUrl": "https://davidgolverdingen.nl/en/mcp",
+  "repository": {
+    "url": "https://github.com/DaveGold/mcp-metadata-demo",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://europe-west4-mcp-metadata-demo.cloudfunctions.net/mcpBest"
+    }
+  ]
+}
