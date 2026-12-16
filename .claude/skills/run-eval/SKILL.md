@@ -1,6 +1,8 @@
 ---
 name: run-eval
 description: Run the eval set in evals/questions.json against the arm servers (thin/words/rich, or opaque/opaque-words) and score the results. Use when asked to run the eval, score an arm, compare arms or models on the building-profile eval, or reproduce the numbers for the talk.
+metadata:
+  internal: true
 ---
 
 # Run the eval

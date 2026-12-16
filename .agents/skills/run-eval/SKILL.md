@@ -1,6 +1,8 @@
 ---
 name: run-eval
 description: Run the eval set in evals/questions.json against the arm servers (thin/words/rich, or opaque/opaque-words) and score the results. Use when asked to run the eval, score an arm, compare arms or models on the building-profile eval, or reproduce the numbers for the talk.
+metadata:
+  internal: true
 ---
 
 # Run the eval
@@ -14,7 +16,7 @@ description: Run the eval set in evals/questions.json against the arm servers (t
 
    The agent list is NOT a proxy for this, and treating it as one will waste a
    whole run. Observed on 2026-09-21: after `eval-inline` was added mid-session,
-   the harness picked up the new **agent** from `.Codex/agents/` and announced it
+   the harness picked up the new **agent** from `.claude/agents/` and announced it
    as available, while the **MCP server stayed unconnected**. Spawning that agent
    would have produced a subagent with zero tools, declining every question — a
    run that looks like a result and is an artefact of the harness.
@@ -50,7 +52,7 @@ description: Run the eval set in evals/questions.json against the arm servers (t
 
    **A way round it, used for Q15/Q15b on 2026-09-23.** A session that cannot
    reach an arm can still run it: start a fresh headless session per wave from
-   Bash (`Codex -p "<spawn these N Agent calls, foreground, with this exact
+   Bash (`claude -p "<spawn these N Agent calls, foreground, with this exact
    prompt>" --allowedTools "Agent,ToolSearch,mcp__eval-<arm>,..."`, run in the
    worktree). It loads the CURRENT `.mcp.json` when it starts. It is also the only
    way to control the host's description cap per run: the environment it starts
@@ -61,7 +63,7 @@ description: Run the eval set in evals/questions.json against the arm servers (t
    of a batch on the same kind of parent session.
 
    **Two more host and server limits, found in Q9 (2026-09-23).** (a) A tool result
-   over Codex's MCP output limit (~25k tokens; a 79k-char full-year weather call is
+   over Claude Code's MCP output limit (~25k tokens; a 79k-char full-year weather call is
    over it) is REPLACED by a "saved to file" notice. The subagent never sees the payload,
    and it cannot read the file. Check result sizes in the subagent transcript before you
    build a design on a large response. (b) The hosted endpoint rate-limits at 30
@@ -70,7 +72,7 @@ description: Run the eval set in evals/questions.json against the arm servers (t
    result as NO_RECORD, not as model behaviour.
 
    **Four more, found in Q19 (2026-09-24).** The portable harness in
-   `.Codex/skills/rich-domain-mcp-server/references/harness/` handles them:
+   `.claude/skills/rich-domain-mcp-server/references/harness/` handles them:
    - (a) A headless parent can spawn its Agent calls BEFORE an MCP server connects. The host then
      refuses the tool-less subagent, and the run is missing. Make one ToolSearch `select:` call for
      every arm's tool first.
