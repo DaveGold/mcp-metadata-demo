@@ -6,6 +6,7 @@ talks/
 .claude/
 .codex/
 .agents/
+skills/
 dist/
 build/
 coverage/

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "mcp-metadata-demo",
+  "version": "1.0.0",
+  "description": "Skills for building and auditing rich-domain MCP servers (rich-domain-mcp-server, mcp-compat-check), plus three hosted demo MCP servers over public Dutch building data at the thin, rich and best tiers. Companion to the paper 'The Missing Layer'. The servers are public and rate-limited: every call's queryIntent is stored and readable by anyone through get_tool_call_log, so do not put anything private in it.",
+  "author": {
+    "name": "David Golverdingen",
+    "url": "https://davidgolverdingen.nl/en"
+  },
+  "homepage": "https://davidgolverdingen.nl/en/the-missing-layer",
+  "repository": "https://github.com/DaveGold/mcp-metadata-demo",
+  "license": "MIT",
+  "keywords": ["mcp", "mcp-server", "skills", "tool-metadata", "context-engineering", "evals"]
+}
