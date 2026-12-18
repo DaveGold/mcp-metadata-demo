@@ -1,5 +1,7 @@
 # Eval set — does the metadata layer change what the agent does?
 
+By David Golverdingen, author of [The Missing Layer](https://davidgolverdingen.nl/en/the-missing-layer).
+
 Ten questions against Dutch building data (BAG + EP-Online), asked of the same
 server deployed at different metadata tiers. Same data, same questions — the
 arms differ only in how much the tool explains itself.

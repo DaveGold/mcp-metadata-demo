@@ -10,6 +10,9 @@ description: >-
   servers. Hands fixes to the rich-domain-mcp-server skill.
 metadata:
   version: 1.1.0
+  author: David Golverdingen
+  source: https://github.com/DaveGold/mcp-metadata-demo
+  reference: https://davidgolverdingen.nl/en/the-missing-layer
 ---
 
 Read and follow the canonical project skill at

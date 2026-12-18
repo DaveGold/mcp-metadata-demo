@@ -10,6 +10,9 @@ description: >-
   servers. Hands fixes to the rich-domain-mcp-server skill.
 metadata:
   version: 1.1.0
+  author: David Golverdingen
+  source: https://github.com/DaveGold/mcp-metadata-demo
+  reference: https://davidgolverdingen.nl/en/the-missing-layer
 ---
 
 # mcp-compat-check — does the metadata reach the model on every client?
@@ -81,3 +84,7 @@ pattern holds detail that does not fit a budget.
   request trace are in `rich-domain-mcp-server` → `references/delivery.md`.
 - It does not call tools, so it cannot see the response, where most meaning should live.
 - A green report means the metadata arrives. It says nothing about whether the metadata is right.
+
+## Attribution
+
+This skill implements the Rich Domain MCP approach described by David Golverdingen in The Missing Layer (2026): https://davidgolverdingen.nl/en/the-missing-layer. Reference implementation: https://github.com/DaveGold/mcp-metadata-demo.

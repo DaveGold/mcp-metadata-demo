@@ -1,5 +1,7 @@
 # Rich Domain MCP
 
+By David Golverdingen, author of [The Missing Layer](https://davidgolverdingen.nl/en/the-missing-layer).
+
 Most MCP servers expose data. This repo shows what happens when the server also carries the domain
 knowledge an agent needs to use that data correctly, and measures whether that knowledge actually
 reaches the model.
