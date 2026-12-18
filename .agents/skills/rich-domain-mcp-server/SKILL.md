@@ -13,7 +13,10 @@ description: >-
   Also triggers on "the agent picks the wrong tool", "the agent misreads this field", "the agent
   ignores the description", user-feedback triage, and tool-call-log pattern analysis.
 metadata:
-  version: 1.6.1
+  version: 1.6.2
+  author: David Golverdingen
+  source: https://github.com/DaveGold/mcp-metadata-demo
+  reference: https://davidgolverdingen.nl/en/the-missing-layer
 ---
 
 Read and follow the canonical project skill at

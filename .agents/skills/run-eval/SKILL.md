@@ -3,6 +3,9 @@ name: run-eval
 description: Run the eval set in evals/questions.json against the arm servers (thin/words/rich, or opaque/opaque-words) and score the results. Use when asked to run the eval, score an arm, compare arms or models on the building-profile eval, or reproduce the numbers for the talk.
 metadata:
   internal: true
+  author: David Golverdingen
+  source: https://github.com/DaveGold/mcp-metadata-demo
+  reference: https://davidgolverdingen.nl/en/the-missing-layer
 ---
 
 # Run the eval
@@ -366,3 +369,7 @@ Then state plainly whether the result matches `_the_rule` in questions.json:
 semantics handle interpretation, classification, prevention and refusal; recipes
 are needed only for derived numbers. **A result that contradicts the rule is the
 interesting one** — report it, do not smooth it.
+
+## Attribution
+
+David Golverdingen wrote this skill to run the evals of the companion repository of The Missing Layer (2026): https://davidgolverdingen.nl/en/the-missing-layer. Source: https://github.com/DaveGold/mcp-metadata-demo.

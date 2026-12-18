@@ -6,6 +6,16 @@ Semantic versions; each release is the git tag `skill-v<version>` in
 sharpens rules; a **patch** fixes wording, links or tooling. Every change to the skill bumps
 `metadata.version` in `SKILL.md` and adds an entry here (CI checks both).
 
+## 1.6.2 — 2026-12-18
+
+Attribution only; no rule changes.
+
+- `SKILL.md` frontmatter: `metadata` now carries `author`, `source` (this repository) and
+  `reference` (_The Missing Layer_), so a copy of the skill installed elsewhere still says where it
+  comes from.
+- `SKILL.md` ends with an *Attribution* section that names the approach, the paper and the
+  reference implementation.
+
 ## 1.6.1 — 2026-12-16
 
 Wording only; no rule changes.

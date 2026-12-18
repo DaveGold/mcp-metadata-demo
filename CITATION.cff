@@ -9,8 +9,8 @@ authors:
 repository-code: 'https://github.com/DaveGold/mcp-metadata-demo'
 url: 'https://davidgolverdingen.nl/en/the-missing-layer'
 license: MIT
-version: 2.0.0
-date-released: 2026-09-24
+version: 2.1.0
+date-released: 2026-11-23
 keywords:
   - Rich Domain MCP
   - Introspective Context Engineering for MCP
@@ -18,6 +18,14 @@ keywords:
   - MCP
   - agent-facing capabilities
   - evals
+preferred-citation:
+  type: report
+  title: 'The Missing Layer: Why AI on Enterprise Data Might Fail, and a Pattern That Could Fix It'
+  authors:
+    - family-names: Golverdingen
+      given-names: David
+  year: 2026
+  url: 'https://davidgolverdingen.nl/en/the-missing-layer'
 references:
   - type: report
     title: 'The Missing Layer: Why AI on Enterprise Data Might Fail, and a Pattern That Could Fix It'
