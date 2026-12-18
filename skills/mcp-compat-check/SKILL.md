@@ -87,4 +87,4 @@ pattern holds detail that does not fit a budget.
 
 ## Attribution
 
-This skill implements the Rich Domain MCP approach described by David Golverdingen in The Missing Layer (2026): https://davidgolverdingen.nl/en/the-missing-layer. Reference implementation: https://github.com/DaveGold/mcp-metadata-demo.
+David Golverdingen wrote this skill for the companion repository of The Missing Layer (2026): https://davidgolverdingen.nl/en/the-missing-layer. The client limits it checks against were measured there: https://github.com/DaveGold/mcp-metadata-demo.

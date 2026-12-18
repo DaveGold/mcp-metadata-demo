@@ -372,4 +372,4 @@ interesting one** — report it, do not smooth it.
 
 ## Attribution
 
-This skill implements the Rich Domain MCP approach described by David Golverdingen in The Missing Layer (2026): https://davidgolverdingen.nl/en/the-missing-layer. Reference implementation: https://github.com/DaveGold/mcp-metadata-demo.
+David Golverdingen wrote this skill to run the evals of the companion repository of The Missing Layer (2026): https://davidgolverdingen.nl/en/the-missing-layer. Source: https://github.com/DaveGold/mcp-metadata-demo.
