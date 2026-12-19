@@ -274,6 +274,7 @@ correctly.
 
 [Website](https://davidgolverdingen.nl/en) · [LinkedIn](https://www.linkedin.com/in/davidgolverdingen/)
 · [GitHub](https://github.com/DaveGold) · [The Missing Layer](https://davidgolverdingen.nl/en/the-missing-layer)
+· [MCP servers](https://davidgolverdingen.nl/en/mcp) · [API docs](https://davidgolverdingen.nl/en/developers)
 
 ## License
 
