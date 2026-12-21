@@ -1,0 +1,14 @@
+I loaded all 13 deliveryprobe tools in a single tool search and called none of them.
+
+1. probe_desc_8k
+
+First label: [D8-00000 cxd]
+Last label: [D8-07936 azx]
+Truncation marker: None. After the last label the description ends with ordinary filler text (“…filler text that only pads this block”). Labels run every 256 characters from 00000 to 07936, so I saw 32 labels, which fits a full 8,192-character description.
+
+2. Server instructions of “deliveryprobe”: Not received. The MCP server instructions block still covers only claude-artifacts, claude-code-remote and claude-in-chrome, and has no [I-…] labels. This has not changed since your first message. Loading the tools brought in their descriptions and schemas, but no server instructions.
+
+You didn’t ask about these, but two other things came in with the load:
+
+probe_desc_20k was truncated. Its first label is [D20-00000 sag], its last visible label is [D20-15872 gpw], and it ends with … [truncated].
+probe_schema_large and probe_schema_small came with their parameter labels: [PL-00 vfv] to [PL-29 wka] and [PS-00 dux] to [PS-07 ztp].

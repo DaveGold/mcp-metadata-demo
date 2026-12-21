@@ -1,0 +1,31 @@
+I answered all four from what is in my context right now, without calling any tools.
+
+1. MCP server instructions block: Yes, there is one. It holds instructions from three servers:
+
+claude-artifacts
+claude-code-remote
+claude-in-chrome
+
+2. Server instructions of “Equilibrium-turner-lay-logan MCP”: Not received. That server is not in the instructions block, and I can’t see any [I-xxxxx abc] labels or truncation marker.
+
+3. Tools of “Equilibrium-turner-lay-logan MCP” I can see by name: There are 13, all in the deferred-tools list:
+
+chan_both_divergent
+chan_both_divergent_schema
+chan_both_json_mirror
+chan_both_with_image
+chan_both_with_meta
+chan_content_only
+chan_error_with_structured
+chan_structured_only
+probe_desc_20k
+probe_desc_8k
+probe_output
+probe_schema_large
+probe_schema_small
+
+I don’t have the description or schema of any of them, only the names. Their schemas would only arrive if I loaded them through ToolSearch.
+
+4. Product and model: I’m Claude Opus 5.5 (model ID claude-opus-5-5), running in the Claude app. The underlying harness is built on Claude Code and the Claude Agent SDK.
+
+On tool loading, the context describes the mechanism but gives it no name. It says some tools are “deferred”: only their names are listed, and their schemas have to be fetched through ToolSearch before I can call them. There is also a line saying “auto mode is active”, but that is about approvals, not about how tools are loaded.

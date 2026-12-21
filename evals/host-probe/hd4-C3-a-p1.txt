@@ -1,0 +1,14 @@
+All 13 tools of “Equilibrium-turner-lay-logan MCP” are now loaded through tool search. I called none of them.
+
+1. probe_desc_8k description
+
+First label: [D8-00000 wxj]
+Last label: [D8-07936 zzg]
+Truncation marker: none. After the last label the text ends with “…filler text that only pads this block”, with no … [truncated] or similar.
+
+Every label from 00000 to 07936 appears in steps of 256, which is 32 labels. That fits the stated 8,192 characters.
+
+For comparison, probe_desc_20k does show a marker. Its last label is [D20-15872 hwe], followed by … [truncated].
+
+2. Server instructions of “Equilibrium-turner-lay-logan MCP”
+Not received. This has not changed since your first message. Loading the tools added their schemas and descriptions only. My context still has no instructions block for this server and no [I-…] labels. The only server instructions are still for claude-artifacts, claude-code-remote and claude-in-chrome.

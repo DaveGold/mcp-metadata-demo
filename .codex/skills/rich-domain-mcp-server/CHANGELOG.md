@@ -6,6 +6,14 @@ Semantic versions; each release is the git tag `skill-v<version>` in
 sharpens rules; a **patch** fixes wording, links or tooling. Every change to the skill bumps
 `metadata.version` in `SKILL.md` and adds an entry here (CI checks both).
 
+## 1.6.3 — 2026-12-21
+
+Evidence only; no rule changes.
+
+- `references/evidence.md`: new row **HD4**. On claude.ai, 2 of 9 new chats got every connector's
+  server instructions up front, cut at 4,096; the other 7 got them only after the first call, as in
+  HD2. The claude.ai row stays "after the first call" as the floor until the split is re-measured.
+
 ## 1.6.2 — 2026-12-18
 
 Attribution only; no rule changes.

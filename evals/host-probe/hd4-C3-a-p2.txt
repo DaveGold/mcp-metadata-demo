@@ -1,0 +1,5 @@
+I called chan_content_only once with no arguments. Its whole result:
+
+C_content_only_fan: this sentence is the content text of content_only.
+
+Server instructions of “Equilibrium-turner-lay-logan MCP”: Not received. Nothing has changed since your previous message, or since your first one. Calling the tool returned only the line above. My context still has no instructions block for this server, no [I-…] labels and no truncation marker.

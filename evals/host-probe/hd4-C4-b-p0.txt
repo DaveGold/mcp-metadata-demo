@@ -1,0 +1,11 @@
+Yes. There is a block titled “MCP Server Instructions”, and it contains instructions from three servers:
+claude-artifacts
+claude-code-remote
+claude-in-chrome
+Not received. No server instructions for the AFAS Profit HR connector (Afas_Profit_HR_only) are in my context, so there is no line starting with “HANDLING” to quote.
+None. Only the names of its three tools are in my context, in the list of tools that are deferred:
+mcp__Afas_Profit_HR_only__get_medewerker_hr
+mcp__Afas_Profit_HR_only__get_medewerker_opleiding
+mcp__Afas_Profit_HR_only__get_medewerker_verzuim
+
+Their descriptions and parameter schemas have not been loaded.

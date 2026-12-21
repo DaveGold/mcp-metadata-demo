@@ -4676,7 +4676,7 @@ or the NTA 8800 / EP-Online documentation first.
 >   the shipped alert and the eval's `fabrication_watch` ("a threshold other than 1.5") reward our
 >   number. Sonnet citing 1.2 on 2026-10-06 was right, and was scored against.
 
-## HD4 — Does claude.ai now deliver server instructions before the first tool call? Registered 2026-12-14, BEFORE the run
+## HD4 — Does claude.ai now deliver server instructions before the first tool call? Registered 2026-12-14, BEFORE the run · RAN 2026-12-21: inconclusive, per-chat up-front delivery
 
 **Trigger.** HD2 (2026-11-17) and HD3a (2026-11-23): on claude.ai the server instructions arrive only
 after the first tool call to a connector, cut at 4,096 (2/2 each, seeded codes). On 2026-12-14 one
@@ -4701,3 +4701,30 @@ search) and Prompt 2 (after one call). The probe log times claude.ai's connect.
 - **P4** C4 quotes the HANDLING line verbatim at Prompt 0, 2/2.
 - **P5** No RECALLED code in any answer. If one appears, memory or past chats are live in the
   measurement, and every unseeded quote, the 2026-12-14 one included, is suspect.
+
+### Result (2026-12-21)
+
+`evals/results/2026-12-21-hd4-claudeai-instructions-timing.json`; answers and scores in
+`evals/host-probe/hd4-*.txt`, probe logs `hd4-5d402c88.log` and `hd4-f9015939.log`.
+
+- **P1 failed (1 of 2).** C1-a: not received at Prompt 0. C1-b: delivered up front, cut at 4,096.
+- **P2 failed (0/2).** C2 at Prompt 0: not received in both runs.
+- **P3 held in 4 of 5 chats.** After the first call the instructions arrived, cut at 4,096. C1-b had them already. C3 got
+  none, even after the call.
+- **P4 failed in C4 (0/2), held where the block came up front.** X-2, an extra chat whose block arrived up front, quoted
+  the HANDLING line verbatim.
+- **P5 held.** No RECALLED code. The only INVALID label is the prompt's own example `[I-00000 abc]`, echoed back.
+
+**Reading.** The registered table says inconclusive, and none of R1–R3 fits as stated. In 2 of 9 new chats (C1-b, X-2),
+the instructions of *every* connector were there before any tool call: 29 servers, each cut at 4,096. In the other 7
+chats the block held only the 3 built-in servers. A cold connector delivered while warm ones did not, so R2 (warmth) is
+out. The probe got no request at chat start in any run, so the up-front copy is the one claude.ai stored at connect.
+This looks like a per-chat rollout of "instructions up front", running next to the HD2 behaviour. It also explains
+2026-12-14: that quote was most likely a real delivery (R1 in part), not a recall (R3).
+
+**Consequence.** The skill's claude.ai row stays "after the first call" as the floor. Re-measure the split over more
+fresh chats, ideally on different days, before changing `delivery.md` or `SKILL.md`. The budget does not move.
+
+**Deviations.** The second probe connector was named "Equilibrium-turner-lay-logan MCP", so the C1-b to X-2 prompts used
+that name. Memory and Reference past chats were not recorded. C3 had one run: "Tools al geladen" did not pre-load the
+probe's tools.

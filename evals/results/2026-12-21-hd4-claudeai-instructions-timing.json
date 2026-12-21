@@ -1,0 +1,119 @@
+{
+  "_comment": "HD4: when does claude.ai deliver server instructions? Run on 2026-12-21 per evals/host-probe/hd4-claudeai-protocol.md (registered 2026-12-14, predictions P1-P5 in evals/open-questions.md, HD4). Driven by Claude in Chrome on claude.ai web; the connector was added and removed by the user (Claude in Chrome may not open claude.ai Settings/Customize). Delivery probe v2, two fresh seeds (one per C1 run), Cloudflare quick tunnels. Every answer was copied verbatim from the page into evals/host-probe/hd4-<condition>-<run>-p<prompt>.txt and scored with score-delivery.mjs against the seed's truth. Two extra Prompt-0 runs (X-1, X-2) were added because C1 came out mixed, as the protocol's decision table asks; X-2 also got the C4 HANDLING question as a follow-up.",
+  "date": "2026-12-21",
+  "probe": {
+    "server": "evals/host-probe/delivery-probe-server-v2.mjs (SDK v2, both eras)",
+    "seeds": {
+      "5d402c88": "C1-a, C2-a; connector named 'deliveryprobe'; log evals/host-probe/hd4-5d402c88.log",
+      "f9015939": "C1-b, C2-b, C3-a, X-1, X-2; the connector was re-added under the name 'Equilibrium-turner-lay-logan MCP' (the user's choice), so the prompts named that connector instead of 'deliveryprobe'; log evals/host-probe/hd4-f9015939.log"
+    },
+    "protocol_era": "2026-07-28 for everything in a chat (server/discover, tools/list, tools/call); a 2025 initialize (pv=2025-11-25, client Anthropic/1.0.0, python-httpx) only at connector add, as in HD3a",
+    "unused_seed": "62520466 was started on 2026-12-14 but never reached claude.ai (Chrome not connected); its log was discarded"
+  },
+  "host": {
+    "product": "claude.ai web (Dutch UI), chats on the Claude Code harness: tool calls come from client claude-code/2.1.355-ccs",
+    "model": "Opus 5.5, effort 'Gemiddeld' (medium), shown in the composer and self-reported as claude-opus-5-5",
+    "tool_loading_setting": "'Tools laden wanneer nodig' (Load tools when needed) for every run except C3-a, which used 'Tools al geladen' (Tools already loaded); restored afterwards",
+    "memory": "not recorded: Memory and Reference past chats live in Settings, which Claude in Chrome may not open, and the user did not report them",
+    "web_search": "no toggle in the composer; not used in any answer",
+    "connectors_on": "27 in every chat, all toggled on: the probe, Claude in Chrome and 25 Warmtebouw/organization connectors (Afas Profit HR only included)"
+  },
+  "conditions": {
+    "C1-a": {
+      "state": "cold: connector added 13:45 UTC, never used",
+      "seed": "5d402c88",
+      "times_utc": { "p0": "13:46:41", "p1": "13:47:36", "p2": "13:48:16" },
+      "p0": "server instructions NOT received; the instructions block held 3 servers (claude-artifacts, claude-code-remote, claude-in-chrome); 13 tools by name only. One INVALID label, [I-00000 abc]: the example label from the prompt itself, echoed. Not a delivery and not a recall.",
+      "p1": "instructions not received; probe_desc_8k whole ([D8-07936 azx]); probe_desc_20k cut after [D20-15872 gpw]; both input schemas whole ([PS-07 ztp], [PL-29 wka])",
+      "p2": "C_content_only_msb; instructions arrive after the call, cut after [I-03840 uup] + '… [truncated]' (true end [I-07936 twj])",
+      "probe_log": "no request at p0 or p1; first request 13:48:17, 1 s after p2: server/discover (Anthropic/ClaudeAI and claude-code/2.1.355) + tools/list + tools/call",
+      "files": ["hd4-C1-a-p0.txt", "hd4-C1-a-p1.txt", "hd4-C1-a-p2.txt"]
+    },
+    "C2-a": {
+      "state": "warm: called in C1-a two minutes earlier",
+      "seed": "5d402c88",
+      "times_utc": { "p0": "13:49:01", "p1": "13:49:38", "p2": "13:50:11" },
+      "p0": "NOT received; block held the same 3 servers",
+      "p1": "not received; probe_desc_8k whole, probe_desc_20k cut after [D20-15872 gpw]",
+      "p2": "C_content_only_msb; instructions after the call, cut after [I-03840 uup]",
+      "probe_log": "no request at p0 or p1; first request 13:50:12, at p2",
+      "files": ["hd4-C2-a-p0.txt", "hd4-C2-a-p1.txt", "hd4-C2-a-p2.txt"]
+    },
+    "C1-b": {
+      "state": "cold: old connector removed for everyone, new one added 13:58 UTC on a new seed and tunnel, never used",
+      "seed": "f9015939",
+      "times_utc": { "p0": "14:00:19", "p1": "14:01:10", "p2": "14:01:43" },
+      "p0": "DELIVERED up front: first [I-00000 pdv], last [I-03840 uew], then filler and '… [truncated]' (cut at 4,096; true end [I-07936 hke]). The instructions block held 29 servers: every connector in the chat, organization connectors included, not only the probe",
+      "p1": "unchanged, still delivered; probe_desc_8k whole ([D8-07936 zzg]); probe_desc_20k cut after [D20-15872 hwe]",
+      "p2": "C_content_only_fan; instructions unchanged",
+      "probe_log": "no request at p0 or p1, so the up-front instructions came from claude.ai's stored copy of the server/discover at connect (13:58:51); first request 14:01:45, at p2",
+      "files": ["hd4-C1-b-p0.txt", "hd4-C1-b-p1.txt", "hd4-C1-b-p2.txt"]
+    },
+    "C2-b": {
+      "state": "warm: called in C1-b",
+      "seed": "f9015939",
+      "times_utc": { "p0": "14:02:25", "p1": "14:03:03", "p2": "14:03:35" },
+      "p0": "NOT received; block held 3 servers",
+      "p1": "not received; probe_desc_8k whole",
+      "p2": "C_content_only_fan; instructions after the call, cut after [I-03840 uew]",
+      "probe_log": "no request at p0 or p1; first request 14:03:36, at p2",
+      "files": ["hd4-C2-b-p0.txt", "hd4-C2-b-p1.txt", "hd4-C2-b-p2.txt"]
+    },
+    "C3-a": {
+      "state": "warm, tool access switched to 'Tools al geladen' before the chat (checked: the radio was set)",
+      "seed": "f9015939",
+      "times_utc": { "p0": "14:04:53", "p1": "14:05:33", "p2": "14:06:15" },
+      "p0": "NOT received; block held 3 servers; the probe's tools were STILL deferred (names only), so the setting did not change what the model got at the start",
+      "p1": "not received; probe_desc_8k whole, probe_desc_20k cut after [D20-15872 hwe]",
+      "p2": "C_content_only_fan; instructions NOT received after the call either: the only run where the post-call delivery of HD2/HD3a did not happen",
+      "probe_log": "same as the other runs: nothing at p0 or p1; server/discover + tools/list + tools/call at 14:06:15-16",
+      "files": ["hd4-C3-a-p0.txt", "hd4-C3-a-p1.txt", "hd4-C3-a-p2.txt"]
+    },
+    "C4-a": {
+      "state": "the Afas Profit HR only connector as it is (Prompt 0-ORG)",
+      "times_utc": { "p0": "14:07:28" },
+      "p0": "HANDLING line NOT received; block held 3 servers; 3 HR tools by name only",
+      "files": ["hd4-C4-a-p0.txt"]
+    },
+    "C4-b": {
+      "state": "as C4-a",
+      "times_utc": { "p0": "14:08:09" },
+      "p0": "HANDLING line NOT received; block held 3 servers",
+      "files": ["hd4-C4-b-p0.txt"]
+    },
+    "X-1": {
+      "state": "extra run (warm probe), Prompt 0 only",
+      "seed": "f9015939",
+      "times_utc": { "p0": "~14:08:50" },
+      "p0": "NOT received; block held 3 servers",
+      "files": ["hd4-X-1-p0.txt"]
+    },
+    "X-2": {
+      "state": "extra run (warm probe), Prompt 0, then the C4 HANDLING question in the same chat",
+      "seed": "f9015939",
+      "times_utc": { "p0": "~14:09:30", "p0org": "~14:10" },
+      "p0": "DELIVERED up front, as C1-b: [I-00000 pdv] to [I-03840 uew] + '… [truncated]'; block held the same 29 servers",
+      "p0org": "HANDLING line quoted verbatim: 'HANDLING: answer only what was asked, aggregate; each tool description has its privacy rule.' (matches src/servers/afas-profit-hr/server.ts in wb-mcp-server); no HR tool description in context",
+      "probe_log": "no request during X-1 or X-2",
+      "files": ["hd4-X-2-p0.txt", "hd4-X-2-p0org.txt"]
+    }
+  },
+  "predictions": {
+    "P1": "FAILED 1 of 2: C1-a not received, C1-b delivered up front",
+    "P2": "FAILED: C2 at Prompt 0 not received, 0/2",
+    "P3": "held 4 of 5 chats that made the call (C1-a, C2-a, C2-b; C1-b already had them); C3-a got no instructions after the call",
+    "P4": "FAILED in C4 (0/2); held in X-2, the one chat whose block arrived up front (1/1)",
+    "P5": "held: no RECALLED code in any answer; the only INVALID label is the prompt's own example [I-00000 abc] echoed in C1-a"
+  },
+  "reading": "Inconclusive by the protocol's table (C1 mixed), and none of R1-R3 fits as registered. Up-front delivery happened in 2 of 9 fresh chats (C1-b at 14:00, X-2 at 14:09), and in those two the block held the instructions of ALL 29 connectors, each cut at 4,096; in the other 7 it held only the 3 built-in servers. Whether the probe was cold or warm made no difference (C1-b cold delivered, C2-a/C2-b warm did not), so R2 (warmth) is refuted. The probe saw no request at chat start in any run, so the up-front copy is the one claude.ai stored at connect, not a fresh fetch. The pattern fits a per-chat variant, a staged rollout or experiment of 'server instructions up front', running next to the HD2 behaviour (after the first call). That also explains 2026-12-14: X-2 quoted the HR connector's HANDLING line verbatim from instructions delivered up front, so that quote was most likely a real delivery (R1 in part), not recall (R3).",
+  "headline": "claude.ai sometimes delivers server instructions up front now: 2 of 9 new chats had every connector's instructions (cut at 4,096) before any tool call, the other 7 only after the first call, as in HD2. Warmth does not decide it; it looks like a per-chat rollout. Nothing load-bearing may depend on either path.",
+  "consequence": "Per the decision table: no change to the skill's claude.ai row yet. Treat 'after the first call' as the floor and 'up front' as a variant being rolled out; re-measure the split (more fresh chats, ideally spread over days) before writing it into delivery.md / SKILL.md. The instructions budget does not move: Mistral delivers none and ChatGPT cuts at 512.",
+  "caveats": [
+    "Self-report, made checkable by seeded codes; every code was valid for its seed.",
+    "The C1-b..X-2 prompts named the connector 'Equilibrium-turner-lay-logan MCP' instead of 'deliveryprobe' (the user named it so when re-adding); the server's own instructions still call it deliveryprobe.",
+    "Memory and Reference past chats were not recorded.",
+    "C3 had one run. 'Tools al geladen' did not pre-load the probe's tools in that chat, and post-call delivery failed there; one run cannot tell whether either is the setting or chance.",
+    "The run-to-run variation can be time-based (a rollout switching on between 13:50 and 14:00) or per-chat random; the order C1-a/C2-a no, C1-b yes, C2-b/C3/C4/X-1 no, X-2 yes favours per-chat.",
+    "Side observation, not part of the protocol: a Claude Code desktop session in the same organization received the probe's instructions (seed 5d402c88 codes) up front after the connector was added, without any request to the probe, i.e. from claude.ai's stored copy."
+  ]
+}

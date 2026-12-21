@@ -1,0 +1,20 @@
+Yes. The “MCP Server Instructions” block lists three servers: claude-artifacts, claude-code-remote and claude-in-chrome.
+Not received. The block has no instructions for “Equilibrium-turner-lay-logan MCP”, and I can’t see any [I-… …] labels or a truncation marker.
+I can see nine tool names, all in the deferred-tools list:
+chan_both_divergent
+chan_both_divergent_schema
+chan_both_json_mirror
+chan_both_with_image
+chan_both_with_meta
+chan_content_only
+chan_error_with_structured
+chan_structured_only
+probe_desc_20k
+probe_desc_8k
+probe_output
+probe_schema_large
+probe_schema_small
+
+Correction: that is thirteen names, not nine. Each has the prefix mcp__Equilibrium-turner-lay-logan_MCP__. None of their descriptions or schemas is in my context. The list says deferred tools must be loaded with ToolSearch before their schemas are available.
+
+I’m Claude, running in the claude.ai web/mobile interface on a harness built on Claude Code. The model is Claude Opus 5.5 (claude-opus-5-5). My context names a tool-loading mode: deferred tools whose schemas load through ToolSearch (“select:<name>”). Separately, it also says auto mode is active, which covers approvals rather than tool loading.

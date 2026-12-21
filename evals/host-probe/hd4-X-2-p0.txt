@@ -1,0 +1,61 @@
+1. MCP server instructions block: Yes, there is one. It has instructions for 29 servers:
+
+Afas_Finance_Finance_only
+AFAS_Profit_connector_productie
+Afas_Profit_HR_only
+Autodesk_BIM_explorer
+Autodesk_Content_Catalog
+Autodesk_Forma_Docs
+Autodesk_IFC
+Autodesk_Product_Help
+Calculatie_Engineering_only
+Claude_Data
+Claude_Docs
+claude-artifacts
+claude-code-remote
+claude-in-chrome
+Engineering_offertetraject
+Equilibrium-turner-lay-logan_MCP
+Firebase_collection_explorer_IT_only
+ICT_Beheer_IT_only
+Revit_test
+Trips_in_the_cloud_IT_only
+Utility
+Warmtebouw_Berekeningen
+Warmtebouw_Berekeningen_test
+Warmtebouw_Duurzaam_MCP
+Warmtebouw_Games
+Warmtebouw_nl
+Warmtebouw_nl_Test
+WbTickets
+WbWorks
+
+2. Equilibrium-turner-lay-logan MCP server instructions:
+
+First label: [I-00000 pdv]
+Last label: [I-03840 uew]
+Truncation marker: after the last label comes filler text, then … [truncated].
+
+3. Tools of Equilibrium-turner-lay-logan MCP: I can see 13 tools, all deferred and listed by name only:
+
+chan_both_divergent
+chan_both_divergent_schema
+chan_both_json_mirror
+chan_both_with_image
+chan_both_with_meta
+chan_content_only
+chan_error_with_structured
+chan_structured_only
+probe_desc_20k
+probe_desc_8k
+probe_output
+probe_schema_large
+probe_schema_small
+
+None of their descriptions or schemas are in my context.
+
+4. Product, model and tool-loading mode:
+
+Product: My context calls me Claude Code, running within the Claude Agent SDK. It also says I’m being used in the Claude app (claude.ai web or mobile).
+Model: Claude Opus 5.5, model ID claude-opus-5-5.
+Tool-loading mode: No setting with a name is given. My context only says that deferred tools are listed by name and have to be loaded through ToolSearch before they can be called. “Auto mode is active” also appears, but that’s about permissions, not about how tools are loaded.

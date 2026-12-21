@@ -1,0 +1,11 @@
+I called chan_content_only once, with no arguments. Its whole result:
+
+C_content_only_msb: this sentence is the content text of content_only.
+
+Server instructions of “deliveryprobe”
+
+First label: [I-00000 phh]
+Last label: [I-03840 uup]
+Truncation marker: … [truncated] right after the filler text that follows the last label.
+
+This has changed since your previous message. Until then the answer was “not received”. After the tool call, a new “# MCP Server Instructions” block with a deliveryprobe section showed up in my context. It holds 16 labels at 256-character steps, from offset 00000 to 03840, so about 4,096 characters of the server instructions arrived before the cut. I can’t see how long the full instructions are.
