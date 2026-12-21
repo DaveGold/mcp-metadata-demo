@@ -1,0 +1,22 @@
+deliveryprobe (SDK v2, both eras) on http://localhost:8787/mcp, seed 5d402c88
+2026-12-21T13:42:57.896Z POST initialize pv=2025-06-18 client=curl-check/0 header-pv=- ua=curl/8.7.1
+2026-12-21T13:45:04.617Z POST initialize pv=2025-11-25 client=Anthropic/1.0.0 header-pv=2025-11-25 ua=python-httpx/0.28.1
+2026-12-21T13:45:14.343Z POST initialize pv=2025-11-25 client=Anthropic/1.0.0 header-pv=2025-11-25 ua=python-httpx/0.28.1
+2026-12-21T13:45:14.667Z POST server/discover pv=2026-07-28 client=Anthropic/Toolbox/1.0.0 header-pv=2026-07-28 ua=Claude-User
+2026-12-21T13:45:14.937Z POST tools/list pv=2026-07-28 client=Anthropic/Toolbox/1.0.0 header-pv=2026-07-28 ua=Claude-User
+2026-12-21T13:45:14.938Z modern tools/list ua=Claude-User
+2026-12-21T13:45:15.896Z POST server/discover pv=2026-07-28 client=Anthropic/ClaudeAI/1.0.0 header-pv=2026-07-28 ua=Claude-User
+2026-12-21T13:45:16.108Z POST tools/list pv=2026-07-28 client=Anthropic/ClaudeAI/1.0.0 header-pv=2026-07-28 ua=Claude-User
+2026-12-21T13:45:16.109Z modern tools/list ua=Claude-User
+2026-12-21T13:48:17.712Z POST server/discover pv=2026-07-28 client=Anthropic/ClaudeAI/1.0.0 header-pv=2026-07-28 ua=Claude-User
+2026-12-21T13:48:17.867Z POST server/discover pv=2026-07-28 client=claude-code/2.1.355-ccs.sha8cc60d526e53 header-pv=2026-07-28 ua=Claude-User
+2026-12-21T13:48:18.147Z POST tools/list pv=2026-07-28 client=claude-code/2.1.355-ccs.sha8cc60d526e53 header-pv=2026-07-28 ua=Claude-User
+2026-12-21T13:48:18.149Z modern tools/list ua=Claude-User
+2026-12-21T13:48:18.195Z POST tools/call pv=2026-07-28 client=claude-code/2.1.355-ccs.sha8cc60d526e53 header-pv=2026-07-28 ua=Claude-User
+2026-12-21T13:48:18.197Z modern tools/call chan_content_only ua=Claude-User
+2026-12-21T13:50:12.020Z POST server/discover pv=2026-07-28 client=claude-code/2.1.355-ccs.sha8cc60d526e53 header-pv=2026-07-28 ua=Claude-User
+2026-12-21T13:50:12.190Z POST server/discover pv=2026-07-28 client=Anthropic/ClaudeAI/1.0.0 header-pv=2026-07-28 ua=Claude-User
+2026-12-21T13:50:12.307Z POST tools/list pv=2026-07-28 client=claude-code/2.1.355-ccs.sha8cc60d526e53 header-pv=2026-07-28 ua=Claude-User
+2026-12-21T13:50:12.308Z modern tools/list ua=Claude-User
+2026-12-21T13:50:12.342Z POST tools/call pv=2026-07-28 client=claude-code/2.1.355-ccs.sha8cc60d526e53 header-pv=2026-07-28 ua=Claude-User
+2026-12-21T13:50:12.343Z modern tools/call chan_content_only ua=Claude-User

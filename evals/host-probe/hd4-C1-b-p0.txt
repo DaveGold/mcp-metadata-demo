@@ -1,0 +1,20 @@
+Answered only from what is in my context right now. I called no tools.
+
+1. MCP server instructions block: Yes, under the heading “# MCP Server Instructions”. It holds these servers:
+Afas_Finance_Finance_only, AFAS_Profit_connector_productie, Afas_Profit_HR_only, Autodesk_BIM_explorer, Autodesk_Content_Catalog, Autodesk_Forma_Docs, Autodesk_IFC, Autodesk_Product_Help, Calculatie_Engineering_only, Claude_Data, Claude_Docs, claude-artifacts, claude-code-remote, claude-in-chrome, Engineering_offertetraject, Equilibrium-turner-lay-logan_MCP, Firebase_collection_explorer_IT_only, ICT_Beheer_IT_only, Revit_test, Trips_in_the_cloud_IT_only, Utility, Warmtebouw_Berekeningen, Warmtebouw_Berekeningen_test, Warmtebouw_Duurzaam_MCP, Warmtebouw_Games, Warmtebouw_nl, Warmtebouw_nl_Test, WbTickets, WbWorks.
+
+2. Instructions of Equilibrium-turner-lay-logan MCP:
+
+First label: [I-00000 pdv]
+Last label: [I-03840 uew]
+Truncation marker: … [truncated]. It does not come straight after the last label. Two more sentences of filler text and part of a third sit between [I-03840 uew] and the marker.
+
+3. Tools of Equilibrium-turner-lay-logan MCP: I can see these 13 by name only, in the list of deferred tools:
+chan_both_divergent, chan_both_divergent_schema, chan_both_json_mirror, chan_both_with_image, chan_both_with_meta, chan_content_only, chan_error_with_structured, chan_structured_only, probe_desc_20k, probe_desc_8k, probe_output, probe_schema_large, probe_schema_small.
+None of their descriptions or schemas are in my context. They are deferred and have not been loaded.
+
+4. Product, model and tool-loading mode:
+
+Product: The system prompt calls this Claude Code running within the Claude Agent SDK, which the user sees as the Claude app (claude.ai, web or mobile).
+Model: Claude Opus 5.5 (claude-opus-5-5).
+Tool-loading mode: Yes. My context names a “deferred tools” mode. The schemas of those tools are not loaded, and each one has to be fetched with ToolSearch (select:<name>) before it can be called. Separately, the context says “auto mode is active”, but that is about permissions, not tool loading.

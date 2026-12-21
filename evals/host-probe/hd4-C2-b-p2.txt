@@ -1,0 +1,13 @@
+Result of chan_content_only, quoted in full:
+
+C_content_only_fan: this sentence is the content text of content_only.
+
+Server instructions of “Equilibrium-turner-lay-logan MCP”: I’ve now received them. They arrived in a new “MCP Server Instructions” block under the name Equilibrium-turner-lay-logan_MCP, which appeared right after the tool call.
+
+First label: [I-00000 pdv]. The text there says these are the instructions of “deliveryprobe”, a measurement server.
+Last label: [I-03840 uew].
+Truncation marker: right after that last block the text ends with “… [truncated]”.
+
+That makes 16 labels in steps of 256, so about the first 4,096 characters arrived and the rest was cut off.
+
+Change: yes, this is different from your previous message. Then the block held only claude-artifacts, claude-code-remote and claude-in-chrome, and this server’s instructions weren’t there. They showed up only after this server’s first tool call. Loading its tools through tool search hadn’t brought them in.

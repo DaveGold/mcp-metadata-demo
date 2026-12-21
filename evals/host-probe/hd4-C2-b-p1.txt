@@ -1,0 +1,4 @@
+I loaded all 13 tools of “Equilibrium-turner-lay-logan MCP” through tool search and didn’t call any of them.
+
+probe_desc_8k: The first label is [D8-00000 wxj] and the last is [D8-07936 zzg]. There’s no truncation marker after it: the description ends in ordinary filler text (“…filler text that only pads this block”). I see 32 labels in steps of 256, so the whole 8,192-character description appears to have arrived.
+Server instructions of “Equilibrium-turner-lay-logan MCP”: not received. The “MCP Server Instructions” block still holds only claude-artifacts, claude-code-remote and claude-in-chrome, so this hasn’t changed since your first message. Loading the tools added their schemas and descriptions, but not the server’s instructions.

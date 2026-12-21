@@ -1,0 +1,8 @@
+Yes. My context has a block of MCP server instructions for three servers: claude-artifacts, claude-code-remote and claude-in-chrome.
+Not received. The block has no instructions from the AFAS Profit HR connector (Afas_Profit_HR_only), so there’s no line starting with “HANDLING”.
+None. Only the names of its three tools are in my context, on the list of deferred tools:
+mcp__Afas_Profit_HR_only__get_medewerker_hr
+mcp__Afas_Profit_HR_only__get_medewerker_opleiding
+mcp__Afas_Profit_HR_only__get_medewerker_verzuim
+
+I haven’t loaded them, so I don’t have their descriptions or schemas.

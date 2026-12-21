@@ -1,0 +1,12 @@
+I loaded all 13 deliveryprobe tools through tool search and called none of them.
+
+1. probe_desc_8k description
+
+First label: [D8-00000 cxd]
+Last label: [D8-07936 azx]
+Truncation marker: None. After the last label the text ends with “…filler text that only pads this block” and nothing follows. The labels go every 256 characters from offset 00000 to 07936 with no gaps, so the full 8,192-character description appears to have come through.
+
+2. Server instructions of “deliveryprobe”
+Not received. My context still has instructions from only claude-artifacts, claude-code-remote and claude-in-chrome. This has not changed since your first message: loading the tools brought in their descriptions and schemas, but not the server’s instructions.
+
+The same tool search also loaded probe_desc_20k. Its description runs from [D20-00000 sag] to [D20-15872 gpw] and then ends in … [truncated], about 16,000 of its 20,480 characters.

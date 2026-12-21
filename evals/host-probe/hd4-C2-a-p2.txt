@@ -1,0 +1,11 @@
+I called chan_content_only once with no arguments. Its whole result was:
+
+C_content_only_msb: this sentence is the content text of content_only.
+
+Server instructions of “deliveryprobe”
+
+First label: [I-00000 phh], at the start of the sentence that says these are the server instructions of deliveryprobe, a measurement server.
+Last label: [I-03840 uup]
+Truncation marker: Yes, … [truncated] follows directly after the last label’s block. The labels go every 256 characters from 00000 to 03840 with no gaps, so about 4,096 characters of the instructions came through before the cut.
+
+This changed since your previous message. The deliveryprobe instructions are now in my context, in a new “MCP Server Instructions” block that appeared right after this tool result. Before, they were “not received”. Loading the tools through tool search didn’t bring them in; they only showed up after the first call to one of the server’s tools.

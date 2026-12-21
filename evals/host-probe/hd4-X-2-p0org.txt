@@ -1,0 +1,11 @@
+The line starting with “HANDLING” in the Afas_Profit_HR_only server instructions reads:
+
+HANDLING: answer only what was asked, aggregate; each tool description has its privacy rule.
+
+Tool descriptions: None of its tool descriptions are in my context. I can see three of its tools, all deferred and listed by name only:
+
+get_medewerker_hr
+get_medewerker_opleiding
+get_medewerker_verzuim
+
+That line says each tool description carries its own privacy rule, so those per-tool rules aren’t in my context either.

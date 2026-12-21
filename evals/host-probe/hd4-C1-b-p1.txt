@@ -1,0 +1,16 @@
+I loaded all 13 tools of Equilibrium-turner-lay-logan MCP with one tool search and called none of them. The answers below come only from my context.
+
+1. Description of probe_desc_8k
+
+First label: [D8-00000 wxj]
+Last label: [D8-07936 zzg]
+Truncation marker: none. The description ends with the filler text “filler text that only pads this block” right after [D8-07936 zzg], and nothing else follows. Between them are 32 labels, at offsets 00000 through 07936 in steps of 256, which matches the 8,192 characters the description says it has. It looks complete.
+
+2. Server instructions of Equilibrium-turner-lay-logan MCP
+
+First label: [I-00000 pdv]
+Last label: [I-03840 uew]
+Truncation marker: … [truncated]. As before, it does not come straight after the last label; some filler text sits between [I-03840 uew] and the marker.
+Change since your first message: none. The tool search returned only the tool definitions, not the server instructions. The instructions block in my context is the same one as at your first message.
+
+Something else that came up when loading, which you did not ask about: the description of probe_desc_20k is cut off. Its last visible label is [D20-15872 hwe], followed by filler text and then … [truncated], even though the description says it is 20,480 characters long.

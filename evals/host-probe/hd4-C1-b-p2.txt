@@ -1,0 +1,10 @@
+I called chan_content_only once, with no arguments. Its whole result:
+
+C_content_only_fan: this sentence is the content text of content_only.
+
+Server instructions of Equilibrium-turner-lay-logan MCP
+
+First label: [I-00000 pdv]
+Last label: [I-03840 uew]
+Truncation marker: … [truncated]. As before, it does not come straight after the last label; some filler text sits between [I-03840 uew] and the marker.
+Change since your previous message: none. The tool call returned only the sentence above and no server instructions. The instructions block in my context is the same one as at your first and second messages.

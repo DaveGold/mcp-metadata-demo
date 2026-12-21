@@ -1,0 +1,33 @@
+These answers come only from what is in my context right now. I called no tools.
+
+1. MCP server instructions block: Yes, there is a “# MCP Server Instructions” block. It holds instructions from three servers:
+
+claude-artifacts
+claude-code-remote
+claude-in-chrome
+
+2. Server instructions of “deliveryprobe”: Not received. The block contains no section for deliveryprobe, and I see no [I-00000 abc]-style labels anywhere in my context.
+
+3. deliveryprobe tools: These 13 appear by name only, in the list of deferred tools:
+
+mcp__deliveryprobe__chan_both_divergent
+mcp__deliveryprobe__chan_both_divergent_schema
+mcp__deliveryprobe__chan_both_json_mirror
+mcp__deliveryprobe__chan_both_with_image
+mcp__deliveryprobe__chan_both_with_meta
+mcp__deliveryprobe__chan_content_only
+mcp__deliveryprobe__chan_error_with_structured
+mcp__deliveryprobe__chan_structured_only
+mcp__deliveryprobe__probe_desc_20k
+mcp__deliveryprobe__probe_desc_8k
+mcp__deliveryprobe__probe_output
+mcp__deliveryprobe__probe_schema_large
+mcp__deliveryprobe__probe_schema_small
+
+None of their descriptions or schemas are in my context. Some other deferred tools have a short note after their name (McpTaskCheck, request_computer), but no deliveryprobe tool does.
+
+4. Product, model and tool-loading mode:
+
+Model: Claude Opus 5.5, model ID claude-opus-5-5, knowledge cutoff June 2026.
+Product: The system prompt says I am running in the Claude app (claude.ai, web or mobile). The tooling underneath is described as Claude Code / the Claude Agent SDK.
+Tool-loading mode: The context describes deferred tool loading. Deferred tools show up by name only, and their schemas must be loaded with ToolSearch (select:<name>) before they can be called. It doesn’t give this mode a formal name. The context also says “auto mode is active”, but that is about approvals, not about how tools are loaded.
