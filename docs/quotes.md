@@ -69,11 +69,12 @@ to; a user who doesn't would not notice a wrong number. Part of the
 
 ## What the evals showed
 
-> **A surface that can fix 59 answers can break 59.**
+> **One missing sentence cost 59 of 60 answers.**
 
-`MEASURED` · [BT](../.claude/skills/rich-domain-mcp-server/references/evidence.md#content--what-to-ship).
-One plausible line made 59 of 60 answers wrong; one sentence took the same question from 0/60 to
-59/60.
+`MEASURED` · [BT](../.claude/skills/rich-domain-mcp-server/references/evidence.md#content--what-to-ship),
+[Q20](../.claude/skills/rich-domain-mcp-server/references/evidence.md#the-composite-reference-q19).
+Saying that the figures are CALCULATED, not MEASURED, took one question from 0/60 to 59/60.
+_Scope:_ one question, one address, three models.
 
 > **Bound is not the same as delivered.**
 
@@ -137,7 +138,7 @@ Alert after a successful render: 2/10 fixed, 0/10 re-rendered, but that alert ne
 model (Q28), so the comparison is refusal against nothing. Refusal with the fix in the
 message: 10/10. _Scope:_ the tested app-tool case.
 
-> **In these evals, volume did not hurt; wrongness did.**
+> **In these evals, volume did not hurt; a missing fact did.**
 
 `MEASURED` · [Q2, Q17](../.claude/skills/rich-domain-mcp-server/references/evidence.md#volume-form-and-cost),
 [BT](../.claude/skills/rich-domain-mcp-server/references/evidence.md#content--what-to-ship).
@@ -289,6 +290,8 @@ of the thinking stays inspectable, and so they are not reused by accident.
 | ~~On Claude Code only the first 2,048 characters of a description reach the model.~~ | README, design notes, talk annotations, skill | **On Claude Code up to 2.1.294.** Since 2.1.296 it cuts at 4,096, and at 16,384 for a tool loaded through tool search. | [CC](../.claude/skills/rich-domain-mcp-server/references/evidence.md#delivery): changelog, binary and a live probe, 2026-10-26. |
 | ~~The response beats the description.~~ | first eval round | **Delivery decides; the channel did not.** | The description copy sat past the cut ([Q1, reversed](../.claude/skills/rich-domain-mcp-server/references/evidence.md#delivery)). |
 | ~~Agents won't call a meta-tool to learn something.~~ | MCPCon talk notes | **They won't on a hint. They will when the pointer says REQUIRED, or the guidance is its own tool.** | Soft pointer 0/10, REQUIRED 10/10 ([Q8b](../.claude/skills/rich-domain-mcp-server/references/evidence.md#delivery)). |
+| ~~A surface that can fix 59 answers can break 59.~~ | these quotes, research log | **One missing sentence cost 59 of 60 answers.** | The misleading line stayed in place when the sentence took the question from 0/60 to 59/60 ([BT](../.claude/skills/rich-domain-mcp-server/references/evidence.md#content--what-to-ship)), and removing a wrong alert without that sentence left 1/20 right ([Q20](../.claude/skills/rich-domain-mcp-server/references/evidence.md#the-composite-reference-q19)). The fix is measured; the breaking is not. |
+| ~~In these evals, volume did not hurt; wrongness did.~~ | these quotes, skill | **In these evals, volume did not hurt; a missing fact did.** | Same runs as above. A wrong line still gets repeated by the model, so it still has to go. |
 | ~~Specify behaviour, not semantics.~~ | earlier design rule | **Ship the fact with the instruction.** | [Q4](../.claude/skills/rich-domain-mcp-server/references/evidence.md#content--what-to-ship) |
 
 Every design rule the evals refuted or narrowed:

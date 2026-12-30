@@ -124,6 +124,13 @@ near-total failure — and the same defect is live in the production Duurzaam se
 where it is worse because the verdict is *server-computed as an alert* (MCPSER-81).
 A surface that can fix 59 answers can break 59.
 
+> **CORRECTED 2026-12-30: the runs do not show that the line caused this.** The `ep1` ↔ 70 line was
+> left in place when the added sentence took the question from 0/60 to 59/60, so the gain belongs to the
+> sentence. Q20 then removed `rich`'s computed alert without delivering that sentence and still scored
+> 1/20; Q21 delivered it and scored 20/20. What is supported: the missing (or undelivered) fact. What
+> was never isolated: the effect of the line on its own. Also, 59 is the `other` count; with the one
+> confidently-wrong run, 0 of 60 were correct. The original text is left as written.
+
 Keep the documented counterexample too: on `total-vs-per-m2` with opus **every arm
 scores 10/10**, so there the metadata is cost with no benefit.
 
@@ -159,6 +166,8 @@ Three rules follow:
 > Tool metadata determines behaviour more than model capability does, for anything the
 > payload does not already state. The leverage is in **precision and placement, not
 > volume** — and the same surface that fixes 59 answers can break 59.
+
+_(Corrected 2026-12-30: fixing 59 is measured, breaking 59 is not; see the correction above.)_
 
 ### What this does NOT establish
 
@@ -276,6 +285,9 @@ you already ship beats adding more of it. The same defect is live in the product
 Duurzaam server, where it is worse because the verdict is server-COMPUTED as an alert
 (MCPSER-81) — and per item 3, computed values are the most readily believed thing a tool
 can emit. That cuts both ways, and this is the cutting edge.
+
+> **CORRECTED 2026-12-30:** the missing fact is what the runs support, not the line. See the correction
+> under *Metadata is high-leverage in BOTH directions*.
 
 ### If you COULD target the model — you cannot, and it would buy little
 

@@ -186,8 +186,9 @@ MCPCon Europe 2026.
 
 Behavioural tests of what a model actually does with an agent-facing interface. They are not unit
 tests: _unit tests protect the truth of domain knowledge; evals protect its effect on the model._
-Here, every eval has a prediction registered before the run and every run is audited against the
-server's own call log ([method](../.claude/skills/rich-domain-mcp-server/references/evidence.md#method)).
+Here, predictions are registered before the run, and most runs are audited against the server's own
+call log; a result file with an audit carries a `log_audit`. The first sweeps and some pilots were
+not audited ([method](../.claude/skills/rich-domain-mcp-server/references/evidence.md#method)).
 
 - An **arm** is one server variant in an eval, differing from the others in one controlled way
   (`thin`, `words`, `inline-fact`, `best`, …).
