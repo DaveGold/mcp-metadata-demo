@@ -28,6 +28,9 @@ export const HEAT_PUMP_BOUNDARIES = [50, 70, 100] as const;
  */
 export const OVERHEATING_LIMIT_NEW_DWELLINGS = 1.2;
 
+/** The most addresses listed under `candidates`; the alert says so when there are more. */
+export const MAX_CANDIDATES = 20;
+
 export const BUILDING_CONSTANTS = {
   kwhPerM3Gas: KWH_PER_M3_GAS,
   gasMjPerM3: 31.65,
@@ -193,14 +196,20 @@ export function computeBuildingDerived(p: ProfileCore): BuildingDerived {
           value: null,
           reason: `the BAG area is one verblijfsobject of ${n} in this pand; no building-level area is in this data`,
         }
-      : bag !== null
+      : n !== 1
         ? {
-            value: bag,
-            unit: 'm²',
-            basis: 'single-unit pand: the BAG verblijfsobject area is the building',
-            provenance: 'register',
+            value: null,
+            reason:
+              'the number of verblijfsobjecten in this pand is unknown, so the BAG area may be one unit of several',
           }
-        : { value: null, reason: 'no BAG area' };
+        : bag !== null
+          ? {
+              value: bag,
+              unit: 'm²',
+              basis: 'single-unit pand: the BAG verblijfsobject area is the building',
+              provenance: 'register',
+            }
+          : { value: null, reason: 'no BAG area' };
 
   return {
     totalCo2KgPerYear,
@@ -241,11 +250,21 @@ export const BUILDING_RULES: readonly Rule<BuildingCtx>[] = [
     id: 'bp.match.not_found',
     kind: 'branch',
     relates_to_fields: ['matchStatus'],
-    applies: (c) => c.p.matchStatus === 'not_found',
+    applies: (c) => c.p.matchStatus === 'not_found' && c.p.candidateCount === 0,
     render: (c) =>
       `No BAG address found for ${c.p.adres}. EP-Online was NOT queried, so nothing is known about a label. Check the postcode (4 digits + 2 capitals, no space) and pass a letter as huisletter, not in huisnummer.`,
     provenance:
       '2026-04-13 · a missing address and a missing label are different branches; say which register was not queried · initial commit',
+  },
+  {
+    id: 'bp.match.other_address_only',
+    kind: 'branch',
+    relates_to_fields: ['matchStatus', 'candidateCount', 'candidates'],
+    applies: (c) => c.p.matchStatus === 'not_found' && c.p.candidateCount > 0,
+    render: (c) =>
+      `${c.p.adres} is NOT in BAG. The only match there has a different huisletter/toevoeging: see \`candidates\`. Its data was not fetched and EP-Online was NOT queried. If that address is meant, retry with its huisletter/toevoeging and say which address the answer is about.`,
+    provenance:
+      '2026-12-30 · asking for 2 where only 2A exists returned the data of 2A as an exact match · docs/building-profile-findings.md §11',
   },
   {
     id: 'bp.match.multiple',
@@ -253,7 +272,7 @@ export const BUILDING_RULES: readonly Rule<BuildingCtx>[] = [
     relates_to_fields: ['matchStatus', 'candidateCount', 'candidates'],
     applies: (c) => c.p.matchStatus === 'multiple_vbos',
     render: (c) =>
-      `${c.p.candidateCount} verblijfsobjecten match this address; this profile is the FIRST of them. State that caveat, or retry with huisletter/toevoeging from \`candidates\`.`,
+      `${c.p.candidateCount} verblijfsobjecten match this address; this profile is the FIRST of them. State that caveat, or retry with huisletter/toevoeging from \`candidates\`${c.p.candidateCount > MAX_CANDIDATES ? `, which lists the first ${MAX_CANDIDATES}; ask the user for the unit if it is not among them` : ''}.`,
     provenance: '2026-04-13 · one address can hold several units; the profile shows the first · initial commit',
   },
   {
@@ -275,6 +294,16 @@ export const BUILDING_RULES: readonly Rule<BuildingCtx>[] = [
       `${N('oppervlakte_m2', c)} (${c.p.oppervlakte_m2} m²) is ONE verblijfsobject of ${c.p.aantal_verblijfsobjecten} in this pand, not the building. No building-level area is available from this tool.`,
     provenance:
       '2026-09-23 · every multi-unit pand has the one-unit scope problem, not only those above 10 units · docs/building-profile-findings.md §7',
+  },
+  {
+    id: 'bp.area.units_unknown',
+    kind: 'branch',
+    relates_to_fields: ['oppervlakte_bag_verblijfsobject_m2', 'aantal_verblijfsobjecten_in_pand'],
+    applies: (c) => c.p.matchStatus !== 'not_found' && (c.p.aantal_verblijfsobjecten ?? 0) < 1,
+    render: (c) =>
+      `The number of verblijfsobjecten in this pand is UNKNOWN. ${N('oppervlakte_m2', c)} is the area of ONE verblijfsobject; do not call it the building's area or call this a single-unit building.`,
+    provenance:
+      '2026-12-30 · an unknown unit count was reported as a single-unit pand, with the unit area as the building area · docs/building-profile-findings.md §11',
   },
   {
     id: 'bp.vbo_status',

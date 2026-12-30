@@ -9,7 +9,7 @@
  * - `interpretation` first in the response: record-conditional lines from a rule registry with
  *   provenance in source (best-building-rules.ts);
  * - computed `derived` values with unit, basis and provenance, or null + reason;
- * - `candidates` when an address matches several units;
+ * - `candidates` when an address matches several units, or only exists with another letter/addition;
  * - no numeric Paris Proof threshold anywhere: label figures are calculated, Paris Proof is metered.
  */
 
@@ -18,12 +18,14 @@ import type { McpServer } from '@modelcontextprotocol/server';
 import { logger } from '../logger.js';
 import { selectBestLabel } from '../domain/select-best-label.js';
 import { buildProfile, emptyProfile } from '../domain/build-profile.js';
+import { formatAsked, matchAddress } from '../domain/match-address.js';
 import type { ProfileCore } from '../domain/generate-alerts.js';
 import { renameBuildingProfile } from '../domain/best-field-names.js';
 import { selectRules, type Interpretation } from '../domain/best-rules.js';
 import {
   BUILDING_CONSTANTS,
   BUILDING_RULES,
+  MAX_CANDIDATES,
   buildingCtx,
   type BuildingDerived,
 } from '../domain/best-building-rules.js';
@@ -132,8 +134,6 @@ export const bestBuildingOutputSchema = z.object({
   ep_online_bouwjaar: num,
 });
 
-const MAX_CANDIDATES = 20;
-
 export async function resolveBestBuilding(
   bagClient: BagClientLike,
   epOnlineClient: EpOnlineClientLike,
@@ -143,9 +143,14 @@ export async function resolveBestBuilding(
   candidates?: { adres: string; huisletter: string | null; toevoeging: string | null }[];
 }> {
   const addresses = await bagClient.findAddress(args.postcode, args.huisnummer, args.huisletter, args.toevoeging);
-  if (addresses.length === 0) {
-    const adres = `${args.postcode} ${args.huisnummer}${args.huisletter ?? ''}${args.toevoeging ? ' ' + args.toevoeging : ''}`;
-    return { profile: emptyProfile(adres) };
+  const match = matchAddress(addresses, args);
+  if (match === 'not_found') return { profile: emptyProfile(formatAsked(args)) };
+  const candidates = addresses
+    .slice(0, MAX_CANDIDATES)
+    .map((a) => ({ adres: a.weergavenaam, huisletter: a.houseLetter, toevoeging: a.houseNumberAddition }));
+  if (match === 'other_address_only') {
+    // Not the address asked for, so its data is not returned as if it were.
+    return { profile: { ...emptyProfile(formatAsked(args)), candidateCount: addresses.length }, candidates };
   }
   const first = addresses[0];
   const vboPromise = bagClient.getVerblijfsobject(first.vboId);
@@ -155,7 +160,7 @@ export async function resolveBestBuilding(
   );
   const [vbo, labels, pand] = await Promise.all([vboPromise, epPromise, pandPromise]);
   const profile = buildProfile({
-    matchStatus: addresses.length === 1 ? 'exact' : 'multiple_vbos',
+    matchStatus: match,
     candidateCount: addresses.length,
     address: first,
     vbo,
@@ -163,13 +168,7 @@ export async function resolveBestBuilding(
     label: selectBestLabel(labels),
     labelCount: labels.length,
   });
-  const candidates =
-    addresses.length > 1
-      ? addresses
-          .slice(0, MAX_CANDIDATES)
-          .map((a) => ({ adres: a.weergavenaam, huisletter: a.houseLetter, toevoeging: a.houseNumberAddition }))
-      : undefined;
-  return { profile, candidates };
+  return match === 'multiple_vbos' ? { profile, candidates } : { profile };
 }
 
 /** The full response for one record: interpretation first, then derived, candidates, renamed fields. */

@@ -73,6 +73,39 @@ describe('tableAlerts', () => {
     expect(tableAlerts([{ key: 'c', header: 'CO₂ emissions (kg/m²)' }], [])[0]).toMatch(/CO₂ emissions/);
     expect(tableAlerts([{ key: 'p', header: 'EP₂ Primary Fossil Energy (kWh/m²)' }], [])[0]).toMatch(/EP₂/);
   });
+
+  it.each([
+    'Gemeten gasverbruik (m³/m²)',
+    'gemeten energieverbruik (kWh/m²)',
+    'Measured energy use (kWh/m²)',
+    'Metered heat (kWh/m²)',
+  ])('accepts metered data the user brings: "%s"', (header) => {
+    expect(tableAlerts([{ key: 'v', header }], [])).toEqual([]);
+    expect(
+      tableAlerts(
+        [
+          { key: 'field', header: 'Figure' },
+          { key: 'a', header: 'A' },
+        ],
+        [[header, 12]],
+      ),
+    ).toEqual([]);
+  });
+
+  it.each([
+    ['a register term is calculated whatever the header claims', 'ep2', 'EP-2 gemeten (kWh/m²)'],
+    ['a label field under a generic header', 'ep2_primair_fossiel_berekend_kwh_m2', 'Measured energy (kWh/m²)'],
+    ['a short label key under a generic header', 'ep2', 'Measured energy (kWh/m²)'],
+    ['not measured', 'v', 'Energy use, not measured (kWh/m²)'],
+    ['niet gemeten', 'v', 'Energieverbruik niet gemeten (kWh/m²)'],
+    ['unmetered', 'v', 'Unmetered energy (kWh/m²)'],
+    ['no provenance at all', 'v', 'Gasverbruik (m³/m²)'],
+  ])('still refuses: %s', (_why, key, header) => {
+    const [alert] = tableAlerts([{ key, header }], []);
+    expect(alert).toContain(`"${header}"`);
+    // The way out is honest for both kinds of data.
+    expect(alert).toMatch(/berekend.*metered data the user supplied.*gemeten/);
+  });
 });
 
 describe('mapAlerts', () => {

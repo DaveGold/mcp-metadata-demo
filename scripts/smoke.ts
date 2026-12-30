@@ -13,6 +13,7 @@ import { EpOnlineClient } from '../src/clients/ep-online-client.js';
 import { selectBestLabel } from '../src/domain/select-best-label.js';
 import { generateAlerts } from '../src/domain/generate-alerts.js';
 import { buildProfile } from '../src/domain/build-profile.js';
+import { matchAddress } from '../src/domain/match-address.js';
 
 async function main(): Promise<void> {
   const [postcode = '3543AR', huisnummerArg = '1'] = process.argv.slice(2);
@@ -30,8 +31,9 @@ async function main(): Promise<void> {
   console.log(`→ findAddress ${postcode} ${huisnummer}`);
   const addresses = await bag.findAddress(postcode, huisnummer);
   console.log(`  got ${addresses.length} candidate(s)`);
-  if (addresses.length === 0) {
-    console.log('  no match — stopping.');
+  const match = matchAddress(addresses, { postcode, huisnummer });
+  if (match === 'not_found' || match === 'other_address_only') {
+    console.log(`  no match${addresses[0] ? `, only ${addresses[0].weergavenaam}` : ''} — stopping.`);
     return;
   }
 
@@ -40,7 +42,7 @@ async function main(): Promise<void> {
   const pand = vbo && vbo.pandLinks.length > 0 ? await bag.getPand(vbo.pandLinks[0]) : null;
 
   const profile = buildProfile({
-    matchStatus: addresses.length === 1 ? 'exact' : 'multiple_vbos',
+    matchStatus: match,
     candidateCount: addresses.length,
     labelCount: labels.length,
     address: best,

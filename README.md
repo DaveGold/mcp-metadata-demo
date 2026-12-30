@@ -48,9 +48,9 @@ The closing slide promised three things. Here they are:
 
 | slide | in the code |
 |---|---|
-| _Is this building at risk of overheating?_ · _Knowledge as code_ | the rule [`bp.overheating`](src/domain/best-building-rules.ts#L290), its limit [1.2](src/domain/best-building-rules.ts#L29), the field [`temperatuuroverschrijding_tojuli_k`](src/domain/best-field-names.ts#L107-L108) |
+| _Is this building at risk of overheating?_ · _Knowledge as code_ | the rule [`bp.overheating`](src/domain/best-building-rules.ts#L319), its limit [1.2](src/domain/best-building-rules.ts#L29), the field [`temperatuuroverschrijding_tojuli_k`](src/domain/best-field-names.ts#L107-L108) |
 | _Field selection_ · _Summaries_ | `select` and `summaryOnly` in [`get-weather-context-best.ts`](src/tools/get-weather-context-best.ts) |
-| _Ship what the record lacks_ | the constant: `spaceHeatingGasM3PerYear` in [`best-building-rules.ts`](src/domain/best-building-rules.ts#L141-L142) · the data: [`reference-period.ts`](src/domain/reference-period.ts#L73), used by [`get-weather-context-best.ts`](src/tools/get-weather-context-best.ts) |
+| _Ship what the record lacks_ | the constant: `spaceHeatingGasM3PerYear` in [`best-building-rules.ts`](src/domain/best-building-rules.ts#L144-L145) · the data: [`reference-period.ts`](src/domain/reference-period.ts#L73), used by [`get-weather-context-best.ts`](src/tools/get-weather-context-best.ts) |
 | _Fail with a way to recover_ | the naming error in [`get-weather-context-best.ts`](src/tools/get-weather-context-best.ts#L311) |
 | _What else the evals led to_: a schema for the real input | `huisletter` in [`get-building-profile-best.ts`](src/tools/get-building-profile-best.ts) |
 | _One question, the chart that fits_ | [`chart-guidance.ts`](src/tools/chart-guidance.ts) · [`render-chart-schema-best.ts`](src/tools/render-chart-schema-best.ts) |
@@ -94,11 +94,17 @@ correcting sentence moved inside the cut).
 ## What the evals changed
 
 About 6,100 scored runs across Claude Haiku, Sonnet and Opus, every prediction registered
-before its run, every run audited against the server's own call log. Six results that shaped `best`:
+before its run. Result files covering about 5,500 of those runs carry an audit against the server's
+own call log (`log_audit`); the rest, among them the first sweeps and some pilots, was not audited.
+Seven results that shaped `best`:
 
-- **Wrong is worse than missing.** One plausible line (`EP-1 … Paris Proof: 70 kWh/m²`) made 59 of
-  60 answers wrong; one sentence saying the figures are CALCULATED, not MEASURED, took the same
-  question from 0/60 to 59/60. ([BT](.claude/skills/rich-domain-mcp-server/references/evidence.md#content--what-to-ship))
+- **Say what a figure is, and check that it arrives.** Asked to compare a calculated label figure with
+  a target for measured energy, the right answer is that it cannot be done: 0 of 60 said so. One
+  added sentence, saying the figures are CALCULATED, not MEASURED, took that to 59 of 60,
+  with the misleading line (`EP-1 … Paris Proof: 70 kWh/m²`) still in place. Removing a wrong alert
+  from `rich` without delivering that sentence left 1 of 20 right, so the missing fact explains the
+  errors better than the wrong line does. ([BT](evals/results/2026-09-21-benchmark-trap-calculated-vs-measured.json),
+  [Q20](evals/results/2026-09-24-q20-rich-alert-removed.json))
 - **Delivered is what counts.** The Claude Code these evals ran on sent only the first 2,048
   characters of a tool description, and never the output schema (other hosts differ: [HD2](evals/results/2026-11-17-host-delivery-retest.json);
   Claude Code 2.1.296+ cuts at 4,096: [CC](evals/results/2026-10-26-claude-code-cut-raised.json)). Moving one correcting sentence inside the cut took a
@@ -181,9 +187,9 @@ In code, that one line is three pieces:
 - the field name that carries the unit:
   [`temperatuuroverschrijding_tojuli_k`](src/domain/best-field-names.ts#L107-L108)
 - the verdict the server computes, against [the Bbl 1.2 limit](src/domain/best-building-rules.ts#L29):
-  [`overheatingRisk`](src/domain/best-building-rules.ts#L169)
+  [`overheatingRisk`](src/domain/best-building-rules.ts#L172)
 - the rule that renders it, only when the value is there, with its provenance:
-  [`bp.overheating`](src/domain/best-building-rules.ts#L290)
+  [`bp.overheating`](src/domain/best-building-rules.ts#L319)
 
 The eval behind it: [Q14](evals/results/2026-09-22-q14-one-line-response.json), where the
 threshold was cited 0 of 20 times without the line and 20 of 20 with it.

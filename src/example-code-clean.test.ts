@@ -24,6 +24,7 @@ const EXAMPLE_CODE = [
   'src/domain/reference-period.ts',
   'src/domain/generate-alerts.ts',
   'src/domain/build-profile.ts',
+  'src/domain/match-address.ts',
   'src/domain/select-best-label.ts',
   'src/domain/project-fields.ts',
   'src/tools/get-weather-context.ts',

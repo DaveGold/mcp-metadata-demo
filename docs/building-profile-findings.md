@@ -113,3 +113,24 @@ each with unit, basis and provenance, pinned to the eval ground truth in
 original reason was never recorded, the line says so ("reason not recorded").
 
 **Step 6: measure.** Registered as Q19 in `evals/open-questions.md`.
+
+### 2026-12-30: three answers that claimed more than the register says
+
+Found by feeding the server made-up register data, then checked against the live PDOK API.
+
+- **Unknown unit count read as one unit.** The BAG client turned a missing
+  `aantal_verblijfsobjecten` into 0, and `buildingLevelAreaM2` treated everything that was not above
+  1 as a single-unit pand. Missing is now `null`; only a count of exactly 1 gives a building area,
+  and an unknown count has its own alert (`bp.area.units_unknown`).
+- **28A returned as an exact match for 28.** PDOK treats a missing huisletter/toevoeging as "any", and
+  one hit was called `exact`. Real case: Haversteeg 2, 3811CG Amersfoort, exists only as 2A. One hit
+  with another letter or addition is now `not_found` in every tier; `best` offers it under
+  `candidates`, `rich` names it in the alert. Its data is not returned.
+- **Counts stopped at 10.** The client asked PDOK for 10 rows and reported that number. Real case:
+  Hondsrugweg 3, 1101BK Amsterdam, has 474 addresses. All pages are fetched now (PDOK allows 100 rows
+  per request); `best` lists the first 20 candidates and says so when there are more.
+
+Several hits of which none is the address asked for (28A and 28B for 28) are still `multiple_vbos`
+with the first as profile: eval addresses depend on it (IJburglaan 433 exists only as 433A and 433B).
+No eval address changes status or count, and `tools/list` and the instructions are unchanged for
+every arm. The new alert texts are not measured in an eval.

@@ -17,7 +17,7 @@ Does this tool fit the question, what is it not for, what does it join with? The
 first 4,096 characters of the description (Claude Code's cut for a tool sent up front), because the
 model decides before it has any response:
 
-- building: [`WHEN TO USE` · `WHEN NOT TO USE` · `RELATED TOOLS`](../src/tools/get-building-profile-best.ts#L33-L37),
+- building: [`WHEN TO USE` · `WHEN NOT TO USE` · `RELATED TOOLS`](../src/tools/get-building-profile-best.ts#L35-L39),
   including the refusal that must be possible without a call ("this server has NO metered energy
   consumption")
 - weather: [the same three blocks](../src/tools/get-weather-context-best.ts#L58-L62)
@@ -26,8 +26,8 @@ model decides before it has any response:
 
 How to form the arguments, and what comes back:
 
-- building: [`QUERY STRATEGY` · `RETURNS`](../src/tools/get-building-profile-best.ts#L39-L41) and
-  [the input schema](../src/tools/get-building-profile-best.ts#L53-L66), a `.describe` on every
+- building: [`QUERY STRATEGY` · `RETURNS`](../src/tools/get-building-profile-best.ts#L41-L43) and
+  [the input schema](../src/tools/get-building-profile-best.ts#L55-L68), a `.describe` on every
   parameter (the input schema is delivered)
 - weather: [`QUERY STRATEGY` · `RETURNS`](../src/tools/get-weather-context-best.ts#L64-L66) and
   [the input schema](../src/tools/get-weather-context-best.ts#L77-L129), including `select` with its
@@ -41,20 +41,20 @@ there is no description cut:
 - **names first**, in [the rename table](../src/domain/best-field-names.ts#L31-L147): upstream name →
   name that says quantity, scope, provenance and unit, with a reason and provenance per row
   ([weather](../src/domain/best-field-names.ts#L179-L188)); the
-  [output schema](../src/tools/get-building-profile-best.ts#L75-L138) lists the resulting names
+  [output schema](../src/tools/get-building-profile-best.ts#L77-L135) lists the resulting names
   (shape only: the model never receives it)
 - **rules that hold for every record**:
-  [`INTERPRETATION` in the description head](../src/tools/get-building-profile-best.ts#L43-L49), each
+  [`INTERPRETATION` in the description head](../src/tools/get-building-profile-best.ts#L45-L51), each
   a fact plus an instruction (CALCULATED vs MEASURED, which area totals use, what null means)
 - **rules for this record**: [the rule shape](../src/domain/best-rules.ts#L29-L42) (`applies`,
   `render`, `relates_to_fields`, `provenance`; only `render()` reaches the model) and the
-  registries: [building](../src/domain/best-building-rules.ts#L235-L526),
+  registries: [building](../src/domain/best-building-rules.ts#L247-L560),
   [weather](../src/domain/best-weather-rules.ts#L109-L244)
-- **computed values**: [`computeBuildingDerived`](../src/domain/best-building-rules.ts#L104-L210):
+- **computed values**: [`computeBuildingDerived`](../src/domain/best-building-rules.ts#L110-L222):
   each with unit, basis and provenance, or `null` plus the reason; the server-computed
   [reference period](../src/domain/reference-period.ts) for a partial year
 - **the response, `interpretation` first**:
-  [building](../src/tools/get-building-profile-best.ts#L181-L195),
+  [building](../src/tools/get-building-profile-best.ts#L175-L189),
   [weather](../src/tools/get-weather-context-best.ts#L223-L373) (including the size guard that drops
   records rather than lose the interpretation to a file notice)
 - **proof it holds**: [`best-arm.test.ts`](../src/tools/best-arm.test.ts) pins every computed value
