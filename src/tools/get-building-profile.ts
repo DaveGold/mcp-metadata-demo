@@ -22,11 +22,12 @@
 import { z } from 'zod';
 import type { McpServer } from '@modelcontextprotocol/server';
 import { logger } from '../logger.js';
-import type { BagClient } from '../clients/bag-client.js';
+import type { BagAddress, BagClient } from '../clients/bag-client.js';
 import type { EpOnlineClient } from '../clients/ep-online-client.js';
 import { selectBestLabel } from '../domain/select-best-label.js';
 import { generateAlerts } from '../domain/generate-alerts.js';
 import { buildProfile, emptyProfile } from '../domain/build-profile.js';
+import { formatAsked, matchAddress } from '../domain/match-address.js';
 import { requestContext } from '../shared/log-context.js';
 import { writeToolCallLog } from '../shared/log-store.js';
 
@@ -274,17 +275,20 @@ export type BagClientLike = Pick<BagClient, 'findAddress' | 'getVerblijfsobject'
 /** Minimum surface of the EP-Online client used by this tool. Eases testing. */
 export type EpOnlineClientLike = Pick<EpOnlineClient, 'getByBagVboId'>;
 
-/** Shared data path for every tier: BAG address → VBO/EP/Pand → profile, without alerts. `notFound` = no BAG match. */
+/**
+ * Shared data path for every tier: BAG address → VBO/EP/Pand → profile, without alerts. `notFound` = the
+ * address asked for is not in BAG; `otherAddress` is then the one address that shares its house number.
+ */
 export async function resolveBuildingProfile(
   bagClient: BagClientLike,
   epOnlineClient: EpOnlineClientLike,
   args: { postcode: string; huisnummer: number; huisletter?: string; toevoeging?: string },
-): Promise<{ profile: Omit<BuildingProfile, 'alerts'>; notFound: boolean }> {
+): Promise<{ profile: Omit<BuildingProfile, 'alerts'>; notFound: boolean; otherAddress?: BagAddress }> {
   const addresses = await bagClient.findAddress(args.postcode, args.huisnummer, args.huisletter, args.toevoeging);
+  const match = matchAddress(addresses, args);
 
-  if (addresses.length === 0) {
-    const adres = `${args.postcode} ${args.huisnummer}${args.huisletter ?? ''}${args.toevoeging ? ' ' + args.toevoeging : ''}`;
-    return { profile: emptyProfile(adres), notFound: true };
+  if (match === 'not_found' || match === 'other_address_only') {
+    return { profile: emptyProfile(formatAsked(args)), notFound: true, otherAddress: addresses[0] };
   }
 
   const bestAddress = addresses[0];
@@ -300,7 +304,7 @@ export async function resolveBuildingProfile(
   const bestLabel = selectBestLabel(labels);
 
   const profile = buildProfile({
-    matchStatus: addresses.length === 1 ? 'exact' : 'multiple_vbos',
+    matchStatus: match,
     candidateCount: addresses.length,
     address: bestAddress,
     vbo,
@@ -351,13 +355,17 @@ export function registerGetBuildingProfileTool(
       });
 
       try {
-        const { profile, notFound } = await resolveBuildingProfile(bagClient, epOnlineClient, args);
+        const { profile, notFound, otherAddress } = await resolveBuildingProfile(bagClient, epOnlineClient, args);
 
         if (notFound) {
           await logToolCall({ args, start, status: 'success', rowCount: 0 });
           return ok({
             ...profile,
-            alerts: ['Geen adres gevonden in BAG. Controleer postcode (4 cijfers + 2 hoofdletters) en huisnummer.'],
+            alerts: [
+              otherAddress
+                ? `${profile.adres} staat niet in BAG. De enige treffer is ${otherAddress.weergavenaam}; de gegevens daarvan zijn niet opgehaald. Vraag het opnieuw op met die huisletter/toevoeging als dat adres bedoeld is.`
+                : 'Geen adres gevonden in BAG. Controleer postcode (4 cijfers + 2 hoofdletters) en huisnummer.',
+            ],
           });
         }
 

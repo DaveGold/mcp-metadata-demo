@@ -29,7 +29,7 @@ The closing slide promised three things. Here they are:
    record, capabilities with their meaning, skills, activation (a prompt, a schedule, an event),
    and a general agent on top: [Capability architecture](../docs/capability-architecture.md#the-shape-in-one-view)
 3. **A reference MCP server**: one capability with the meaning built in. The 3.59 from
-   _Is this building at risk of overheating?_, in code: [`bp.overheating`](../src/domain/best-building-rules.ts#L290);
+   _Is this building at risk of overheating?_, in code: [`bp.overheating`](../src/domain/best-building-rules.ts#L319);
    read through in [`docs/reference-implementation.md`](../docs/reference-implementation.md), and
    [try it live](../README.md#try-it-live) next to the thin server that gets it wrong
 
@@ -62,7 +62,7 @@ The closing slide promised six things. Here they are:
 4. **The reference implementation, and the runs behind it**: walked through by WHY / HOW / WHAT in
    [`docs/reference-implementation.md`](../docs/reference-implementation.md); every run, with its
    registered prediction, in [`evals/`](../evals/README.md). The 3.59 from the opening slide, in
-   code: [`bp.overheating`](../src/domain/best-building-rules.ts#L290), and
+   code: [`bp.overheating`](../src/domain/best-building-rules.ts#L319), and
    [how to try it](../README.md#try-it-live)
 5. **thin, rich and best: three MCP servers on the same public API**: [try it live](../README.md#try-it-live)
 6. **These slides, as a PDF**: [_Domain knowledge belongs in the MCP server_](domain-knowledge-belongs-in-the-mcp-server-vibekode-2026.pdf)

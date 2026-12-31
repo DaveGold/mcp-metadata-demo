@@ -17,6 +17,9 @@ const BAG_OGC_URL = 'https://api.pdok.nl/kadaster/bag/ogc/v2';
 
 const DEFAULT_TIMEOUT_MS = 30_000;
 
+/** The most rows PDOK Locatieserver returns per request. One flat can hold several hundred addresses. */
+const ADDRESS_PAGE_SIZE = 100;
+
 // ── Upstream schemas ────────────────────────────────────────────────────────
 
 const locatieserverDocSchema = z.object({
@@ -74,7 +77,7 @@ const pandResponseSchema = z.object({
     // Nullable: panden in the permit phase may not have bouwjaar recorded yet.
     bouwjaar: z.number().nullable(),
     status: z.string(),
-    aantal_verblijfsobjecten: z.number().optional(),
+    aantal_verblijfsobjecten: z.number().nullable().optional(),
   }),
 });
 
@@ -109,7 +112,8 @@ export interface BagPand {
   /** null for panden in the permit phase (status "Bouwvergunning verleend"). */
   bouwjaar: number | null;
   status: string;
-  aantalVerblijfsobjecten: number;
+  /** null when the register response carries no count: unknown, not zero and not one. */
+  aantalVerblijfsobjecten: number | null;
 }
 
 export interface BagClientOptions {
@@ -143,6 +147,8 @@ export class BagClient {
    * Post-filters the response so huisletter/toevoeging constraints are
    * honored exactly — PDOK's `/free` endpoint ranks by relevance and may
    * return close-but-not-equal matches if the precise one doesn't exist.
+   *
+   * Returns every hit, not the first page: callers report the length as the number of addresses.
    */
   async findAddress(
     postcode: string,
@@ -154,26 +160,14 @@ export class BagClient {
     if (huisletter) q += ` AND huisletter:${escapeLucene(huisletter)}`;
     if (toevoeging) q += ` AND huisnummertoevoeging:${escapeLucene(toevoeging)}`;
 
-    const params = new URLSearchParams({
-      q,
-      fq: 'type:adres',
-      rows: '10',
-      fl: 'nummeraanduiding_id,adresseerbaarobject_id,straatnaam,huisnummer,huisletter,huisnummertoevoeging,postcode,woonplaatsnaam,weergavenaam,gemeentenaam,provincienaam',
-    });
+    const first = await this.fetchAddressPage(q, 0);
+    const laterPages = Math.max(0, Math.ceil(first.numFound / ADDRESS_PAGE_SIZE) - 1);
+    const rest = await Promise.all(
+      Array.from({ length: laterPages }, (_, i) => this.fetchAddressPage(q, (i + 1) * ADDRESS_PAGE_SIZE)),
+    );
 
-    const url = `${LOCATIESERVER_URL}/free?${params}`;
-    const response = await fetch(url, {
-      headers: { Accept: 'application/json' },
-      signal: AbortSignal.timeout(this.timeoutMs),
-    });
-
-    if (!response.ok) {
-      throw new Error(`PDOK Locatieserver error (${response.status}): ${response.statusText}`);
-    }
-
-    const { response: body } = locatieserverResponseSchema.parse(await response.json());
-
-    return body.docs
+    return [first, ...rest]
+      .flatMap((page) => page.docs)
       .filter((doc) => doc.huisnummer === huisnummer)
       .filter((doc) => (huisletter ? eq(doc.huisletter, huisletter) : true))
       .filter((doc) => (toevoeging ? eq(doc.huisnummertoevoeging, toevoeging) : true))
@@ -190,6 +184,28 @@ export class BagClient {
         gemeente: doc.gemeentenaam ?? null,
         provincie: doc.provincienaam ?? null,
       }));
+  }
+
+  private async fetchAddressPage(q: string, start: number) {
+    const params = new URLSearchParams({
+      q,
+      fq: 'type:adres',
+      rows: String(ADDRESS_PAGE_SIZE),
+      start: String(start),
+      fl: 'nummeraanduiding_id,adresseerbaarobject_id,straatnaam,huisnummer,huisletter,huisnummertoevoeging,postcode,woonplaatsnaam,weergavenaam,gemeentenaam,provincienaam',
+    });
+
+    const url = `${LOCATIESERVER_URL}/free?${params}`;
+    const response = await fetch(url, {
+      headers: { Accept: 'application/json' },
+      signal: AbortSignal.timeout(this.timeoutMs),
+    });
+
+    if (!response.ok) {
+      throw new Error(`PDOK Locatieserver error (${response.status}): ${response.statusText}`);
+    }
+
+    return locatieserverResponseSchema.parse(await response.json()).response;
   }
 
   /** Step 2: Verblijfsobject details from BAG OGC v2. */
@@ -246,7 +262,7 @@ export class BagClient {
       identificatie: properties.identificatie,
       bouwjaar: properties.bouwjaar,
       status: properties.status,
-      aantalVerblijfsobjecten: properties.aantal_verblijfsobjecten ?? 0,
+      aantalVerblijfsobjecten: properties.aantal_verblijfsobjecten ?? null,
     };
   }
 }

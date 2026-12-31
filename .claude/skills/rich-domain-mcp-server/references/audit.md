@@ -8,7 +8,8 @@ evidence that it works: in this repo the richest tool delivered 28% of its descr
 of its computed alerts asserted a verdict the eval set had shown to be wrong. The audit finds
 those defects first, then the EFVEI loop (SKILL.md) improves what is left.
 
-Order matters. **Wrongness first, volume last** — "Volume does not hurt. Wrongness does." [BT].
+Order matters. **Wrong and missing facts first, volume last**: one missing sentence left 0/60 right
+[BT]; cutting half the prose changed 0 of 180 answers [Q2].
 
 Write every finding down as you go, in the places [`recording.md`](recording.md) names. The audit
 output is a dated section in `docs/<name>-findings.md`, not a chat message.
@@ -71,8 +72,8 @@ names also leak from the user's own words [N7]. Do not rename where evidence sho
 For every alert, threshold, benchmark and derived value:
 
 1. **What are the two sides of the comparison, and what kind of quantity is each?** A calculated
-   (modelled) figure compared with a target defined on measured data is the defect that produced
-   59/60 wrong answers [BT]. Check the definition of the target, not its name.
+   (modelled) figure compared with a target defined on measured data scored 0/60 until one sentence
+   said which was which [BT]. Check the definition of the target, not its name.
 2. **Is the constant sourced?** An unnamed "benchmark" is a guess shipped as a verdict.
 3. **Is it determinate?** If the rule depends on judgment (a construction-era heuristic), it is
    not a computed verdict; turn it into a flagged note or remove it.
@@ -83,7 +84,7 @@ For every alert, threshold, benchmark and derived value:
    (a 0 °C mean over zero measured days) is a wrong value.
 
 A computed value is the most readily believed thing a tool can emit (78/78 when right [L1]),
-which is exactly why a wrong one is the worst failure in the set.
+which is exactly why a wrong one must go: the model repeats it.
 
 **Removing the wrong line is only half the fix.** When the question itself invites the wrong
 comparison, the model makes it unaided: in Q20 `rich` lost its false alert and still scored

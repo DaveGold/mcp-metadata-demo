@@ -13,7 +13,7 @@ description: >-
   Also triggers on "the agent picks the wrong tool", "the agent misreads this field", "the agent
   ignores the description", user-feedback triage, and tool-call-log pattern analysis.
 metadata:
-  version: 1.6.3
+  version: 1.6.4
   author: David Golverdingen
   source: https://github.com/DaveGold/mcp-metadata-demo
   reference: https://davidgolverdingen.nl/en/the-missing-layer
@@ -133,10 +133,11 @@ leverage and by how model-independent each mechanism is:
 7. **Do not spend effort on volume.** Cutting half the prose changed 0 of 180 answers [Q2]; one
    relevant rule among 100 was found as easily as alone [Q17].
 
-> **The rule that outranks all of them: volume does not hurt. Wrongness does.** One
-> plausible-looking line (`ep1 … Paris Proof kantoor: 70 kWh/m²`) produced 59 of 60 wrong answers
-> across three models; one sentence stating that the figures are CALCULATED, not MEASURED, took the
-> same question 0/60 → 59/60 [BT]. Auditing what you already ship beats adding more.
+> **The rule that outranks all of them: volume does not hurt. A missing fact does, and a wrong line
+> gets repeated.** One sentence stating that the figures are CALCULATED, not MEASURED, took a question
+> 0/60 → 59/60 across three models, with a misleading line (`ep1 … Paris Proof kantoor: 70 kWh/m²`)
+> still in place [BT]. Removing a wrong alert without delivering that sentence left 1/20 right [Q20].
+> Audit what you already ship: take out what is wrong, and check that the right fact arrives.
 
 Do not tailor per model: with the steps above in place every model converges, so tailoring buys
 at most ~2% in tokens [M1]. Haiku-class models are where delivery, explicitness and shipped data

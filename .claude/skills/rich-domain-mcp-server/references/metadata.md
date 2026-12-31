@@ -116,8 +116,8 @@ there is room: a model and a maintainer both find the blocks by name. Merge or r
 when the budget forces it, and say which block it stands for.
 
 **Blocks are earned, not templated.** A sentence exists because a model fails without it. Volume
-does not hurt accuracy [Q2] [Q17], but it costs tokens and budget; a wrong sentence can break
-59 answers [BT]. Spend the effort on *which* sentence, not how many.
+does not hurt accuracy [Q2] [Q17], but it costs tokens and budget; one missing sentence cost 59
+of 60 answers [BT]. Spend the effort on *which* sentence, not how many.
 
 What each block prevents, so you can tell whether one has earned its place [U7]:
 
@@ -377,7 +377,7 @@ parameterless tool [Q8b]. `z.object({})` breaks parameterless tools — use `{}`
 | A readable name that implies another quantity | overrides the prose beside it | N2 |
 | An opaque code without a delivered glossary | confidently misread | N3, N6 |
 | A numeric name without a unit | a unit is invented | N5 |
-| Comparing a calculated figure with a measured target (in prose OR an alert) | 59/60 wrong | BT |
+| Comparing a calculated figure with a measured target (in prose OR an alert) without saying which is which | 0/60 right | BT |
 | An instruction without the fact that triggers it | inert: 10/30 | Q4 |
 | A rule that tells the model to go fetch data | helps only the middle model | Q12 |
 | A soft pointer to a guidance tool | haiku never calls it | Q8b |

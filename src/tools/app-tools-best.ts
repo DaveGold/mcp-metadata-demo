@@ -150,27 +150,44 @@ const ENERGY_WORD = /(?<![a-z])(energy|energie|primary|fossil|co2|co₂|emission
 const PER_M2 = /\/\s*m[²2](?![a-z0-9])|per m[²2](?![a-z0-9])/i;
 const isLabelFigure = (header: string) => LABEL_TERM.test(header) || (ENERGY_WORD.test(header) && PER_M2.test(header));
 const SAYS_CALCULATED = /berekend|calculated|rekenwaarde|label calc|modelled|modeled/i;
+/** "gemeten", "measured", "metered"; not "niet gemeten", "not measured" or "unmetered". */
+const SAYS_MEASURED = /(?<![a-z])(?<!(?:niet|not|non)[\s_-]+)(gemeten|bemeterde?|measured|metered)(?![a-z])/i;
+
+/**
+ * A generic energy header that says it is measured is the user's own metered data, not a label
+ * figure. A register term (EP-1, warmtebehoefte) is calculated whatever the header claims, and so
+ * is a column whose key is still a label field's name.
+ */
+const isMeteredData = (header: string, key = '') =>
+  SAYS_MEASURED.test(header) && ![header, key].some((s) => LABEL_TERM.test(s)) && !SAYS_CALCULATED.test(key);
 
 /**
  * Headers (or first-column row labels, for a transposed table) that name a label energy figure
  * without saying it is calculated. Models translate `ep2_primair_fossiel_berekend_kwh_m2` into
  * "EP-2 primary fossil energy (kWh/m²)" and the provenance falls out of the name
- * (evals/results/2026-09-24-q22-app-tools.json).
+ * (evals/results/2026-09-24-q22-app-tools.json). Metered data the user brings is not one of them:
+ * demanding "berekend" there would make the header false.
  */
 export function tableAlerts(
   columns: { key: string; header?: string }[],
   data: (Record<string, unknown> | unknown[])[],
 ): string[] {
-  const names = columns.map((c) => c.header ?? c.key);
+  const names = columns.map((c) => ({ name: c.header ?? c.key, key: c.key }));
   const first = columns[0]?.key;
   for (const row of data) {
     const v = Array.isArray(row) ? row[0] : first ? row[first] : undefined;
-    if (typeof v === 'string') names.push(v);
+    if (typeof v === 'string') names.push({ name: v, key: '' });
   }
-  const unmarked = [...new Set(names.filter((n) => isLabelFigure(n) && !SAYS_CALCULATED.test(n)))];
+  const unmarked = [
+    ...new Set(
+      names
+        .filter(({ name, key }) => isLabelFigure(name) && !SAYS_CALCULATED.test(name) && !isMeteredData(name, key))
+        .map(({ name }) => name),
+    ),
+  ];
   if (!unmarked.length) return [];
   return [
-    `Not rendered. ${unmarked.map((n) => `"${n}"`).join(', ')}: a label figure headed as if it were consumption. It is CALCULATED by the label method; say so in the header (e.g. "EP-2 berekend (kWh/m²)") and call render_table again.`,
+    `Not rendered. ${unmarked.map((n) => `"${n}"`).join(', ')}: a label figure headed as if it were consumption. It is CALCULATED by the label method; say so in the header (e.g. "EP-2 berekend (kWh/m²)") and call render_table again. Only if the values are metered data the user supplied, not from get_building_profile: say "gemeten" or "measured" instead.`,
   ];
 }
 

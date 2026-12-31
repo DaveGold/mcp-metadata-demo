@@ -6,6 +6,19 @@ Semantic versions; each release is the git tag `skill-v<version>` in
 sharpens rules; a **patch** fixes wording, links or tooling. Every change to the skill bumps
 `metadata.version` in `SKILL.md` and adds an entry here (CI checks both).
 
+## 1.6.4 — 2026-12-30
+
+Corrects how one result is explained; what to do stays the same.
+
+- **BT no longer blames the misleading line.** `SKILL.md`, `references/audit.md`,
+  `references/metadata.md` and `references/evidence.md` said that one plausible line
+  (`ep1 … Paris Proof kantoor: 70 kWh/m²`) produced 59 of 60 wrong answers. That line was in place
+  both before and after the fix: the added sentence alone took the question from 0/60 to 59/60. In
+  Q20, `rich` lost its wrong alert but still did not deliver the sentence, and scored 1/20. The
+  missing fact is what the runs support; the effect of the line itself was never isolated.
+- "Volume does not hurt. Wrongness does." is replaced by "volume does not hurt. A missing fact does,
+  and a wrong line gets repeated."
+
 ## 1.6.3 — 2026-12-21
 
 Evidence only; no rule changes.

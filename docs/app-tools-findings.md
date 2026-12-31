@@ -164,3 +164,11 @@ icon 10/10 (was 2/10). A 1–5 score was a rating 10/10 without help. The lines 
 - [`q27`](../evals/results/2026-09-25-q27-sonnet-app-schemas.json): on sonnet, the guided chart
   schema reaches every path (59/60) at 8.5% fewer tokens, and the when-to-pick lines decide rating
   (5/5 vs 0/5 on a 1–5 score).
+
+### 2026-12-30: render_table refused metered data
+
+A header such as "Gemeten gasverbruik (m³/m²)" was refused with the demand to call it "berekend",
+which would have made it false. A generic energy header that says gemeten/measured/metered is now
+accepted. EP-1, EP-2 and warmtebehoefte stay refused whatever the header claims, as does a column
+whose key is still a label field's name. The refusal now names both ways out. Its new wording is not
+measured; the 10/10 of Q22c was on the old text.

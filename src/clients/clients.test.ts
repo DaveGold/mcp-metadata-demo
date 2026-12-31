@@ -43,6 +43,63 @@ describe('BagClient.findAddress', () => {
     expect(addresses[0].vboId).toBe('0344010000000001');
     expect(addresses[0].gemeente).toBe('Utrecht');
   });
+
+  /** PDOK as measured: `rows` rows from `start`, at most 100 per request, and the full count in numFound. */
+  function pdokWith(total: number) {
+    const docs = Array.from({ length: total }, (_, i) => ({
+      nummeraanduiding_id: `n${i}`,
+      adresseerbaarobject_id: `v${i}`,
+      straatnaam: 'Teststraat',
+      huisnummer: 3,
+      huisnummertoevoeging: String(i + 1),
+      postcode: '1234AB',
+      woonplaatsnaam: 'Teststad',
+      weergavenaam: `Teststraat 3-${i + 1}, 1234AB Teststad`,
+    }));
+    return vi.fn(async (input: string | URL | Request) => {
+      const q = new URL(String(input)).searchParams;
+      const rows = Number(q.get('rows') ?? 10);
+      const start = Number(q.get('start') ?? 0);
+      if (rows > 100) return jsonResponse({ error: 'number must be at most 100' }, 400);
+      return jsonResponse({ response: { numFound: total, docs: docs.slice(start, start + rows) } });
+    });
+  }
+
+  it.each([
+    [0, 1],
+    [14, 1],
+    [100, 1],
+    [101, 2],
+    [474, 5],
+  ])('returns all %i addresses at one house number, in %i request(s)', async (total, requests) => {
+    const fetchMock = pdokWith(total);
+    globalThis.fetch = fetchMock as typeof fetch;
+    const addresses = await new BagClient().findAddress('1234AB', 3);
+    expect(addresses).toHaveLength(total);
+    expect(new Set(addresses.map((a) => a.vboId)).size).toBe(total);
+    if (total) expect(addresses[0].vboId).toBe('v0');
+    expect(fetchMock).toHaveBeenCalledTimes(requests);
+  });
+});
+
+describe('BagClient.getPand', () => {
+  const originalFetch = globalThis.fetch;
+  afterEach(() => {
+    globalThis.fetch = originalFetch;
+  });
+
+  it.each([
+    ['absent', {}, null],
+    ['null', { aantal_verblijfsobjecten: null }, null],
+    ['one', { aantal_verblijfsobjecten: 1 }, 1],
+    ['many', { aantal_verblijfsobjecten: 106 }, 106],
+  ])('unit count %s in the register stays what it is, never a made-up number', async (_name, count, expected) => {
+    globalThis.fetch = vi.fn(async () =>
+      jsonResponse({ properties: { identificatie: 'p', bouwjaar: 1990, status: 'Pand in gebruik', ...count } }),
+    ) as typeof fetch;
+    const pand = await new BagClient().getPand('https://example.test/pand/1');
+    expect(pand?.aantalVerblijfsobjecten).toBe(expected);
+  });
 });
 
 describe('BagClient.getVerblijfsobject', () => {
